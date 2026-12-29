@@ -276,6 +276,7 @@ footer{background:var(--pine-2);color:var(--on-pine);font-size:13px;padding:22px
 .cv{display:block;width:230px;margin-top:20px;border:2px solid var(--ink);border-radius:14px;overflow:hidden;background:var(--white);color:var(--ink);text-decoration:none;box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s}.cv:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}.cv img{display:block;width:100%;height:190px;object-fit:cover;object-position:top}.cv span{display:block;padding:11px 14px;border-top:2px solid var(--ink);background:var(--sun);font:700 16px/1.2 var(--display);text-align:center}@media (max-width:640px){.cv{width:auto;max-width:230px;margin-top:14px}.cv img{display:none}.cv span{border-top:0;font-size:15px;padding:12px 10px}}@media (prefers-reduced-motion:reduce){.cv{transition:none}}
 .did{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
 .did li{display:grid;grid-template-columns:56px 1fr;gap:14px;font-size:16px;line-height:1.5}
+.rank li{grid-template-columns:88px 1fr}.mate .ln{margin-top:10px;font-size:16px}.film{grid-template-columns:.8fr 1.2fr}.film p+p{margin:18px 0 0}.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}@media (max-width:1020px){.film{grid-template-columns:1fr}}
 .did b{font:700 16px/1.5 var(--display);color:var(--pine)}
 .about{display:grid;grid-template-columns:1fr 210px;gap:56px;align-items:center;margin-bottom:40px}
 .about h2{margin-bottom:20px}
@@ -314,9 +315,9 @@ window.addEventListener('pageshow',function(e){if(e.persisted)aideTop()});
     <div>
       <p class="kz">Қазақстан мектептеріне арналған интерактивті сабақтар</p>
       <h1>Оқушы жаттамай, өзі түсініп оқитын сабақтар</h1>
-      <p class="lead">AIDE Қазақстанның мектеп бағдарламасы бойынша интерактивті сабақтар жасайды. Оларда 3D-модельдер, тәжірибелер мен ойындар бар. Қазақ тіліндегі жаңа сабақтарды тезірек дайындауға қаржылай қолдау көрсететін серіктестер іздейміз.</p>
+      <p class="lead">AIDE сабағында оқушы 3D-модельді бөлшектейді, тәжірибе жасайды, ойын ойнайды. Солар арқылы тақырыпты жақсырақ түсінеді, әрі түсінгені ұзақ есте қалады. Қазақша оқитын әр балаға осындай сабақ жетуі үшін қаржылай қолдау көрсететін серіктестер іздейміз.</p>
       <div class="btns">
-        <a class="btn sun" href="#help">Қалай қолдауға болады</a>
+        <a class="btn sun" href="#help">Жобаны қолдау</a>
         <a class="btn" href="#lessons">Сабақтарды көру</a>
       </div>
       <div class="count">
@@ -336,13 +337,13 @@ window.addEventListener('pageshow',function(e){if(e.persisted)aideTop()});
 <section id="what">
   <div class="wrap">
     <div class="intro">
-      <h2>Сілтеме арқылы ашылатын дайын сабақ</h2>
-      <p class="lead">AIDE-нің әр сабағы — жеке веб-бет. Ол телефонда да, планшетте де, мектеп компьютерінде де ашылады. Бағдарлама орнатудың да, тіркелудің де қажеті жоқ.</p>
+      <h2>Көзімен көріп, өзі жасап үйренеді</h2>
+      <p class="lead">Жаттаған нәрсе тез ұмытылады. Ал бала жүректің ішіне үңіліп, тәжірибені өзі жасап, қатесін өзі тапса, тақырыпты шынымен түсінеді. AIDE сабағы телефонда, планшетте және мектеп компьютерінде ашылады: ештеңе орнатудың да, тіркелудің де қажеті жоқ.</p>
     </div>
     <ul class="facts">
-      <li><strong>3D-модельдер</strong><span>Жүректі, миды, жасушаны немесе вирусты айналдырып, бөлшектеп, ішіне үңілуге болады.</span></li>
-      <li><strong>Ойындар мен тәжірибелер</strong><span>Виртуалды зертхана, тақырыпқа сай ойын және оқушы үйде өзі жасайтын тәжірибе.</span></li>
-      <li><strong>Тест пен үй тапсырмасы</strong><span>Оқушы білімін бірден тексереді, жетістігі үшін марапат жинайды, үйде тағы бір тәжірибе жасайды.</span></li>
+      <li><strong>3D-модельдер</strong><span>Жүректі, миды, жасушаны немесе вирусты айналдырып, бөлшектеп көрген оқушы оның қалай жұмыс істейтінін жаттамай-ақ түсінеді.</span></li>
+      <li><strong>Ойындар мен тәжірибелер</strong><span>«Ал былай істесем ше?» деген сұраққа оқушы жауапты өзі іздейді: виртуалды зертханада сынап көреді, ойында бірден қолданады.</span></li>
+      <li><strong>Тест пен үй тапсырмасы</strong><span>Оқушы нені түсінгенін бірден көреді, қатесінен үйренеді, жетістігі үшін марапат алады. Үйде тағы бір тәжірибе жасайды.</span></li>
     </ul>
   </div>
 </section>
@@ -406,7 +407,7 @@ window.addEventListener('pageshow',function(e){if(e.persisted)aideTop()});
   <div class="wrap">
     <div class="intro">
       <h2>Сабақтарды өзіңіз көріңіз</h2>
-      <p class="lead">Сабақты сілтеме арқылы кез келген адам аша алады, аккаунтқа кірудің қажеті жоқ. Компьютерден немесе планшеттен қараған ыңғайлы, бірақ телефонда да жақсы ашылады.</p>
+      <p class="lead">Кез келген сабақты ашып, бірнеше минут оқушы болып көріңіз. Тіркелудің қажеті жоқ, сабақ осы беттің ішінде ашылады. Компьютерден немесе планшеттен қараған ыңғайлы, бірақ телефонда да жақсы ашылады.</p>
     </div>
     <div class="subj"><h3>Биология, 7‑сынып</h3></div>
     <div class="five">
@@ -498,6 +499,20 @@ window.addEventListener('pageshow',function(e){if(e.persisted)aideTop()});
   </div>
 </section>
 
+<section id="video" class="gap-top-0">
+  <div class="wrap yt film">
+    <div>
+      <h2>Бейнесабақтың үлгісін көріңіз</h2>
+      <p class="lead" style="margin-top:22px">Пошташы Сәуле мен оның ешкісі сегіз планетаға хат апарады. Ал тоғызыншы хат кімге арналған? Осындай оқиғаға еліткен бала Күн жүйесін қалай үйреніп алғанын байқамай қалады.</p>
+      <p>Қазақша бейнесабақтарды YouTube-та жариялаймыз: кез келген бала тегін, тіркелмей көреді. Арна жақында ашылады.</p>
+    </div>
+    <figure class="frame">
+      <video controls playsinline preload="none" poster="sabaq/m41/video/hat.jpg" width="1280" height="720" src="sabaq/m41/video/hat.mp4" aria-label="«Тоғызыншы хат» бейнесабағы, қазақ тілінде"></video>
+      <figcaption>«Тоғызыншы хат», Күн жүйесі туралы бейнесабақ. 3 минут 48 секунд, қазақ тілінде, субтитрі бар</figcaption>
+    </figure>
+  </div>
+</section>
+
 <section id="ai" class="sheet">
   <div class="wrap ai-grid">
     <div>
@@ -523,34 +538,20 @@ window.addEventListener('pageshow',function(e){if(e.persisted)aideTop()});
 <section id="help">
   <div class="wrap">
     <div class="intro">
-      <h2>Қолдауыңыз қайда жұмсалады</h2>
-      <p class="lead">Қазір AIDE-ні үш адам жасап жатыр. Серіктестердің қолдауы тікелей сабақ әзірлеуге жұмсалады. Соның арқасында оқушыларға қазір жетіспейтін үш нәрсе тезірек дайын болады.</p>
+      <h2>Қолдауыңыз балаға сабақ болып жетеді</h2>
+      <p class="lead">Шағын командамыз 97 сабақ дайындап үлгерді. Сіздің қолдауыңызбен бұл жұмыс әлдеқайда тез жүреді. Қаражат оқушыларға дәл қазір жетіспейтін үш нәрсеге жұмсалады.</p>
     </div>
     <div class="ways">
       <div class="way "><h3>Қазақ тіліндегі сабақтар</h3>
-        <dl><dt>Не істейміз</dt><dd>Дайын сабақтарды қазақ тіліне бейімдеп, бейнесабақтарды қазақша дыбыстаймыз. Олар YouTube-та тегін жарияланады.</dd><dt>Балаларға не береді</dt><dd>Еліміздің кез келген оқушысы аша алатын, ана тіліндегі сапалы сабақ.</dd></dl>
+        <dl><dt>Не істейміз</dt><dd>Дайын сабақтардың негізінде қазақ тіліне бейімделген жаңа сабақтар шығарамыз. Бейнесабақтарын қазақша дыбыстап, YouTube-та тегін жариялаймыз.</dd><dt>Балаларға пайдасы қандай?</dt><dd>Ауылдағы бала да, қаладағы бала да сапалы сабақты ана тілінде оқып, өзі түсінеді.</dd></dl>
         <a class="btn" href="#contact">Қолдау көрсету</a></div>
       <div class="way "><h3>ЖИ-көмекші</h3>
-        <dl><dt>Не істейміз</dt><dd>Сабақ тақырыбын түсіндіріп, оқушының сұрағына жауап беретін көмекшіні әзірлеп, сынақтан өткіземіз. Қолдау сервер мен ЖИ қызметінің ақысына да жұмсалады.</dd><dt>Балаларға не береді</dt><dd>Мұғалімнің қолы тимей жатса да, оқушы сыныпта да, үйде де кез келген сәтте көмек алады.</dd></dl>
+        <dl><dt>Не істейміз</dt><dd>Сабақ тақырыбын түсіндіріп, оқушының сұрағына жауап беретін көмекшіні әзірлеп, сынақтан өткіземіз. Қолдау сервер мен ЖИ қызметінің ақысына да жұмсалады.</dd><dt>Балаларға пайдасы қандай?</dt><dd>Түсінбей қалған бала үндемей отырып қалмайды: сұрағын сол сәтте қойып, жауапқа өзі жетеді. Мұғалімнің қолы тимесе де, қасында көмекшісі болады.</dd></dl>
         <a class="btn" href="#contact">Қолдау көрсету</a></div>
       <div class="way "><h3>Жаңа сабақтар</h3>
-        <dl><dt>Не істейміз</dt><dd>Жаңа тақырыптар, сыныптар мен пәндер бойынша сабақ жасаймыз.</dd><dt>Балаларға не береді</dt><dd>8–9‑сынып физикасы, одан кейін мектеп бағдарламасындағы басқа пәндер.</dd></dl>
+        <dl><dt>Не істейміз</dt><dd>Жаңа тақырыптар, сыныптар мен пәндер бойынша сабақ жасаймыз. Алдымен 8–9‑сынып физикасын, одан кейін басқа пәндерді қосамыз.</dd><dt>Балаларға пайдасы қандай?</dt><dd>Бір сабаққа қызыққан бала келесі тақырыпты да, келесі сыныпты да осылай қызығып оқиды.</dd></dl>
         <a class="btn" href="#contact">Қолдау көрсету</a></div>
     </div>
-  </div>
-</section>
-
-<section id="youtube" class="gap-top-0">
-  <div class="wrap yt">
-    <div>
-      <h2>Қазақ тіліндегі алғашқы бейнесабақтар YouTube-та жарияланады</h2>
-      <p class="lead" style="margin-top:22px">Кез келген оқушы тегін, тіркелмей көре алады. Ең сәтті сабақтардан бастаймыз, ал серіктестер жаңаларын шығаруға көмектеседі.</p>
-      <div class="btns"><a class="btn" aria-disabled="true">Арна жақында ашылады</a></div>
-    </div>
-    <figure class="frame">
-      <img src="img/video_cells.jpg" width="1280" height="720" alt="AIDE бейнеролигінен кадр: қамалға ұқсаған өсімдік жасушасы мен аңшыға ұқсаған жануар жасушасы" loading="lazy">
-      <figcaption>Жасушалар туралы ғылыми-танымал бейнеролигімізден кадр</figcaption>
-    </figure>
   </div>
 </section>
 
@@ -590,21 +591,23 @@ window.addEventListener('pageshow',function(e){if(e.persisted)aideTop()});
       <div class="mate">
         <div class="face"><img src="img/team-1.jpg" width="400" height="440" alt="Абдулла Мурзахметов" loading="lazy"></div>
         <div><span class="tag">Құрылтайшы</span><h3>Абдулла Мурзахметов</h3><p class="edu">Астанадағы Harmony STEAM School мектебінің STEAM және информатика мұғалімі</p><a class="cv" href="tuiindeme/abdulla.html" data-lesson="Абдулла Мурзахметов, түйіндеме"><img src="img/cv-1.webp" width="600" height="640" alt="" loading="lazy"><span>Түйіндемесін ашу</span></a></div>
-        <div><p>AIDE идеясының авторы. Сабақтардағы бейнероликтердің сценарийін жазады. Бұрын Kerneu Robotics-тің құрылтайшысы әрі иесі болған. Қарағанды техникалық университетін бітірген, 2019 жылдан бері оқушыларды робототехникаға баулып келеді.</p>
-          <ul class="did">
-            <li><b>2022</b><span>Қарағандыдағы «Мұрагер» лицейінде бір оқу жылы робототехника мұғалімі болды.</span></li>
-            <li><b>2023</b><span>Ол жаттықтырған команда RoboCup Kazakhstan Open жарысының OnStage санатында 1‑орын алды. Руслан да сол командада болған.</span></li>
-            <li><b>2023</b><span>Осы жылдан бері Harmony STEAM School мектебінде оқушыларды FIRST LEGO League және FIRST Tech Challenge жарыстарына дайындайды.</span></li>
+        <div><p>AIDE идеясының авторы, бейнероликтердің сценарийін жазады. 2019 жылдан бері оқушыларды робототехникаға баулып, әлемдік жарыстарға дайындап келеді. Бұрын Kerneu Robotics-тің құрылтайшысы әрі иесі болған.</p>
+          <ul class="did rank">
+            <li><b>Жеңімпаз</b><span>FIRST Global Challenge: жүзден астам елдің құрамалары қатысатын әлемдік жарыста оқушыларымен бірге Shoqan Ualikhanov Award for International Journey марапатын жеңіп алды.</span></li>
+            <li><b>Финалист</b><span>АҚШ-тағы FIRST WPI US Open жарысының басты марапаты — Champion’s Award.</span></li>
+            <li><b>1‑орын</b><span>RoboCup Kazakhstan Open 2023, OnStage санаты. Командада Руслан да болған.</span></li>
+            <li><b>Үздік</b><span>Daryn FIRST Championship жарысында «Үздік жаттықтырушы» марапатын алды.</span></li>
           </ul></div>
       </div>
       <div class="mate">
         <div class="face" aria-hidden="true">РО</div>
-        <div><span class="tag">Тең құрылтайшы</span><h3>Руслан Огай</h3><p class="edu">Назарбаев Университетінің студенті, мамандығы — робототехника</p></div>
-        <div><p>Сабақтарды құрастырады: 3D-модельдерін, ойындары мен тәжірибелерін жасайды. Мектепте жүргенде робототехникадан халықаралық жарыстарға қатысқан.</p>
+        <div><span class="tag">Тең құрылтайшы</span><h3>Руслан Огай</h3><p class="edu">Назарбаев Университетінің студенті, мамандығы — робототехника</p><p class="ln"><a href="https://www.linkedin.com/in/ruslaan1540/" target="_blank" rel="noopener">LinkedIn парақшасы</a></p></div>
+        <div><p>Сабақтардың 3D-модельдерін, ойындары мен тәжірибелерін жасайды. Қазақстан атынан АҚШ пен Оңтүстік Кореяда өткен үш халықаралық жарысқа шыққан, командасымен екі рет ел чемпионы атанған.</p>
           <ul class="did">
-            <li><b>2023</b><span>АҚШ-та өткен FIRST LEGO League US Open жарысының басты номинациясы — Champions Award бойынша командасымен бірге 3‑орын алды. Қазақстан командасы бұл марапатқа <a href="https://turantimes.kz/qogam/43568-araandyly-oushylar-ash-ta-tken-robototehnika-chempionatynda-zhldeger-atandy.html" target="_blank" rel="noopener">тұңғыш рет</a> қол жеткізді.</span></li>
-            <li><b>2023</b><span>Оңтүстік Кореяда өткен RoboCup Asia-Pacific жарысына қатысты.</span></li>
-            <li><b>2025</b><span>Хьюстонда өткен FIRST Championship әлем чемпионатына қатысты.</span></li>
+            <li><b>2025</b><span>Хьюстондағы FIRST Championship әлем чемпионатында Қазақстан намысын қорғады. Оған <a href="https://dknews.kz/ru/dk-life/357640-7-komand-iz-kazahstana-predstavlyayut-stranu-na" target="_blank" rel="noopener">110 елден 50 мың қатысушы</a> жиналды.</span></li>
+            <li><b>2025</b><span>Central Asia FIRST Championship: командасымен <a href="https://www.gov.kz/memleket/entities/karaganda/press/news/details/946984?lang=ru" target="_blank" rel="noopener">Inspire Award пен Winning Alliance</a> марапаттарын жеңіп алып, әлем чемпионатына жолдама алды.</span></li>
+            <li><b>2023</b><span>Оңтүстік Кореядағы RoboCup Asia-Pacific халықаралық жарысында Judges’ Choice Award марапатын алды.</span></li>
+            <li><b>2023</b><span>АҚШ-тағы FIRST LEGO League US Open: командасымен басты номинация — Champions Award бойынша 3‑орын алды. Қазақстан командасы бұл марапатқа <a href="https://turantimes.kz/qogam/43568-araandyly-oushylar-ash-ta-tken-robototehnika-chempionatynda-zhldeger-atandy.html" target="_blank" rel="noopener">тұңғыш рет</a> қол жеткізді.</span></li>
           </ul></div>
       </div>
       <div class="mate">
@@ -620,8 +623,8 @@ window.addEventListener('pageshow',function(e){if(e.persisted)aideTop()});
 
 <section class="contact" id="contact">
   <div class="wrap">
-    <h2>AIDE сабақтарына қолдау көрсетіңіз</h2>
-    <p class="lead">AIDE сабақтары алдымен № 110 мектепте өтеді. Бізге жазыңыз: сабақтарды бірге ашып көрсетіп, сұрақтарыңызға жауап береміз.</p>
+    <h2>Әр балаға түсінікті сабақты бірге жеткізейік</h2>
+    <p class="lead">Алдымен № 110 мектептен бастаймыз, ал келесі мектептерге сіздің қолдауыңызбен жетеміз. Бізге жазыңыз: сабақтарды бірге ашып көрсетіп, сұрақтарыңызға жауап береміз.</p>
     <p class="who">Абдулла Мурзахметов, AIDE құрылтайшысы</p>
     <div class="btns"><a class="btn sun" href="https://wa.me/77086926576" target="_blank" rel="noopener">WhatsApp-қа жазу</a>
 <a class="btn" href="tel:+77086926576">Қоңырау шалу: +7 708 692 65 76</a></div>
