@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Механикалық жұмыс. Қуат, физика 7-сынып</title>
+<link rel="stylesheet" href="../_lib/physics.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="w"><a class="brand" href="#cover">AIDE</a><div class="bar" aria-hidden="true"><i id="pbar"></i></div><span id="ptext" aria-live="polite"></span></div></header>
+<main>
+<section id="cover"><div id="cvs"></div><div class="ttl"><h1>Ұстап тұру ауыр. Ал&nbsp;жұмыс нөлге тең.</h1><div class="ctl"><p>Шаңырақтың массасы 20 кг. Торы оны 3 м биікке көтерсін. Жылқыны жарты жолда тоқтатып, екі санға қара.</p><div class="cnt"><div>жұмыс<b id="cva"></b></div><div>уақыт<b id="cvt"></b></div></div><button class="btn main" id="cvb"></button><p id="cvn" aria-live="polite"></p></div></div></section>
+
+<section id="hook" class="s snw"><div class="w">
+  <h2>Сен қалай ойлайсың?</h2>
+  <div class="tb"><div class="sch" id="hkv"></div><div><p class="def">Аружан мен Ата баспалдақпен 9 м биіктікке көтерілді. Кім көп жұмыс істеді және кім қуаттырақ?</p><div class="opts" id="pred"></div><p class="hint" id="predfb" aria-live="polite"></p></div></div>
+  <h3 class="gap" id="map">Жоспар</h3><nav id="route" aria-label="Сабақтың аялдамалары"></nav>
+</div></section>
+
+<section id="film" class="s nig"><div class="w"><h2>Боранға дейін шаңырақ көтеру</h2>
+  <p class="def">Ата фургонды бар күшімен итеріп тұр, ал жұмыс нөлге тең. Неге? Аружан, Ата және Торы ат киіз үйді қалай тігетінін көр.</p>
+  <figure class="vid gap2"><video controls playsinline preload="none" poster="video/rabota.jpg" src="video/zhumys.mp4" aria-label="«Жұмыс және қуат» ролигі (қазақ тілінде)"></video><figcaption><b>Жұмыс және қуат</b><span>1 минут 56 секунд, қазақ тілінде, субтитрі бар. Сабақта да сол кейіпкерлер мен сандар болады.</span></figcaption></figure>
+</div></section>
+
+<section id="s1" class="s och"><div class="w"><h2>Жұмыс қашан бар</h2>
+  <p class="def">Өмірде кез келген істі жұмыс дейміз. Физикада қатаңырақ: дене күштің әсерінен орын ауыстырса ғана механикалық жұмыс істеледі.</p>
+  <div class="seg gap2" id="wks"></div>
+  <div class="sch wide gap3" id="wkv"></div>
+  <div class="chk3" id="wkk" aria-live="polite"></div><p id="wkn" class="lead" aria-live="polite"></p>
+  <h3 class="gap">Тек адам ғана жұмыс істемейді</h3>
+  <div class="g3 gap3"><figure><div class="sch" id="fg1"></div><figcaption>Құмырсқа қиқымды сүйреп барады, қиқым қозғалып келеді.</figcaption></figure><figure><img src="illus/p/fall.webp" alt="Су бөгеттен құлап жатыр" loading="lazy" class="ph"><figcaption>Құлаған су электр станциясының турбинасын айналдырады.</figcaption></figure><figure><div class="sch" id="fg2"></div><figcaption>Зымыранның қозғалтқыштары оны ғарышқа көтереді.</figcaption></figure></div>
+  <div class="gap" data-quiz="s1"></div>
+</div></section>
+
+<section id="s2" class="s snw"><div class="w"><h2>Күш және жол</h2>
+  <p class="def">Жұмыс күшке де, жолға да тура пропорционал: күш екі есе артса, жұмыс та екі есе артады. Екеуін өзгертіп, тіктөртбұрышқа қара.</p>
+  <div class="sch wide gap2" id="slv"></div>
+  <div class="tb rev gap3"><div>
+    <label class="bl"><span class="fl">F күші: <span id="slfl"></span></span><input type="range" id="slf" min="50" max="400" step="50" value="200"></label>
+    <label class="bl gap3"><span class="fl">s жолы: <span id="slsl"></span></span><input type="range" id="sls" min="0" max="10" step="1" value="4"></label>
+    <div class="vals" id="slk" aria-live="polite"></div><p id="sln" class="lead" aria-live="polite"></p></div><div id="slg" class="grf plate"></div></div>
+  <div class="fbox gap"><p class="big">A = F · s</p><div><p class="lead">A – жұмыс, F – қозғалыс бағытындағы күш, s – жол.</p>
+    <details><summary>Неге көбейтеміз</summary><div><p>Күш 2 есе артты – жұмыс 2 есе артты. Жол 3 есе артты – жұмыс 3 есе артты. Көбейтінді дәл осылай өзгереді. Суретте бұл – қабырғалары F және s тіктөртбұрыштың ауданы.</p></div></details>
+    <details><summary>Формула қашан дұрыс</summary><div><p>Күштің бағыты дененің қозғалысымен бірдей болып, күш өзгермесе. Күш бұрышпен бағытталса, басқа формула керек. Оны жоғары сыныптарда оқиды.</p></div></details>
+    <details><summary>Күшті немесе жолды қалай табады</summary><div><p>F = <span class="fr"><i>A</i><i>s</i></span>, s = <span class="fr"><i>A</i><i>F</i></span></p></div></details></div></div>
+  <h3 class="gap">Бір джоуль</h3>
+  <p class="lead">1 Н күш денені 1 м-⁠ге жылжытты: жұмыс 1 Н · 1 м = 1 Дж. 100 г шоколадты 1 метрге көтеруге шамамен осынша жұмыс керек. Бірлік ағылшын ғалымы Джеймс Джоульдің құрметіне аталған.</p>
+  <dl class="units"><div><dt>1 кДж</dt><dd>1000 Дж = 10³ Дж</dd></div><div><dt>1 мДж</dt><dd>0,001 Дж = 10<sup>−3</sup> Дж</dd></div><div><dt>1 мкДж</dt><dd>0,000 001 Дж = 10<sup>−6</sup> Дж</dd></div></dl>
+  <div class="gap" data-quiz="s2"></div>
+</div></section>
+
+<section id="s3" class="s nig"><div class="w"><h2>Жүкті көтеру</h2>
+  <p class="def">Торы шаңырақты бірқалыпты көтеріп келеді. Күш қандай жұмыс істейді? Формуланы A = F · s арқылы шығарайық.</p>
+  <div class="tb gap2"><div class="sch" id="drv"></div><div id="drt" aria-live="polite"></div></div>
+  <h3 class="gap">Жәшікті көтер</h3>
+  <div class="tb rev"><div>
+    <label class="bl"><span class="fl">m массасы: <span id="lfml"></span></span><input type="range" id="lfm" min="10" max="100" step="10" value="50"></label>
+    <label class="bl gap3"><span class="fl">h биіктігі: <span id="lfhl"></span></span><input type="range" id="lfh" min="0" max="10" step="1" value="4"></label>
+    <div class="vals" id="lfk" aria-live="polite"></div><p id="lfn" class="lead" aria-live="polite"></p><p class="hint">Күштің орнына килограммен берілген массаны қоюға болмайды. Алдымен оны мынаған көбейт: g = 9,8 <span class="fr"><i>Н</i><i>кг</i></span>.</p></div><div class="sch bare" id="lfv"></div></div>
+  <details class="gap2"><summary>Формула қашан дұрыс және одан нені табуға болады</summary><div><p>Жүк бірқалыпты көтеріледі. Оны жұлқып көтерсе, күш m · g-ден үлкен болады.</p><p>m = <span class="fr"><i>A</i><i>g · h</i></span>, h = <span class="fr"><i>A</i><i>m · g</i></span></p></div></details>
+  <div class="gap" data-quiz="s3"></div>
+</div></section>
+
+<section id="s4" class="s crm"><div class="w"><h2>Қуат</h2>
+  <p class="def">Ата мен Торы массасы 20 кг бірдей шаңырақтарды 3 м-⁠ге көтеріп жатыр. Жұмыс бірдей: 196 Н · 3 м = 588 Дж. Ал уақыты әртүрлі.</p>
+  <details><summary>Қуат не үшін керек болды</summary><div><p>1940–1950 жылдары Қарағанды шахталарында көмір комбайндары пайда болды. Кенші бұл көмірді қолмен бірнеше сағат шабатын, ал комбайн тез бітіретін. Көмір сол, жұмыс сол, бірақ жұмыстың жылдамдығы әртүрлі. Осы үшін жаңа шама енгізілді, ол – қуат.</p></div></details>
+  <div class="sch wide gap2" id="pwv"></div>
+  <div class="tb rev gap3"><div>
+    <label class="bl"><span class="fl">Атаның уақыты: <span id="tl1"></span></span><input type="range" id="t1" min="3" max="24" step="3" value="12"></label>
+    <label class="bl gap3"><span class="fl">Торының уақыты: <span id="tl2"></span></span><input type="range" id="t2" min="3" max="24" step="3" value="3"></label>
+    <button class="btn main gap3" id="pwb">Жоғары жылжыту</button><p class="hint gap3">Экранда уақыт 3 есе тез жүреді.</p></div><div id="pwg" class="grf plate"></div></div>
+  <div class="vals" id="pwk" aria-live="polite"></div><p id="pwn" class="lead" aria-live="polite"></p>
+  <div class="fbox gap"><p class="big">N = <span class="fr"><i>A</i><i>t</i></span></p><div><p class="lead">N – қуат, A – жұмыс, t – уақыт. Қуат жұмыстың қаншалықты тез істелетінін көрсетеді: бір секундқа неше джоуль келеді.</p>
+    <details><summary>Неге уақытқа бөлеміз</summary><div><p>Торы 3 с ішінде 588 Дж жұмыс істеді. Демек, әр секундқа 588 : 3 = 196 Дж келеді. Уақыт аз болса, әр секундтағы жұмыс көп болады.</p></div></details>
+    <details><summary>Бір ватт</summary><div><p>1 Вт – 1 с ішінде 1 Дж жұмыс істелетін қуат: 1 Вт = <span class="fr"><i>1 Дж</i><i>1 с</i></span>.</p><p>1 кВт = 1000 Вт = 10³ Вт. 1 МВт = 1 000 000 Вт = 10⁶ Вт.</p><p>1 мВт = 0,001 Вт = 10<sup>−3</sup> Вт. 1 мкВт = 0,000 001 Вт = 10<sup>−6</sup> Вт.</p><p>Бірлік өнертапқыш Джеймс Уаттың (1736–1819) құрметіне аталған.</p></div></details></div></div>
+  <h3 class="gap">Орташа қуат</h3>
+  <div class="two"><div id="avg" class="grf"></div><div><p class="lead">Адам бірде асығады, бірде демалады. Әр секундта ол әртүрлі жұмыс істейді.</p><p class="lead">Сондықтан бүкіл жұмысты бүкіл уақытқа бөледі. Сонда орташа қуат шығады, графикте ол үзік сызықпен көрсетілген: N<sub>орт</sub> = <span class="fr"><i>A</i><i>t</i></span>.</p></div></div>
+  <div class="gap" data-quiz="s4"></div>
+</div></section>
+
+<section id="s5" class="s snw"><div class="w"><h2>Кім қуаттырақ</h2>
+  <p class="def">Адамнан зымыранға дейін. Кімді сынайтыныңды таңда.</p>
+  <div class="seg gap2" id="whs"></div>
+  <div class="tb gap3"><div class="sch" id="whv"></div><div><div class="vals mt0" id="whk" aria-live="polite"></div><p class="lead" id="whn" aria-live="polite"></p>
+    <h3 class="gap2">Қандай жұмыс?</h3><label class="bl"><span class="fl">t уақыты: <span id="whl"></span></span><input type="range" id="wht" min="1" max="60" step="1" value="10"></label><p class="lead" id="wha" aria-live="polite"></p><p class="hint">Мына формуладан N = <span class="fr"><i>A</i><i>t</i></span> шығатыны: A = N · t және t = <span class="fr"><i>A</i><i>N</i></span>.</p></div></div>
+  <h3 class="gap">Қуат және жылдамдық</h3>
+  <div class="tb"><div class="sch" id="nfp"></div><div id="nfv" aria-live="polite"></div></div>
+  <h3 class="gap">Құлаған судың қуаты</h3>
+  <div class="two top"><img src="illus/p/hydro.webp" alt="Бөгеттің қимасы: су құбырмен турбинаға барады" class="ph" loading="lazy"><div><p class="lead">Биіктігі 25 м бөгеттен минут сайын 120 м³ су құлайды.</p><p>Судың массасы: 1000 · 120 = 120 000 кг.</p><p>Бір минуттағы жұмыс: A = m · g · h = 120 000 · 9,8 · 25 = 29 400 000 Дж.</p><p>N = <span class="fr"><i>29 400 000</i><i>60</i></span> = 490 000 Вт ≈ 0,5 МВт.</p></div></div>
+  <div class="gap" data-quiz="s5"></div>
+</div></section>
+
+<section id="lab" class="s nig"><div class="w"><h2>Зертхана</h2>
+  <p class="def">Аспаптардың көрсеткішін оқы, есепте және тексер. Нәтижелер сақталады.</p>
+  <div class="seg gap2" id="lbt"></div><div id="lbb" class="gap2"></div>
+</div></section>
+
+<section id="games" class="s och"><div class="w"><h2>Ойындар</h2>
+  <div class="mine" id="mine"><img src="illus/mine.webp" alt="«Шахта» ойыны: кейіпкер жыныс қазып жатыр, қасында жүкшығырдың шелегі тұр" loading="lazy"><div><h3>Шахта</h3><p class="lead">Тереңге қаз, кен жина және оны жүкшығырмен көтер. Жүкшығырға неше джоуль беру керек, қай мотор үлгереді – өзің есептейсің. Қателессең, шелек тұрып қалады.</p><button class="btn main" id="mineb">Шахтаға түсу</button><p class="hint" id="minem" aria-live="polite"></p><p class="hint">Ойын бүкіл экранға ашылады. Компьютерде WASD пернелерімен жүр, тінтуірмен қаз.</p></div></div>
+  <div class="gm gap" id="g1"><div class="gh"><h3>Краншы</h3><span class="rec"></span></div><div class="stg"><canvas></canvas><div class="ov"></div></div><div class="pad"><button class="btn main">Басып тұр: көтеру</button></div></div>
+  <div class="gm gap" id="g2"><div class="gh"><h3>Жұмыс бар ма, жоқ па?</h3><span class="rec"></span></div><div class="stg"><canvas></canvas><div class="ov"></div></div><div class="pad"><button class="btn">Жұмыс жоқ</button><button class="btn">Жұмыс бар</button></div></div>
+  <div class="gm gap" id="g3"><div class="gh"><h3>Қуат жарысы</h3><span class="rec"></span></div><label class="mass">Сенің массаң, кг <input class="num" id="g3m" inputmode="decimal" value="45" autocomplete="off"></label><div class="stg"><canvas></canvas><div class="ov"></div></div><div class="pad"><button class="btn">Сол</button><button class="btn">Оң</button></div></div>
+</div></section>
+
+<section id="tasks" class="s snw"><div class="w"><h2>Есеп шығарамыз</h2>
+  <details><summary>Алдымен үлгіге қара</summary><div class="two top"><div class="sch" id="exv"></div><div>
+    <p>Көлемі 0,5 м³ гранит тасты 20 м биіктікке бірқалыпты көтерді. Қандай жұмыс істелді? Граниттің тығыздығы 2500 <span class="fr"><i>кг</i><i>м³</i></span>.</p>
+    <ol class="ex" id="ex"><li>Масса: m = ρ · V = 2500 · 0,5 = 1250 кг</li><li>Күш: F = m · g = 1250 · 9,8 = 12 250 Н</li><li>Жұмыс: A = F · h = 12 250 · 20 = 245 000 Дж</li><li><b>Жауабы: 245 кДж.</b></li></ol>
+    <button class="btn main" id="exn">Шығаруды бастау</button></div></div></details>
+  <p class="gap2">Барлық есеп оқулықтың 7.1-жаттығуынан, оңайынан қиынына қарай. Кез келген алтауын шығар.</p>
+  <div class="tabs" id="ttabs"></div><div class="two top" id="task"></div>
+</div></section>
+
+<section id="path" class="s nig"><div class="w"><h2>Ғалым жолы</h2>
+  <p class="def">Адамдар жұмыс пен қуатты өлшеуді қалай үйренді? Алдымен өзің шеш, содан кейін шын мәнінде қалай болғанын біл.</p>
+  <div class="seg chn gap2" id="chn"></div><div id="chb"></div>
+</div></section>
+
+<section id="refl" class="s och"><div class="w"><h2>Болжамыңды еске түсір</h2><img src="illus/yurtin.webp" alt="Ата мен Аружан киіз үйде от басында жылынып отыр" class="ph still" loading="lazy"><div class="two top"><div id="reflt" class="lead"></div>
+  <div><p class="fl">Штангист штанганы басынан жоғары ұстап тұр және шаршап барады. Неге штангаға қатысты механикалық жұмыс нөлге тең? Досыңа түсіндір, 5 сөйлемнен асырма.</p><textarea id="refw" aria-label="Жұмыс неге нөлге тең"></textarea><p class="hint" id="refh" hidden>Өзіңді тексер: «күш», «жол», «қозғалмайды» деген сөздер бар ма?</p></div></div>
+  <details class="gap2"><summary>Өзіңді тексеруге арналған сұрақтар</summary><div><ol class="qs"><li>Механикалық жұмыс деген не? Ол қашан істеледі?</li><li>Күш әсер етеді, ал дене қозғалмайды. Жұмыс бар ма? Дене күшсіз қозғалып барады. Ал енді ше?</li><li>Жұмысты қай формуламен табады? Оны сөзбен оқы.</li><li>Жұмыстың бірлігі қалай аталады?</li><li>Қуат не үшін керек болды?</li><li>Қуат деген не және оны қалай табады?</li><li>Қуаттың бірлігі қандай?</li></ol></div></details></div></section>
+
+<section id="sum" class="s snw"><div class="w"><h2>Сабақтың ең бастысы</h2>
+  <div class="ring"><img src="illus/ring.webp" alt="" loading="lazy"><div id="ringf"></div></div>
+  <div class="sum3 gap2" id="sum3"></div>
+  <p class="lead gap2">Тағы екі пайдалы формула: A = N · t және N = F · v. Жұмыс джоульмен, қуат ваттпен өлшенеді.</p>
+  <h3 class="gap">Сенің нәтижең</h3><ul id="stk"></ul>
+  <h3 class="gap" id="home">Үй тапсырмасы</h3><div id="hw"></div>
+  <h3 class="gap">Өз қуатыңды өлше</h3>
+  <p class="lead">Баспалдақ, рулетка және секундомер керек. Тәжірибені ересек адаммен немесе досыңмен жаса.</p>
+  <div class="dv" id="jar"></div>
+  <details class="gap2" id="project" open><summary>Есептеу</summary><div><div class="row" id="btin"></div><p class="lead gap2" id="btout" aria-live="polite"></p><p class="fl gap2">Енді баяу көтеріл. Не өзгерді: жұмыс па, қуат па? Неге?</p><textarea id="btx" aria-label="Баспалдақтағы тәжірибенің қорытындысы"></textarea></div></details>
+  <details><summary>Үш тілдегі сөздер</summary><div><table class="words"><tr><th>Қазақша</th><th>Орысша</th><th>English</th></tr><tr><td>механикалық жұмыс</td><td>механическая работа</td><td>mechanical work</td></tr><tr><td>қуат</td><td>мощность</td><td>power</td></tr><tr><td>орташа қуат</td><td>средняя мощность</td><td>average power</td></tr><tr><td>күш</td><td>сила</td><td>force</td></tr><tr><td>жол</td><td>путь</td><td>distance</td></tr><tr><td>уақыт</td><td>время</td><td>time</td></tr><tr><td>қозғалтқыш</td><td>двигатель</td><td>engine</td></tr><tr><td>көтергіш кран</td><td>подъёмный кран</td><td>crane</td></tr></table></div></details>
+</div></section>
+</main>
+<footer><div class="w"><p>AIDE. Физика, 7-сынып, §29. Оқулық бойынша: Р. Башарұлы, С. Тезекеев, Н. Ахметжанова. Физика, 7-сынып. Алматы, «Атамұра», 2025.</p><p>Суреттерді AIDE командасы дайындады, бір бөлігі жасанды интеллектпен салынды.</p></div></footer>
+<script src="app.js"></script><script src="games.js"></script><script src="mine.js"></script>
+</body>
+</html>
