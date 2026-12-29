@@ -268,7 +268,7 @@ footer{background:var(--pine-2);color:var(--on-pine);font-size:13px;padding:22px
 .crew{margin-top:8px;border-top:2px solid var(--ink)}
 .pair{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}
 .pair .mate{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:26px;padding:40px 0 48px;align-content:start}
-.mate.solo{border-top:1px solid var(--line);padding-top:40px;display:grid;grid-template-columns:1fr 1fr;column-gap:64px;align-items:center}
+.mate.solo{border-top:1px solid var(--line);padding:40px 0 8px;display:grid;grid-template-columns:1fr 1fr;column-gap:64px;align-items:center}.lc{display:grid;gap:26px}.solo .did{padding:0 0 0 40px;border:0;border-left:1px solid var(--line);gap:20px}
 .mhead{display:grid;grid-template-columns:160px 1fr;gap:26px;align-items:center}
 .face{width:160px;height:176px;border:2px solid var(--ink);border-radius:20px;overflow:hidden;background:var(--pine);color:var(--on-pine);display:grid;place-items:center;font:700 48px/1 var(--display)}
 .face img{width:100%;height:100%;object-fit:cover;display:block}
@@ -312,7 +312,7 @@ footer{background:var(--pine-2);color:var(--on-pine);font-size:13px;padding:22px
 .kaspi{margin-top:36px;padding:26px 28px;border:2px solid var(--on-pine);border-radius:20px;max-width:640px}.kaspi h3{margin:0 0 8px;font-size:24px;color:var(--white)}.kaspi p{margin:0;color:var(--on-pine);font-size:17px}.krow{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:18px}.krow b{font:700 26px/1.2 var(--display);color:var(--white);white-space:nowrap;user-select:all}.krow .btn{cursor:pointer}@media (max-width:640px){.kaspi{padding:22px 18px}.krow .btn{width:100%}}
 .about{display:grid;grid-template-columns:1fr 210px;gap:56px;align-items:center;margin-bottom:40px}
 .about h2{margin-bottom:20px}
-@media (max-width:1020px){.modes{grid-template-columns:1fr}.road li{grid-template-columns:52px 1fr;gap:10px 18px}.road li::before{grid-row:span 3}.pair,.mate.solo{grid-template-columns:1fr}.pair .mate{display:flex;flex-direction:column;align-items:stretch}.pair .mate+.mate{border-top:1px solid var(--line)}.mate.solo{row-gap:22px}.cv{align-self:stretch}}
+@media (max-width:1020px){.modes{grid-template-columns:1fr}.road li{grid-template-columns:52px 1fr;gap:10px 18px}.road li::before{grid-row:span 3}.pair{grid-template-columns:1fr}.mate.solo{display:flex;flex-direction:column;align-items:stretch}.lc{display:contents}.solo .did{order:2;padding:22px 0 0;border-left:0;border-top:1px solid var(--line);gap:14px}.solo .cv{order:3}.pair .mate{display:flex;flex-direction:column;align-items:stretch}.pair .mate+.mate{border-top:1px solid var(--line)}.mate.solo{row-gap:22px}.cv{align-self:stretch}}
 @media (max-width:640px){.mode .view{height:250px}.phone{height:236px;width:150px}.phone p{font-size:13.5px;padding:12px 11px}.board{width:88%;border-width:7px}.board p{font-size:14px;padding:10px 12px}.mode .in{padding:22px 20px 26px}.mode.school .in{grid-template-columns:1fr}.also{grid-template-columns:1fr;gap:22px}.about{grid-template-columns:1fr;gap:26px}.mhead{grid-template-columns:112px 1fr;gap:18px}.face{width:112px;height:124px;font-size:34px;border-radius:16px}.mhead h3{font-size:22px}.pair .mate{padding:30px 0 36px;row-gap:22px;gap:22px}.did li{grid-template-columns:84px 1fr;gap:12px}}
 </style>
 <script>
@@ -655,8 +655,17 @@ window.addEventListener('pageshow',function(e){if(e.persisted)aideTop()});
         </article>
       </div>
       <article class="mate solo">
-        <div class="mhead"><div class="face"><img src="img/team-3.jpg" width="400" height="440" alt="Әбіл Мансұр Қанатұлы" loading="lazy"></div><div><span class="tag">Команда мүшесі</span><h3>Әбіл Мансұр Қанатұлы</h3><p class="edu">Кипрдегі университеттің студенті</p></div></div>
-        <p>Физика сабақтарын жаңартып жатыр.</p>
+        <div class="lc">
+          <div class="mhead"><div class="face"><img src="img/team-3.jpg" width="400" height="440" alt="Әбіл Мансұр Қанатұлы" loading="lazy"></div><div><span class="tag">Команда мүшесі</span><h3>Әбіл Мансұр Қанатұлы</h3><p class="edu">Кипрдегі Eastern Mediterranean University студенті, мамандығы — құрылыс инженериясы</p></div></div>
+          <p>7‑сыныптың физика сабақтарын 3D-көріністермен, ойындармен жаңартып жатыр. Болашақ құрылыс инженері, AutoCAD бағдарламасында жұмыс істей алады.</p>
+          <a class="cv" href="tuiindeme/mansur.html" data-lesson="Әбіл Мансұр Қанатұлы, түйіндеме"><img src="img/cv-3.webp" width="600" height="640" alt="" loading="lazy"><span><b>Түйіндемесін ашу</b><small>Білімі, тәжірибесі, тілдері</small></span></a>
+        </div>
+        <ul class="did">
+          <li><b>Жеңімпаз</b><span>FIRST Global Challenge әлемдік жарысында Shoqan Ualikhanov Award for International Journey марапатын жеңіп алды.</span></li>
+          <li><b>IELTS 7</b><span>Ағылшын тілін C1 деңгейінде біледі.</span></li>
+          <li><b>4 тіл</b><span>Қазақ және орыс тілдерін ана тіліндей біледі, ағылшынша еркін сөйлейді, түрік тілін үйреніп жүр.</span></li>
+          <li><b>Мектебі</b><span>Астанадағы Ә. Бөкейхан атындағы Binom мектебін бітірген.</span></li>
+        </ul>
       </article>
     </div>
   </div>
