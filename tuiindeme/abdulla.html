@@ -26,10 +26,12 @@
 
 :root{--pine:#1D4435;--paper:#F3F6F4;--ink:#13201A;--muted:#53635B;--on-pine:#D5E3DB;--line:#CBD8D0;--display:"Rubik",system-ui,sans-serif;--body:"Golos Text",system-ui,sans-serif}
 *{box-sizing:border-box}
+a{color:var(--pine)}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 var(--body)}
 main{max-width:1000px;margin:32px auto;background:#fff;border:2px solid var(--ink);border-radius:20px;overflow:hidden}
 header{background:var(--pine);color:#fff;display:grid;grid-template-columns:168px 1fr;gap:32px;align-items:center;padding:36px 44px}
 header img{width:168px;height:185px;object-fit:cover;border-radius:16px;display:block}
+.ini{width:168px;height:185px;border-radius:16px;background:var(--on-pine);color:var(--pine);display:grid;place-items:center;font:700 58px/1 var(--display)}
 h1{font:700 40px/1.08 var(--display);margin:0 0 12px;text-wrap:balance}
 header p{margin:0;color:var(--on-pine);font-size:18px}
 header a{color:#fff;font-weight:600}
@@ -48,7 +50,7 @@ article li,.side li{margin:0 0 5px;font-size:16px}
 .aw ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 48px}
 .aw li{display:grid;grid-template-columns:88px 1fr;gap:14px;font-size:16px;line-height:1.45}
 .aw b{font:700 16px/1.45 var(--display);color:var(--pine)}
-@media (max-width:760px){main{margin:0;border:0;border-radius:0}header{grid-template-columns:104px 1fr;gap:18px;padding:24px 18px}header img{width:104px;height:118px}h1{font-size:26px}header p{font-size:16px}.cols{grid-template-columns:1fr;gap:8px;padding:28px 18px 0}.aw{padding:28px 18px 36px}.aw ul{grid-template-columns:1fr}}
+@media (max-width:760px){main{margin:0;border:0;border-radius:0}header{grid-template-columns:104px 1fr;gap:18px;padding:24px 18px}header img,.ini{width:104px;height:118px}.ini{font-size:36px}h1{font-size:26px}header p{font-size:16px}.cols{grid-template-columns:1fr;gap:8px;padding:28px 18px 0}.aw{padding:28px 18px 36px}.aw ul{grid-template-columns:1fr}}
 @media print{body{background:#fff;font-size:12pt}main{margin:0;border:0;max-width:none}header{print-color-adjust:exact;-webkit-print-color-adjust:exact}article,li{break-inside:avoid}}
 </style>
 </head>
