@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Күн жүйесі, физика 7-сынып</title>
+<link rel="stylesheet" href="../_lib/physics.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<header><div class="w"><a class="brand" href="#cover">AIDE</a><div id="pbar" aria-hidden="true"></div><span id="ptext" aria-live="polite"></span></div></header>
+<div id="odo" aria-hidden="true"><span>Күннен</span><b></b><span id="odl"></span></div>
+<main>
+<section id="cover"><div class="hd"><div class="ht"><p class="kk">Күн жүйесі</p><h1>Қай жерде бір тәулікте екі туған күн болады?</h1><p class="def" id="cvn" aria-live="polite"></p><div id="cvo" class="seg"></div></div></div></section>
+
+<section id="s1" class="c-sun"><div class="hd"><div class="ht"><h2>Күннің отбасы</h2><p class="def"><b>Күн жүйесі</b> – бұл Күн және оны айналатын аспан денелері: планеталар, астероидтар, кометалар, метеориттер.</p><p class="hint">Төмен түс: комета планетадан планетаға ұшады</p></div></div>
+<div class="pn">
+  <div class="vw"><div class="sim"><canvas id="famc" role="img" aria-label="Күн және планеталардың орбиталары"></canvas></div><div><h3>Жүйені жина</h3><p>Сегіз планета Күнді эллипс бойымен айналады, бұл – сәл созылған шеңбер. Мұндай жол <b>орбита</b> деп аталады. Планеталарды ретімен бас. Күнге ең жақынынан баста.</p><div class="seg gap3" id="famb"></div><p class="fb" id="famn" aria-live="polite"></p></div></div>
+  <div class="vw rv gap"><div><h3>Кезбені тап</h3><p>«Планета» сөзі грекше «кезбе» дегенді білдіреді. Жұлдыздар бір-біріне қатысты орнын өзгертпейді. Ал планеталар олардың арасында баяу жылжиды. Түндерді ауыстырып, кезбені тап.</p><label class="bl gap3"><span class="fl">Түн <span id="wdo"></span></span><input type="range" id="wdr" min="1" max="5" step="1" value="1"></label><div class="seg gap3" id="wdb"></div><p class="fb" id="wdn" aria-live="polite"></p></div><div class="sch" id="wdv"></div></div>
+  <p class="big gap2">Телескопсыз бес планета көрінеді: Меркурий, Шолпан, Марс, Юпитер және Сатурн.</p>
+  <div class="gap" data-quiz="s1"></div>
+</div></section>
+
+<section id="mer" class="c-mer"><div class="hd"><div class="ht"><h2>Меркурий</h2><p class="kk"><span lang="kk">Болпан, Кіші Шолпан</span></p><p class="def">Күнге ең жақын планета. Ол кішкентай әрі жеңіл, сондықтан ауаны ұстап тұра алмады. Оны көру қиын: ол әрқашан жарық Күннің жанында.</p><dl><div><dt>57 млн км</dt><dd>Күнге дейін</dd></div><div><dt>+400 °C</dt><dd>күндіз</dd></div><div><dt>−200 °C</dt><dd>түнде</dd></div></dl></div></div>
+<div class="pn">
+  <div class="vw"><div class="sim"><canvas id="merc" role="img" aria-label="Меркурий Күнді айналып жүр және өз осінен баяу бұрылады"></canvas></div><div><h3>Екі жылға созылатын тәулік</h3><p>Қызыл жалауша – бұл сен. Меркурий Күнді 88 жер тәулігінде айналып шығады. Ал өз осінен өте баяу айналады. Уақытты жылжытып, жалаушаны бақыла.</p><label class="bl gap3"><span class="fl">Өткен уақыт: <span id="mero"></span></span><input type="range" id="merr" min="0" max="176" step="1" value="0"></label><button class="btn main" id="merg">Уақытты жүргізу</button><div class="cnt gap3" id="merk"></div><p class="gap3" id="mern" aria-live="polite"></p></div></div>
+  <div class="ph gap"><img src="illus/p/mer.webp" alt="Меркурийдің беті: қара аспан, жұлдыздар және өте үлкен Күн"><div><h3>Ауасыз аспан</h3><p>Ауа жоқ, демек, бұлт та жоқ. Аспан күндіз де қара, онда жұлдыздар жанып тұрады. Үлкен Күннің айналасында оның тәжі көрінеді.</p><p>Жылуды ұстап тұратын ештеңе жоқ. Күн батса, аптап ыстықтың орнына қатты аяз келеді.</p></div></div>
+  <div class="gap" data-quiz="mer"></div>
+</div></section>
+
+<section id="ven" class="c-ven rt"><div class="hd"><div class="ht"><h2>Шолпан</h2><p class="kk"><span>Венера</span></p><p class="def">Өлшемі мен массасы Жердікіндей дерлік. Бірақ ол қалың ақ бұлттың астында жасырынып тұр.</p><dl><div><dt>107 млн км</dt><dd>Күнге дейін</dd></div><div><dt>+400 °C</dt><dd>бетінде</dd></div><div><dt>118 күн</dt><dd>бір тәулігі</dd></div></dl></div></div>
+<div class="pn">
+  <div class="vw rv"><div><h3>Бұлттың астына қара</h3><p>Көзбен де, телескоппен де бұлттан әрі көру мүмкін емес. Радиотолқындар көмектесті. Олар планетаның бетін және бір таңғаларлық нәрсені көрсетті: Шолпан басқа жаққа айналады.</p><div class="seg gap3" id="vens"></div><p class="gap3" id="venn" aria-live="polite"></p></div><div class="sim"><canvas id="venc" role="img" aria-label="Шолпан мен Жер әр жаққа айналады"></canvas></div></div>
+  <div class="gap" data-quiz="ven"></div>
+</div></section>
+
+<section id="ear" class="c-ear"><div class="hd"><div class="ht"><h2>Жер</h2><p class="kk"><span lang="kk">Біздің үйіміз</span></p><p class="def">Күннен үшінші планета. Бір тәулікте өз осінен бір рет, бір жылда Күнді бір рет айналады.</p><dl><div><dt>149 млн км</dt><dd>Күнге дейін</dd></div><div><dt>24 сағат</dt><dd>бір тәулік</dd></div><div><dt>1 жыл</dt><dd>бір айналым</dd></div></dl></div></div>
+<div class="pn">
+  <div class="vw"><div class="sim"><canvas id="earc" role="img" aria-label="Осі көлбеу Жер Күнді айналып жүр"></canvas></div><div><h3>Қыс неге болады</h3><p>Жердің осі көлбеу. Ол жыл бойы бір жаққа қарап тұрады. Сондықтан Күнге кейде солтүстік жарты шар, кейде оңтүстік жарты шар бұрылады.</p><label class="bl gap3"><span class="fl">Ай: <span id="earo"></span></span><input type="range" id="earr" min="0" max="11" step="1" value="5"></label><div class="seg gap3" id="ears"></div><p class="gap3" id="earn" aria-live="polite"></p></div></div>
+  <h3 class="gap">Жыл мезгілдерінің үш себебі</h3>
+  <ol class="tri"><li>Жер Күнді айнала қозғалады.</li><li>Жердің осі орбита жазықтығына көлбеу.</li><li>Қозғалғанда ось өзіне параллель болып қалады.</li></ol>
+  <div class="vw rv gap"><div><h3>Жердің айналуы өзен мен желден көрінеді</h3><p>Жер айналады, сондықтан жел тура жолынан ауытқиды. Солтүстік жарты шарда ол оңға, оңтүстікте солға бұрылады. Ал өзендер бір жағасын көбірек шаяды: солтүстік жарты шарда – оң жағасын.</p><p>Жердің Күнді айналатыны да көрінеді. Жақын жұлдыздар бір жылда аспанда сәл жылжиды. Мұны алғаш рет 1830-жылдары байқады.</p></div><div class="sch" id="winv"></div></div>
+  <div class="gap" data-quiz="ear"></div>
+</div></section>
+
+<section id="mar" class="c-mar rt"><div class="hd"><div class="ht"><h2>Марс</h2><p class="kk"><span lang="kk">Қызыл жұлдыз, Аңырақай</span></p><p class="def">Марстың диаметрі Жердікінен екі есе кіші. Бірақ онда да жыл мезгілдері бар: оның осі Жердікіндей дерлік көлбеу.</p><dl><div><dt>228 млн км</dt><dd>Күнге дейін</dd></div><div><dt>+20 °C</dt><dd>жазда күндіз</dd></div><div><dt>−125 °C</dt><dd>қыста түнде</dd></div></dl></div></div>
+<div class="pn">
+  <div class="vw rv"><div><h3>Жермен салыстыр</h3><div class="seg" id="mars"></div><div class="bars gap3" id="marb"></div><p class="gap3" id="marn" aria-live="polite"></p></div><div class="sim"><canvas id="marc" role="img" aria-label="Жер мен Марс бірдей масштабта қатар тұр"></canvas></div></div>
+  <div class="ph gap"><img src="illus/p/mars.webp" alt="Марс бетіндегі ровер"><div><h3>Марс бәріне неге керек</h3><p>Роботтар оның бетін суретке түсіреді, өлшеу жүргізеді және деректерді радиомен жібереді. Ғалымдар тіршілік іздерін іздейді.</p><p>Марстан келген бір метеориттен құртқа ұқсас өте кішкентай із табылды. Алдымен оны тасқа айналған тірі зат деп ойлады. Қазір ғалымдардың көбі бұған келіспейді.</p><p>Адамдар жақын онжылдықтарда Марсқа өздері түсуді армандайды.</p></div></div>
+  <div class="gap" data-quiz="mar"></div>
+</div></section>
+
+<section id="belt" class="c-belt"><div class="hd"><div class="ht"><h2>Тас жаңбыр</h2><p class="def">Күнді планеталардан басқа мыңдаған астероид айналады. Олар Марс пен Юпитердің арасында ең көп. Ондай тас Жерге түссе, оны <b>метеорит</b> деп атайды.</p></div></div>
+<div class="pn">
+  <div class="tri3 ev"><div><b>1908 жыл, Сібір</b><p>Тайганың үстінде аспан денесі жарылды. Жер сілкініп, өрт шықты, орман құлады. Соққы толқыны жер шарын айналып өтті.</p></div><div><b>Аризона, АҚШ</b><p>Метеорит ені шамамен 1265 м кратер қалдырды. Бұл – қатар қойылған 12 футбол алаңы. Ол шамамен 50 000 жыл бұрын құлаған.</p></div><div><b>Австралия</b><p>1947 жылы ұшақтан ені шамамен 840 м кратерді байқады. Ол да – метеориттің ізі.</p></div></div>
+  <div class="vw gap"><div class="sim"><canvas id="impc" role="img" aria-label="Метеорит құлап, кратер қалдырады"></canvas></div><div><h3>Өз метеоритіңді лақтыр</h3><p>Массасы мен жылдамдығын таңда. Кинетикалық энергия неғұрлым көп болса, кратер соғұрлым кең.</p><label class="bl gap3"><span class="fl">Масса: <span id="impmo"></span></span><input type="range" id="impm" min="5" max="100" step="5" value="20"></label><label class="bl"><span class="fl">Жылдамдық: <span id="impvo"></span></span><input type="range" id="impv" min="10" max="30" step="1" value="15"></label><button class="btn main" id="impg">Лақтыру</button><p class="gap3" id="impn" aria-live="polite"></p></div></div>
+  <h3 class="gap" id="labh">«Кратер» зертханасы</h3><p class="def">Метеорит мыңдаған жыл бұрын ұсақталып кеткен. Бірақ оның массасын шұңқырына қарап бағалауға болады. Мұны өзің қадам-қадаммен шығар.</p>
+  <div class="lbg gap2"><div class="crt"><img src="illus/p/crater.webp" alt="Шөлдегі кратер"><svg viewBox="0 0 1280 640" id="crv" role="img" aria-label="Кратердің өлшемдері"></svg></div><div id="lbf"></div></div>
+</div></section>
+
+<section id="jup" class="c-jup"><div class="hd"><div class="ht"><h2>Юпитер</h2><p class="kk"><span lang="kk">Есекқырған</span></p><p class="def">Ең үлкен планета. Юпитердің массасы Жердікінен 300 есе көп.</p><dl><div><dt>773 млн км</dt><dd>Күнге дейін</dd></div><div><dt>12 жыл</dt><dd>бір жылы</dd></div><div><dt>9 сағ 50 мин</dt><dd>бір тәулігі</dd></div></dl></div></div>
+<div class="pn">
+  <div class="vw"><div class="sim"><canvas id="jupc" role="img" aria-label="Юпитер және қатар тұрған Жердей планеталар"></canvas></div><div><h3>Қатарға неше Жер сыяды?</h3><p>Жерлерді бірінен кейін бірін Юпитердің бір шетінен екінші шетіне дейін қой.</p><label class="bl gap3"><span class="fl">Жер саны: <span id="jupo"></span></span><input type="range" id="jupr" min="0" max="11" step="1" value="0"></label><p class="gap3" id="jupn" aria-live="polite"></p></div></div>
+  <div class="tri3 gap"><div class="fact"><b>Жылдам зырылдауық</b><p>Алып планета өз осінен 10 сағатқа жетпей бір айналады. Басқа алып планеталар да жылдам айналады.</p></div><div class="fact"><b>Қыс та, жаз да жоқ</b><p>Юпитердің осі тік дерлік тұр. Сондықтан онда жыл мезгілдері ауыспайды.</p></div><div class="fact"><b>Ұзақ жыл</b><p>Юпитер Күнді бір айналғанша сен 12 жылға есейесің.</p></div></div>
+  <div class="gap" data-quiz="jup"></div>
+</div></section>
+
+<section id="sat" class="c-sat"><div class="hd"><div class="ht"><h2>Сатурн</h2><p class="kk"><span lang="kk">Қоңырқай</span></p><p class="def">Кең әрі жалпақ сақиналары бар планета. Олар оның экваторының жазықтығында жатыр.</p><dl><div><dt>1417 млн км</dt><dd>Күнге дейін</dd></div><div><dt>30 жыл</dt><dd>бір жылы</dd></div><div><dt>27°</dt><dd>сақиналарының көлбеулігі</dd></div></dl></div></div>
+<div class="pn">
+  <div class="vw"><div class="sim"><canvas id="satc" role="img" aria-label="Сатурн: сақиналары бірде кең ашылады, бірде қырынан көрінеді"></canvas></div><div><h3>Сақиналар қайда кетеді?</h3><p>Сатурн Жерден осылай көрінеді. Уақытты жылжытып, сақиналар көрінбей кете жаздайтын жылды тап.</p><label class="bl gap3"><span class="fl">Өткен уақыт: <span id="sato"></span></span><input type="range" id="satr" min="0" max="30" step="0.5" value="5"></label><p class="gap3" id="satn" aria-live="polite"></p></div></div>
+  <div class="gap" data-quiz="sat"></div>
+</div></section>
+
+<section id="ura" class="c-ura rt"><div class="hd"><div class="ht"><h2>Уран</h2><p class="def">Бұл планета бүйірінен жатып айналады. Оның осі орбита жазықтығында жатыр деуге болады: арасындағы бұрыш бар болғаны 8°.</p><dl><div><dt>2752 млн км</dt><dd>Күнге дейін</dd></div><div><dt>84 жыл</dt><dd>бір жылы</dd></div><div><dt>−190 °C</dt><dd>жоғарғы бұлттарда</dd></div></dl></div></div>
+<div class="pn">
+  <div class="vw rv"><div><h3>21 жылға созылатын жаз</h3><p>Нүкте – Уранның полюсі. Планетаны Күнді айналдыра жүргіз де, полюс қашан жарықта, қашан қараңғыда болатынын бақыла.</p><label class="bl gap3"><span class="fl">Өткен уақыт: <span id="urao"></span></span><input type="range" id="urar" min="0" max="84" step="1" value="0"></label><p class="gap3" id="uran" aria-live="polite"></p></div><div class="sim"><canvas id="urac" role="img" aria-label="Бүйірінен жатқан Уран Күнді айналып жүр"></canvas></div></div>
+  <p class="big gap2">Шолпан мен Уран кері жаққа айналады. Қалған алты планета өз осінен де, Күнді де бір бағытта айналады.</p>
+  <div class="gap" data-quiz="ura"></div>
+</div></section>
+
+<section id="nep" class="c-nep"><div class="hd"><div class="ht"><h2>Нептун</h2><p class="def">Оны көзбен емес, қағаз бетінде тапты. Алдымен орнын есептеп, содан кейін телескопты бағыттады.</p><dl><div><dt>4469 млн км</dt><dd>Күнге дейін</dd></div><div><dt>1846 жыл</dt><dd>ашылған жылы</dd></div><div><dt>−220 °C</dt><dd>жоғарғы бұлттарда</dd></div></dl></div></div>
+<div class="pn">
+  <div class="vw"><div class="sch" id="nepv"></div><div><h3>Көрінбейтін планетаны тап</h3><p>Ақ нүктелер – Уранды шын мәнінде көрген жерлер. Ол есептелген жолынан ауытқып отырды. Демек, оны бірдеңе тартып тұр. Сызық барлық нүктеден өткенше көрінбейтін планетаны жылжыт.</p><label class="bl gap3"><span class="fl">Көрінбейтін планетаның орны: <span id="nepo"></span></span><input type="range" id="nepr" min="0" max="355" step="5" value="20"></label><p class="fb" id="nepn" aria-live="polite"></p><p class="sm">Бұл – сызба. Ауытқу көп есе үлкейтілген.</p></div></div>
+  <div class="gap" data-quiz="nep"></div>
+</div></section>
+
+<section id="plu" class="c-plu rt"><div class="hd"><div class="ht"><h2>Плутон және кометалар</h2><p class="def">Клайд Томбо Плутонды 1930 жылы ашты. Оны тоғызыншы планета деп есептеді. 2006 жылы ғалымдар оны <b>ергежейлі планета</b> деп шешті.</p><dl><div><dt>6 млрд км</dt><dd>Күнге дейін</dd></div><div><dt>248 жыл</dt><dd>бір жылы</dd></div><div><dt>№ 134340</dt><dd>астероидтар тізімінде</dd></div></dl></div></div>
+<div class="pn">
+  <div class="vw rv"><div><h3>Комета құйрығы қайда қарайды?</h3><p>Галлей кометасы Күнге 76 жылда бір рет қайтып келеді. Біз де осындай кометамен ұшып келдік. Оны бүкіл жолымен жүргіз.</p><label class="bl gap3"><span class="fl">Өткен уақыт: <span id="como"></span></span><input type="range" id="comr" min="0" max="76" step="0.5" value="0"></label><button class="btn main" id="comg">Кометаны жіберу</button><p class="gap3" id="comn" aria-live="polite"></p></div><div class="sim"><canvas id="comc" role="img" aria-label="Комета созылған орбитамен қозғалады"></canvas></div></div>
+  <div class="gap" data-quiz="plu"></div>
+  <div id="film" class="gap"><h3>Тоғызыншы хат</h3><p class="def">Сәуле мен Мансур ешкі сегіз планетаға хат апарады. Ал тоғызыншы хат кімге арналған?</p><figure class="vid gap3"><video controls playsinline preload="none" poster="video/hat.jpg" src="video/hat.mp4" aria-label="«Тоғызыншы хат» ролигі (қазақ тілінде)"></video><figcaption>3 минут 48 секунд, қазақ тілінде, субтитрі бар.</figcaption></figure></div>
+</div></section>
+
+<section id="games" class="c-gam"><div class="hd low"><div class="ht"><h2>Ойындар</h2><p class="def">Осы жерден бүкіл жол көрінеді. Не есіңде қалғанын тексер.</p></div></div>
+<div class="pn">
+  <div class="gm" id="g1"><div class="gh"><h3>Зонд тапсырмасы</h3><span class="rec"></span></div><div class="stg"><canvas role="img" aria-label="Планеталар және зонд"></canvas><div class="ov"></div></div><div class="pad8" id="g1p"></div></div>
+  <div class="gm gap" id="g2"><div class="gh"><h3>Дұрыс па, бұрыс па?</h3><span class="rec"></span></div><div class="stg"><canvas role="img" aria-label="Пікір жазылған құлап келе жатқан карточка"></canvas><div class="ov"></div></div><div class="pad"><button class="btn" disabled>← Дұрыс</button><button class="btn" disabled>Бұрыс →</button></div></div>
+  <div class="gm gap" id="g3"><div class="gh"><h3>Қайсысы үлкен?</h3><span class="rec"></span></div><div class="stg" id="g3s"><div id="g3b"></div><div class="ov"></div></div><div class="pad"><button class="btn" disabled>← Сол жақ</button><button class="btn" disabled>Оң жақ →</button></div></div>
+</div></section>
+
+<section id="tasks" class="c-tas"><div class="hd low"><div class="ht"><h2>Есептер</h2><p class="def">Осы сапардағы сандармен он есеп.</p></div></div>
+<div class="pn"><div id="ttabs" role="group" aria-label="Есептің нөмірі"></div><div id="task" class="gap2"></div></div></section>
+
+<section id="path" class="c-pat"><div class="hd low"><div class="ht"><h2>Ғалым жолы</h2><p class="def">Адамдар Күн жүйесінің шегін қалай алыстатты. Төрт тарау солар туралы, ал біреуі – сен туралы.</p></div></div>
+<div class="pn"><div class="seg" id="chn"></div><div id="chb" class="gap2"></div></div></section>
+
+<section id="refl" class="c-ref"><div class="hd"><div class="ht"><h2>Сен үйдесің</h2><p class="def" id="rfp"></p></div></div>
+<div class="pn">
+  <h3>Досыңа түсіндір</h3><p>Меркурийде неге тәулік жылдан ұзақ? Өз сөзіңмен 2–3 сөйлем жаз.</p><textarea id="refw" aria-label="Түсіндірме"></textarea><div class="fb ok" id="refh" hidden><p>Салыстыр: Меркурий Күнді жылдам, 88 күнде айналып шығады. Ал өз осінен өте баяу айналады. Сондықтан бір түстен келесі түске дейін 176 күн, яғни оның екі жылы өтеді.</p></div>
+  <h3 class="gap">Ең бастысы</h3><div class="tw"><table class="tab pt" id="sumt"></table></div><p class="gap3">Күн жүйесі – бұл Күн, сегіз планета, астероидтар, кометалар және метеориттер. Олардың бәрі Күнді айнала қозғалады.</p>
+  <h3 class="gap">Сенің жолың</h3><ul id="route"></ul>
+  <p class="big kz gap" lang="kk">«Дүниенің тиянағы – үміт»</p><p>Абай осылай деген: дүние үмітке сүйенеді. Марсқа баратын жол да үміттен басталады.</p>
+</div></section>
+
+<section id="home" class="c-hom rt"><div class="hd low2"><div class="ht"><h2>Үй тапсырмасы</h2><p class="def">Ғарыш сенің бөлмеңе сыяды. Шам, доп және қағаз таспа керек.</p></div></div>
+<div class="pn">
+  <div class="ph"><img src="illus/p/lamp.webp" alt="Глобусқа шамның жарығы бір жағынан түсіп тұр"><div><h3>Шам жанындағы күн мен түн</h3><p>Глобус немесе доп ал. Белгі жапсыр – бұл сенің қалаң. Бөлмені қараңғылап, шамды бүйірінен жақ. Допты батыстан шығысқа қарай айналдыр.</p><p>Белгінің төрт орнын тап: таң, күн, кеш және түн. Оларды сал.</p></div></div>
+  <div class="ph rv gap"><img src="illus/p/tape.webp" alt="Планеталар белгіленген қағаз таспа"><div><h3>Планеталар таспасы</h3><p>Ұзындығы 4,5 м таспа жапсырып жаса. 1 см – 10 млн км болсын. Шетіне Күнді белгілеп, планеталарды өлшеп қой. Төртеуінің орнын есепте:</p><div id="tapq"></div></div></div>
+  <p class="gap2"><b>Үйірме үшін.</b> Планеталарды өзара бөліп алыңдар. Әркім өз планетасы туралы екі жаңа дерек тапсын. Оларды бірге талқылаңдар.</p><h3 class="gap">Екі есеп</h3><div id="hw"></div>
+  <h3 class="gap">Үш тілдегі сөздік</h3><div class="tw"><table class="tab gl"><thead><tr><th>Қазақша</th><th>Орысша</th><th>English</th></tr></thead><tbody id="glt"></tbody></table></div>
+</div></section>
+</main>
+<footer><div class="w"><p>Сабақ «Физика, 7-сынып» оқулығының (Башарұлы және авторлар) §38 бойынша, 230–237-беттер, және 246-беттегі кесте бойынша жасалған. Бұл параграфта жоқ нәрселер: Меркурийдің 88 күндік жылы, Алматыдағы Күннің биіктігі, кометаның орбитасы мен құйрығы, Гершель туралы тарау, есептердегі есептеулер. Кесте мен ойындардағы сандардың бір бөлігі NASA анықтамалығынан алынған. 3D ұшуда бәрі көрінуі үшін планеталардың өлшемдері мен қашықтықтар өзгертілген.</p><p>Оқулықта баспа қателері бар, олар осы жерде түзетілген. Марсқа дейін 276 емес, 228 млн км. Сібір үстіндегі дене 1907 жылы емес, 1908 жылы жарылған. Аризонадағы кратерге шамамен 50 000 жыл, ал 1891 жылы оны зерттей бастаған. Меркурийде күндіз +400 °C, 246-беттегі кестедегідей. Басқа қашықтықтар да осы кестеден алынған, қазіргі сандардан бірнеше пайызға өзгеше.</p><p>Сабақтағы және роликтегі планета карталары: Solar System Scope, CC BY 4.0, өңделген; түнгі Жер және Плутон: NASA. Ровер моделі: NASA.</p></div></footer>
+<script src="three.js"></script><script src="fly.js"></script><script src="app.js"></script><script src="games.js"></script>
+</body>
+</html>
