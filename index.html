@@ -273,6 +273,7 @@ footer{background:var(--pine-2);color:var(--on-pine);font-size:13px;padding:22px
 .mate h3{font-size:27px;line-height:1.12;margin:0 0 10px}
 .mate p{margin:0;font-size:17px}
 .mate .edu{color:var(--muted);font-size:16px}
+.cv{display:block;width:230px;margin-top:20px;border:2px solid var(--ink);border-radius:14px;overflow:hidden;background:var(--white);color:var(--ink);text-decoration:none;box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s}.cv:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}.cv img{display:block;width:100%;height:190px;object-fit:cover;object-position:top}.cv span{display:block;padding:11px 14px;border-top:2px solid var(--ink);background:var(--sun);font:700 16px/1.2 var(--display);text-align:center}@media (max-width:640px){.cv{width:auto;max-width:230px;margin-top:14px}.cv img{display:none}.cv span{border-top:0;font-size:15px;padding:12px 10px}}@media (prefers-reduced-motion:reduce){.cv{transition:none}}
 .did{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
 .did li{display:grid;grid-template-columns:56px 1fr;gap:14px;font-size:16px;line-height:1.5}
 .did b{font:700 16px/1.5 var(--display);color:var(--pine)}
@@ -588,11 +589,11 @@ window.addEventListener('pageshow',function(e){if(e.persisted)aideTop()});
     <div class="crew">
       <div class="mate">
         <div class="face"><img src="img/team-1.jpg" width="400" height="440" alt="Абдулла Мурзахметов" loading="lazy"></div>
-        <div><span class="tag">Құрылтайшы</span><h3>Абдулла Мурзахметов</h3><p class="edu">Астанадағы Harmony STEAM School мектебінің STEAM және информатика мұғалімі</p></div>
+        <div><span class="tag">Құрылтайшы</span><h3>Абдулла Мурзахметов</h3><p class="edu">Астанадағы Harmony STEAM School мектебінің STEAM және информатика мұғалімі</p><a class="cv" href="tuiindeme/abdulla.html" data-lesson="Абдулла Мурзахметов, түйіндеме"><img src="img/cv-1.webp" width="600" height="640" alt="" loading="lazy"><span>Түйіндемесін ашу</span></a></div>
         <div><p>AIDE идеясының авторы. Сабақтардағы бейнероликтердің сценарийін жазады. Бұрын Kerneu Robotics-тің құрылтайшысы әрі иесі болған. Қарағанды техникалық университетін бітірген, 2019 жылдан бері оқушыларды робототехникаға баулып келеді.</p>
           <ul class="did">
             <li><b>2022</b><span>Қарағандыдағы «Мұрагер» лицейінде бір оқу жылы робототехника мұғалімі болды.</span></li>
-            <li><b>2023</b><span>RoboCup Kazakhstan Open жарысының OnStage санатында 1-орын алды.</span></li>
+            <li><b>2023</b><span>Ол жаттықтырған команда RoboCup Kazakhstan Open жарысының OnStage санатында 1‑орын алды. Руслан да сол командада болған.</span></li>
             <li><b>2023</b><span>Осы жылдан бері Harmony STEAM School мектебінде оқушыларды FIRST LEGO League және FIRST Tech Challenge жарыстарына дайындайды.</span></li>
           </ul></div>
       </div>
@@ -633,7 +634,7 @@ window.addEventListener('pageshow',function(e){if(e.persisted)aideTop()});
 
 <dialog class="viewer" id="viewer" aria-labelledby="vt">
   <div class="vbar"><button type="button" class="btn" id="vx">Сайтқа қайту</button><strong id="vt"></strong></div>
-  <div class="vbox"><p id="vw">Сабақ ашылып жатыр…</p></div>
+  <div class="vbox"><p id="vw">Ашылып жатыр…</p></div>
 </dialog>
 <script>
 (function(){
