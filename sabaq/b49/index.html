@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script id="phJs">/* телефон: спокойный режим, ПК не затрагивается */(function(){try{var q='(max-width:720px) and (pointer:coarse),(max-height:500px) and (pointer:coarse)';if(!window.matchMedia||!(matchMedia(q).matches||/iPhone|iPod|Android.+Mobile/.test(navigator.userAgent)))return;document.documentElement.classList.add('kkph');var mm=window.matchMedia.bind(window);window.matchMedia=function(s){if(!/prefers-reduced-motion/.test(s))return mm(s);var on=/reduce\s*\)/.test(s),f=function(){};return{matches:on,media:s,onchange:null,addListener:f,removeListener:f,addEventListener:f,removeEventListener:f,dispatchEvent:function(){return false}}}}catch(e){}})()</script>
+<title>49-сабақ. Ұйқының маңызы</title>
+<meta name="claude:search" content="7-сыныпқа арналған ұйқы туралы интерактивті биология сабағы (7.1.7.8 мақсаты): биологиялық ырғақтар мен мелатонин, баяу және жылдам ұйқы, ұйқы мен ес, ұйқының қанбауы және денсаулық сақтау ережелері. Анатомиялық атлас бойынша жасалған төрт 3D-модель, тексеру сұрақтары, «Кешті жөнде» практикасы және жапсырмалар альбомы бар.">
+<link rel="stylesheet" href="../_lib/ysabeau.css">
+<link rel="stylesheet" href="style.css">
+<style id="kkHide">
+.stk,.stk *,.slot,.slot *,.albumgrid>*,.sheetbox>*,.book>*,.album>*,.cnts>*{min-width:0;overflow-wrap:anywhere}
+@media(max-width:600px){h1{font-size:min(38px,9.6vw)!important}h2,h3{hyphens:auto;overflow-wrap:break-word}.cl b{white-space:normal!important;max-width:44vw}}</style></head>
+<body>
+<header class="top"><div class="wrap">
+<div class="brand">AIDE <span>Биология, 7-сынып</span></div>
+<div class="prog"><span id="progTxt">Өтті: 0 / 5</span><span id="progShort" class="pshort">0/5</span><div class="bar"><i id="progBar"></i></div></div>
+<a class="albtn" href="#album">Альбом <b id="albCount">0/5</b></a>
+</div></header>
+
+<main>
+<!-- ============ ВЫЗОВ ============ -->
+<section class="cover cv47 cv49" id="challenge">
+ <div class="coverimg">
+  <picture><source media="(max-width:900px)" srcset="img/cover_m.jpg"><img src="img/cover.jpg" alt="Фото: пойыз вагонындағы сөреде ақ ақжайма жамылып ұйықтап жатқан адам. Терезенің сыртында вагондар тұр."></picture>
+ </div>
+ <div class="covertext"><div class="wrap">
+  <p class="mast"><b style="white-space:nowrap">49-сабақ</b><span>Ұйқының маңызы. Денсаулықты сақтау ережелері</span></p>
+  <h1>Түсіңде неге&nbsp;жүгіре алмайсың?</h1>
+  <p class="cline">Артыңнан қуып келеді, ал аяғың мақтадай болып қалады. Ондай болған ба?</p>
+ </div></div>
+</section>
+<div class="band"><div class="wrap">
+ <p class="lead">Таңертең оянсаң, көрпең де жиырылмаған. Түсіңде сені қуып келе жатты, ал нағыз аяғың ешқайда жүгірген жоқ. Бұл қалай?</p>
+ <div class="predgrid">
+  <figure class="bandph"><img src="img/ph_kitten.jpg" alt="Фото: алдыңғы аяқтарын басына қарай қойып, шалқасынан ұйықтап жатқан марғау" loading="lazy"><figcaption>Марғау ұйықтап жатыр. Мысықтардың да аяғы тіл алмайтын ұйқысы болады.</figcaption></figure>
+  <div class="card" id="predCard">
+   <p class="step">Сен қалай ойлайсың?</p>
+   <h2 style="font-size:28px">Түсіңде қуып келе жатса, аяқ неге жүгірмейді?</h2>
+   <div class="opts" id="predOpts"></div>
+   <p class="fb neutral" id="predFb" aria-live="polite" hidden>Жазып алдық. Сабақтың соңында тексереміз.</p>
+  </div>
+ </div>
+</div></div>
+
+<!-- ============ КАРТА ============ -->
+<section class="sec" id="route"><div class="wrap">
+<p class="step">Сабақ бағдары</p>
+<h2 class="h2">Бір түн: күн батқаннан таңға дейін</h2>
+<div class="map">
+ <div>
+  <p class="mprog" id="mapProg">Өтті: 0 / 5</p>
+  <div class="strip" id="strip"><span class="fill" id="stripFill"></span></div>
+  <div class="card stopcard">
+   <div class="pic"><img id="scImg" src="img/c1.jpg" alt="Бағдар аялдамасының суреті"><span class="badge" id="scBadge">Сен осындасың</span></div>
+   <h3 id="scTitle"></h3>
+   <p id="scText"></p>
+   <div class="rew"><img id="scRew" src="img/st1.jpg" alt=""><p>Қадам үшін жапсырма:<br><b id="scRewName"></b></p><a class="btn" id="scGo" href="#s1">1-қадамды бастау</a></div>
+  </div>
+ </div>
+ <div class="mapimg" id="mapImg"><img src="img/map.jpg" alt="Сабақтың бес аялдамасы: ми сағаты көрінген бас, ұйықтап жатқан адам, байланыстары берік ми, маңдай қыртысы көрінген бас және оятқыш."></div>
+</div>
+<div class="aga"><p><b>Аялдамалардан кейін сені ойын мен үй тапсырмасы күтіп тұр.</b> Өткізіп алма.</p><div>
+<a href="#game"><img src="img/pv_game.jpg" alt=""><span><b>Ойын</b><span>Бақылау жұмысы алдындағы кеш</span></span></a> <a href="#home"><img src="img/pv_h1.jpg" alt=""><span><b>Үй тапсырмасы</b><span>Ұйқы: төрт тәжірибе</span></span></a>
+</div></div>
+</div></section>
+
+<!-- ============ ШАГ 1 ============ -->
+<section class="sec" id="s1"><div class="wrap">
+<p class="step">1-қадам (барлығы 5)</p>
+<h2 class="h2">Кеш: мидың ішіндегі сағат</h2>
+<p class="lead">Мидың тереңінде, көздің артында екі кішкентай жасуша түйіні бар. Бұл — сенің ішкі сағатың, ол уақытын жарыққа қарап түзейді. Қараңғы түскенде сағат кішкентай безге — <b>эпифизге</b> түн гормоны <b>мелатонинді</b> бөлуге рұқсат береді. Уақытты жылжытып, оның қашан көбейетінін көр.</p>
+<div class="xgrid">
+ <div class="stage3d tall" id="clockStage"><canvas></canvas><div class="labels"></div><p class="loading">Модель жүктеліп жатыр…</p><img class="fallback" src="img/fb_clock.jpg" alt="Бастың бүйірден кесіндісі. Жарық көзге түседі, көзден ми сағатына барады. Қасында кішкентай эпифиз безі бар" loading="lazy"><img class="fallback fbm" src="img/fb_clock_m.jpg" alt="Бастың бүйірден кесіндісі. Жарық көзге түседі, көзден ми сағатына барады. Қасында кішкентай эпифиз безі бар" loading="lazy"></div>
+ <div>
+  <label class="slab" for="hr">Уақыт: <b id="hrV">15:00</b></label>
+  <input type="range" class="rng" id="hr" min="0" max="24" step="0.25" value="3">
+  <div class="rscale" aria-hidden="true"><span>түс</span><span>кеш</span><span>түн</span><span>таң</span><span>түс</span></div>
+  <div class="seg seg2" role="group" aria-label="Ұйықтар алдында не істейсің" id="telSeg"><button type="button" data-m="0" aria-pressed="true">Экрансыз кеш</button><button type="button" data-m="1" aria-pressed="false">23:30-ға дейін телефон</button></div>
+  <div class="card" style="margin-top:16px">
+   <div class="meter"><span>Көзге түскен жарық</span><div class="rbt li"><i id="liB"></i></div></div>
+   <div class="meter"><span>Мелатонин</span><div class="rbt me"><i id="meB"></i></div></div>
+   <canvas class="crv" id="melC" width="720" height="210" role="img" aria-label="График: мелатонин кешке көтеріледі, түнде сақталады, таңертең азаяды. Телефонмен ол кешірек көтеріледі."></canvas>
+   <p id="clTxt" class="xtxt" aria-live="polite"></p>
+  </div>
+ </div>
+</div>
+<p class="xhint" style="margin-top:12px">Эпифиздің өлшемі бұршақтай. Модельде мелатонин тамшылары үлкейтілген, график шамамен алынған.</p>
+<div class="phrow ph2x two">
+ <figure class="ph2"><img src="img/ph_sunset.jpg" alt="Фото: төбелер үстінде көкжиекке таянған күн, беткейде жылқылар жайылып жүр" loading="lazy"><figcaption>Алматы облысындағы «Көлсай көлдері» паркі, күн көкжиекке таянған. Ми сағаты уақытын дәл осындай жарыққа қарап түзейді.</figcaption></figure>
+ <div class="kind"><b>Биологиялық ырғақтар</b><p>Денеде айналып қайталанып отыратын нәрсенің бәрін осылай атайды. Мысалы, бір тәулікте мыналар өзгереді:</p><ul><li><b>ұйқы</b> мен сергектік</li><li><b>дене температурасы</b>, таңға жақын ол кештегіден төмен</li><li><b>қан қысымы</b>, түнде ол төмендейді</li></ul></div>
+</div>
+<div class="check2"><div class="check" data-c="1a"><h3>Өзіңді тексер</h3><p class="q"></p><div class="opts"></div><div class="fbw" aria-live="polite"></div></div>
+<div class="check" data-c="1b"><h3>Екінші сұрақ</h3><p class="q"></p><div class="opts"></div><div class="fbw" aria-live="polite"></div></div></div>
+</div></section>
+
+<!-- ============ ШАГ 2 ============ -->
+<section class="sec" id="s2"><div class="wrap">
+<p class="step">2-қадам (барлығы 5)</p>
+<h2 class="h2">Түн: екі түрлі ұйқы</h2>
+<p class="lead">Бұл — ұйықтап жатқан адам. Жүрегі мен көкеті көрінуі үшін кеудесінің сол жағындағы бұлшықеттерді алып қойдық. <b>Көкет</b> тыныс алуға көмектеседі. Ұйқыны ауыстырып, ми мен бұлшықеттерді бақыла.</p>
+<div class="seg seg3" role="group" aria-label="Нені көрсетеміз" id="nSeg"><button type="button" data-m="30" aria-pressed="true">Баяу ұйқы</button><button type="button" data-m="405" aria-pressed="false">Жылдам ұйқы</button><button type="button" data-m="540" aria-pressed="false">Оянды</button></div>
+<div class="stage3d wide3d" id="nightStage"><canvas></canvas><div class="labels"></div><p class="loading">Модель жүктеліп жатыр…</p><img class="fallback" src="img/fb_night.jpg" alt="Адам шалқасынан жатыр, терісі мөлдір. Миы, жүрегі, көкеті және бүкіл денесінің бұлшықеттері көрінеді" loading="lazy"><img class="fallback fbm" src="img/fb_night_m.jpg" alt="Адам шалқасынан жатыр, терісі мөлдір. Миы, жүрегі, көкеті және бүкіл денесінің бұлшықеттері көрінеді" loading="lazy"></div>
+<div class="ngrid">
+ <div>
+  <label class="slab" for="nt">Бүкіл түн: <b id="ntV"></b></label>
+  <div class="hyp"><canvas id="hypC" width="1100" height="240" role="img" aria-label="Түн графигі: баяу және жылдам ұйқы бірін-бірі бес рет алмастырады. Басында терең баяу ұйқы, таңға қарай жылдам ұйқы көбірек."></canvas><input type="range" id="nt" min="0" max="540" step="1" value="30"></div>
+  <p class="leg"><i><span class="l1"></span>жылдам</i><i><span class="l2"></span>баяу, терең емес</i><i><span class="l3"></span>баяу, терең</i></p>
+  <div class="xrow"><button class="btn" id="nPlay" type="button">Бүкіл түнді көрсету</button></div>
+ </div>
+ <div class="card" id="nCard"><h3 id="nH"></h3><p class="slab" style="margin:8px 0 0">Ми толқындары</p><canvas class="eeg" id="eegC" width="760" height="130" aria-hidden="true"></canvas><dl class="rows" id="nRows"></dl><p id="nTxt" class="xtxt" aria-live="polite"></p></div>
+</div>
+<div class="phrow ph2x two">
+ <figure class="ph2"><img src="img/ph_poly.jpg" alt="Фото: адам төсекте жатыр, бетіне және кеудесіне сымды датчиктер бекітілген" loading="lazy"><figcaption>Ұйқыны осылай зерттейді. Датчиктер ми толқындарын, көз қимылын, бұлшықеттерді және тынысты жазады. Суреттегі адам тек оның қалай болатынын көрсету үшін түскен.</figcaption></figure>
+ <figure class="ph2"><img src="img/ph_cat.jpg" alt="Фото: үш түсті мысық аяқтарын созып ұйықтап жатыр" loading="lazy"><figcaption>Ұйықтап жатқан мысықты бақыласаң, аяқтары мен мұртының жыбырлағанын байқайсың. Кейде бұйрықтар бәрібір өтіп кетеді.</figcaption></figure>
+</div>
+<div class="myths"><div class="myth"><div><b>Көпшілік былай ойлайды</b>Түнде ми сөніп, демалады.</div><div><b>Шын мәнінде</b>Ми бір минутқа да сөнбейді. Жылдам ұйқыда ол күндізгідей дерлік белсенді.</div></div></div>
+<div class="check2"><div class="check" data-c="2a"><h3>Өзіңді тексер</h3><p class="q"></p><div class="opts"></div><div class="fbw" aria-live="polite"></div></div>
+<div class="check" data-c="2b"><h3>Екінші сұрақ</h3><p class="q"></p><div class="opts"></div><div class="fbw" aria-live="polite"></div></div></div>
+</div></section>
+
+<!-- ============ ШАГ 3 ============ -->
+<section class="sec" id="s3"><div class="wrap">
+<p class="step">3-қадам (барлығы 5)</p>
+<h2 class="h2">Терең түн: ми сабақ жаттайды</h2>
+<p class="lead">Кешке он жаңа сөз жаттадың делік. Олар алдымен <b>гиппокампқа</b> — мидың жаңа естеліктерге арналған бөліміне түседі. Ұзақ сақтайтын — <b>қыртыс</b>, мидың сыртқы қабаты. Ұйықтаса және ұйықтамаса, сөздерге не болатынын көр.</p>
+<div class="xgrid">
+ <div class="stage3d tall" id="memStage"><canvas></canvas><div class="labels"></div><p class="loading">Модель жүктеліп жатыр…</p><img class="fallback" src="img/fb_mem.jpg" alt="Мөлдір мидың бүйірден көрінісі. Ішінде иілген гиппокамп жарқырап тұр. Қыртыста байланысқан жасушалар шоқжұлдыздай жанып тұр" loading="lazy"><img class="fallback fbm" src="img/fb_mem_m.jpg" alt="Мөлдір мидың бүйірден көрінісі. Ішінде иілген гиппокамп жарқырап тұр. Қыртыста байланысқан жасушалар шоқжұлдыздай жанып тұр" loading="lazy"></div>
+ <div>
+  <div class="evs evs3"><button class="btn" id="mLearn" type="button">10 сөз жаттау</button><button class="btn" id="mSleep" type="button" disabled>Ұйықтауға жату</button><button class="btn" id="mWake" type="button" disabled>Түні бойы ұйықтамау</button></div>
+  <div class="card" style="margin-top:14px">
+   <p id="memTxt" class="xtxt" aria-live="polite"></p>
+   <div class="nums"><div class="num"><span>Ұйқыдан кейін</span><b id="mA">?</b></div><div class="num"><span>Ұйқысыз</span><b id="mB">?</b></div></div>
+   <p class="xhint" style="margin-top:10px">Таңертең осынша сөз есте қалды. Сандарды мысал үшін алдық, әркімде әртүрлі болады.</p>
+  </div>
+  <div class="xrow"><button class="btn ghost" id="mReset" type="button">Басынан бастау</button></div>
+ </div>
+</div>
+<figure class="ph2 wide"><img src="img/ph_study.jpg" alt="Фото: қыз шам жанындағы үстелде конспект жазып отыр" loading="lazy"><figcaption><b>Мұны жоғары сынып оқушыларында тексерген.</b> Олар кешке шет тілінің сөздерін жаттаған. Бір жолы содан кейін ұйықтаған, екінші жолы түні бойы ұйықтамаған. Екі тәуліктен кейін оларды тексерген. Ұйқыдан кейін олар көбірек сөз еске түсірген. Фотодағы студент қыз бұл тәжірибеге қатыспаған.</figcaption></figure>
+<div class="an ana ana2"><h3>Неге ұқсайды: үстел мен сөрелер</h3><ol class="pairs two">
+<li><img src="img/t_hip.jpg" alt="" loading="lazy"><b>Гиппокамп</b><span>күндіз жаңа кітаптар қойылатын үстел</span></li><li><img src="img/t_net.jpg" alt="" loading="lazy"><b>Қыртыс</b><span>түнде кітаптар ұзаққа қойылатын сөрелер</span></li></ol>
+<p>Бірақ айырмашылығы да бар. Сөредегі кітап өзгермейді, ал естелік уақыт өте өзгеріп кетуі мүмкін.</p></div>
+<div class="check2"><div class="check" data-c="3a"><h3>Өзіңді тексер</h3><p class="q"></p><div class="opts"></div><div class="fbw" aria-live="polite"></div></div>
+<div class="check" data-c="3b"><h3>Екінші сұрақ</h3><p class="q"></p><div class="opts"></div><div class="fbw" aria-live="polite"></div></div></div>
+</div></section>
+
+<!-- ============ ШАГ 4 ============ -->
+<section class="sec" id="s4"><div class="wrap">
+<p class="step">4-қадам (барлығы 5)</p>
+<h2 class="h2">Таң: ұйқың қанбаса не болады</h2>
+<p class="lead">Мидың тереңінде екі <b>бадамша</b> бар, олар дабыл қағады. <b>Маңдай қыртысы</b> тежегіш сияқты жұмыс істеп, оны басады. Адамның неше сағат ұйықтағанын таңдап, оған бақылау жұмысынан алған «үш» бағасын көрсет.</p>
+<div class="xgrid">
+ <div class="stage3d tall" id="lackStage"><canvas></canvas><div class="labels"></div><p class="loading">Модель жүктеліп жатыр…</p><img class="fallback" src="img/fb_lack.jpg" alt="Мөлдір бас. Мидың маңдай бөлігі күлгін болып жарқырап тұр, тереңде екі қызғылт бадамша" loading="lazy"><img class="fallback fbm" src="img/fb_lack_m.jpg" alt="Мөлдір бас. Мидың маңдай бөлігі күлгін болып жарқырап тұр, тереңде екі қызғылт бадамша" loading="lazy"></div>
+ <div>
+  <p class="slab">Түнде неше сағат ұйықтады</p>
+  <div class="seg seg3" role="group" aria-label="Неше сағат ұйықтады" id="lSeg"><button type="button" data-m="9" aria-pressed="true">9 сағат</button><button type="button" data-m="7" aria-pressed="false">7 сағат</button><button type="button" data-m="5" aria-pressed="false">5 сағат</button></div>
+  <div class="xrow"><button class="btn" id="lGo" type="button">«Үш» бағасын көрсету</button></div>
+  <div class="card" style="margin-top:14px">
+   <div class="meter"><span>Мазасыздық</span><div class="rbt al"><i id="alB"></i></div></div>
+   <p id="lackTxt" class="xtxt" aria-live="polite"></p>
+   <p class="xhint" style="margin-top:8px">Шкала шамамен алынған.</p>
+  </div>
+ </div>
+</div>
+<div class="phrow harm">
+ <div class="kind"><b>Зейін әлсірейді</b><p>Адам баяулап, жиі қателеседі. Басында бұл — жай ғана <b>қажу</b>, ол демалғаннан кейін басылады. Ал демалмаса, <b>шаршау</b> жинала береді.</p></div>
+ <div class="kind"><b>Ауырып қалу оңайырақ</b><p>Ересек еріктілердің мұрнына суық тию вирусын тамызған. 7 сағаттан аз ұйықтағандар 8 сағат және одан көп ұйықтағандардан үш есе дерлік жиі ауырған.</p></div>
+ <div class="kind"><b>Саған неше сағат ұйқы керек</b><p>11–12 жаста шамамен <b>10 сағат</b>, 13–16 жаста шамамен <b>9 сағат</b> керек. Осыны тұратын уақытыңнан кері сана.</p></div>
+</div>
+<h3 class="h3" id="rules" style="margin:34px 0 16px">Денсаулықтың бес ережесі</h3>
+<ol class="rules">
+ <li><img src="img/r_clock.jpg" alt="Фото: екі қоңырауы бар жылтыр оятқыш" loading="lazy"><b>Бір уақытта жатып, бір уақытта тұр</b><span>Уақыт өте осы сағатта өзі-ақ ұйқың келетін болады. Бұл — шартты рефлекс. Демалыс күндері ең көбі бір сағат кеш тұр.</span></li>
+ <li><img src="img/r_phone.jpg" alt="Модель: мөлдір бастың алдында жарқыраған телефон" loading="lazy"><b>Ұйықтардан бір сағат бұрын экранды қой</b><span>Жарықты азайтып, терезені аз уақытқа аш. Кешке кофе ішпе, кофеин көп сағат әсер етеді. Ал энергетикалық сусындар Қазақстанда 21 жасқа дейінгілерге мүлде сатылмайды.</span></li>
+ <li><img src="img/r_bike.jpg" alt="Фото: орман көлінің жағасындағы велосипед" loading="lazy"><b>Күн сайын қимылда</b><span>Кемінде бір сағат, далада болғаны жақсы. Фотода Қостанай облысындағы Аманқарағай орманы.</span></li>
+ <li><img src="img/r_hill.jpg" alt="Фото: жасыл шатқалдағы соқпақ, алыста қарлы таулар" loading="lazy"><b>Еңбек пен демалысты кезектестір</b><span>Есеп шығарған соң тұрып, бойыңды жаз. Іс ауыстырсаң, қажу тезірек басылады. Фотода Түрген шатқалы.</span></li>
+ <li><img src="img/r_table.jpg" alt="Фото: бауырсақ пен жеміс қойылған дастархан" loading="lazy"><b>Мазалаған нәрсені айт</b><span>Шай үстінде туыстарыңа, досыңа немесе мектеп психологына айт. 111 нөмірі де бар, ол тегін және тәулік бойы жұмыс істейді.</span></li>
+</ol>
+<div class="myths"><div class="myth"><div><b>Көпшілік былай ойлайды</b>Жұмыс күндері ұйқым қанбаса да, сенбіде түске дейін ұйықтап аламын.</div><div><b>Шын мәнінде</b>Аздап жеңілдейсің, бірақ бәрін қайтара алмайсың. Оның үстіне ми сағаты шатасып, дүйсенбіде тұру одан сайын қиындайды.</div></div></div>
+<div class="check2"><div class="check" data-c="4a"><h3>Өзіңді тексер</h3><p class="q"></p><div class="opts"></div><div class="fbw" aria-live="polite"></div></div>
+<div class="check" data-c="4b"><h3>Екінші сұрақ</h3><p class="q"></p><div class="opts"></div><div class="fbw" aria-live="polite"></div></div></div>
+</div></section>
+
+<!-- ============ ВИДЕОУРОК ============ -->
+<style>
+.vles{background:#1E4632!important;color:#fff}
+.vles .vtag{display:inline-block;background:#F6C453;color:#14201A;border-radius:99px;padding:3px 14px;font-weight:900;font-size:17px;margin:0 0 12px}
+.vles h2,.vles .h2{color:#fff}
+.vles .vlead{font-size:20px;line-height:1.45;color:#E3EEE7;max-width:62ch;margin:10px 0 22px}
+.vles .vbox{max-width:1000px;margin:0 auto}
+.vles video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0D1A13;border:3px solid #F6C453;border-radius:20px}
+.vles .vparts{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0}
+.vles .vparts button{font:inherit;font-weight:800;font-size:17px;min-height:46px;padding:0 20px;border-radius:99px;border:2px solid #F6C453;background:transparent;color:#fff;cursor:pointer}
+.vles .vparts button[aria-pressed=true]{background:#F6C453;color:#14201A}
+.vles .vparts button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+</style>
+<section class="sec vles" id="videolesson"><div class="wrap"><div class="vbox">
+<p class="vtag">Бейнесабақ, 8:56</p>
+<h2 class="h2">Біреудің түсіне саяхат</h2>
+<p class="vlead">Доктор Рус ұйықтап жатқан Ержанның түсіне кіреді. Бақылап отыр: ми түнде не істейді, ал ұйқы қанбаса не өзгереді?</p>
+<video id="vles49" controls preload="none" playsinline poster="vid/poster.jpg" aria-label="Бейнесабақ: Біреудің түсіне саяхат"><source src="vid/lesson49.mp4" type="video/mp4"></video>
+</div></div></section>
+
+<!-- ============ ШАГ 5: ПРАКТИКА ============ -->
+<section class="sec" id="practice"><div class="wrap">
+<p class="step">5-қадам (барлығы 5)</p>
+<h2 class="h2">Практика</h2>
+<div class="ladder">
+ <div class="lvl card">
+  <span class="tag">Білу</span><h3>Бұл қандай ұйқы?</h3>
+  
+  <ul class="srts" id="srtList"></ul>
+  <p id="srtN" aria-live="polite"></p>
+ </div>
+ <div class="lvl card">
+  <span class="tag">Қолдану</span><h3>Дамирдің кешін жөнде</h3>
+  <p>Дамир 13 жаста, 7:00-де тұрады. Кеш ұйықтап, кейін сабақта есінеп отырады. Ол 9 сағат ұйықтауы үшін кешінен нені қалдырып, нені ауыстыру керегін шеш.</p>
+  <div class="dam"><span>Дамир ұйықтайды</span><b id="damV" aria-live="polite">6 сағ 30 мин</b><div class="rbt sl"><i id="damB"></i></div></div>
+  <ul class="eve" id="eveList"></ul>
+ </div>
+ <div class="lvl card">
+  <span class="tag">Түсіндіру</span><h3>Досыңа жауап бер</h3>
+  <p>Досың жазды: «Ертең бақылау жұмысы, ұйықтамаймын, түні бойы жаттаймын». Оны бұл ойынан қайтар. Гиппокамп пен қыртыстағы байланыстарды атап өт.</p>
+  <textarea id="explain" aria-label="Досыңа жауабың"></textarea>
+  <div class="xrow"><button class="btn" id="explainBtn" type="button">Үлгімен салыстыру</button></div>
+  <p class="fb neutral" id="explainFb" aria-live="polite" hidden>Алдымен өз жауабыңды, кемінде бір-екі сөйлем жаз. Содан кейін салыстырамыз.</p>
+  <p class="done-note" id="pracLeft" aria-live="polite"></p>
+  <div class="model" id="explainModel" hidden><b>Жауап үлгісі.</b> Тыңда, жаттағаныңның бәрі қазір тек гиппокампта тұр. Түнде миың соны қайталап, қыртыстағы байланыстарды бекітеді. Ұйықтамасаң, байланыстар әлсіз қалады, бақылау жұмысында ойың да баяулайды. Ең негізгісін қайтала да, жат.</div>
+ </div>
+</div>
+</div></section>
+<!-- ================= ИГРА ================= -->
+<style>
+.agx{padding:80px 0!important;font-family:inherit}.agx *{box-sizing:border-box}
+.agx .agw{max-width:1180px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.agx .agp{display:block;width:100%;border:3px solid #14201A;border-radius:22px;box-shadow:8px 8px 0 #14201A;background:#fff;padding:0;cursor:pointer;overflow:hidden}
+.agx .agp>img{display:block;width:100%;height:auto}
+.agx .ag4{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:#14201A}
+.agx .ag4>span{position:relative;display:block;aspect-ratio:8/5;overflow:hidden}
+.agx .ag4 img{width:100%;height:100%;object-fit:cover;display:block}
+.agx .ag4 b{position:absolute;left:8px;bottom:8px;max-width:calc(100% - 16px);display:flex;align-items:center;gap:8px;background:#fff;color:#14201A;border:2px solid #14201A;border-radius:99px;padding:2px 12px 2px 3px;font-weight:900;font-size:16px;line-height:1.2;text-align:left}
+.agx .ag4 i{flex:none;font-style:normal;width:24px;height:24px;border-radius:50%;background:#F6C453;border:2px solid #14201A;text-align:center;line-height:20px;font-size:14px}
+.agx .agt{display:block;width:fit-content;background:#F6C453;color:#14201A;border:2px solid #14201A;border-radius:99px;padding:2px 14px;font-weight:900;font-size:17px;margin:0 0 12px}
+.agx h2{font-size:clamp(34px,4.4vw,50px);line-height:1.05;font-weight:900;margin:0 0 14px;color:inherit;text-align:left}
+.agx .agl{font-size:20px;line-height:1.45;margin:0;color:inherit}
+.agx .ags{display:block;width:fit-content;margin:18px 0 0;font-weight:800;font-size:17px;border:2px solid currentColor;border-radius:99px;padding:2px 14px}
+.agx .ags.done{background:#2E7D3A;color:#fff!important;border-color:#14201A}
+.agb{font:inherit;font-weight:900;cursor:pointer;background:#F6C453;color:#14201A;border:3px solid #14201A;border-radius:16px;box-shadow:0 6px 0 #14201A;min-height:68px;padding:0 34px;font-size:24px;margin-top:22px}
+.agb:active{transform:translateY(4px);box-shadow:0 2px 0 #14201A}.agb:focus-visible,.agp:focus-visible,.aga a:focus-visible{outline:4px solid #2B7FD4;outline-offset:3px}
+.agb.sm{min-height:44px;font-size:17px;padding:0 16px;margin:0;box-shadow:none;background:#fff;white-space:nowrap}
+.aga{margin-top:44px}.aga>p{font-size:20px;margin:0}.aga>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:16px}
+.aga a{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:center;padding:12px;text-decoration:none;color:#14201A;background:#fff;border:3px solid #14201A;border-radius:18px;box-shadow:0 5px 0 #14201A}
+.aga a img{width:120px;height:76px;object-fit:cover;border-radius:12px;border:2px solid #14201A;display:block}.aga a b{display:block;font-size:22px;font-weight:900;line-height:1.1}.aga a span span{display:block;font-size:16px;font-weight:700;color:#4D5E55}
+.agm{position:fixed;inset:0;z-index:1000;background:#F3F6F2;display:none;flex-direction:column}.agm.on{display:flex}.agm>div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 14px;background:#14201A;color:#fff;font-weight:900}.agm iframe{flex:1;width:100%;border:0;background:#F3F6F2}
+@media(max-width:760px){.agx{padding:56px 0!important}.agx .agw{grid-template-columns:minmax(0,1fr);gap:22px;padding:0 18px}.aga>div{grid-template-columns:minmax(0,1fr)}.agx .agb{width:100%}.agx .ag4 b{font-size:14px}}
+</style>
+<section class="sec agx" id="game" style="background:#12261C!important;color:#fff"><div class="agw">
+<button class="agp" type="button" data-ag="gm" aria-label="«Бақылау жұмысы алдындағы кеш» ойынын ашу"><img src="img/pv_game.jpg" alt="Ержан түнде өз бөлмесінде ұйықтап жатыр" width="940" height="535"></button>
+<div><span class="agt">Сабақ ойыны</span><h2>Бақылау жұмысы алдындағы кеш</h2><p class="agl" style="color:#DDE9E0">Ержанның кешін жоспарлап, оны уақытында жатқыз және миына сөздерді сақтауға көмектес.</p>
+<p class="ags" id="gmSt" style="color:#F6C453">Әлі ойналған жоқ</p><button class="agb" id="gmOpen" data-ag="gm" type="button">Ойнау</button></div>
+</div></section>
+
+
+<!-- ============ АЛЬБОМ ============ -->
+<section class="sec" id="album"><div class="wrap">
+<h2 class="h2">Жапсырмалар альбомы</h2>
+<div class="albumgrid" id="albumGrid"></div>
+</div></section>
+
+<!-- ============ РЕФЛЕКСИЯ ============ -->
+<section class="sec" id="reflect"><div class="wrap">
+<h2 class="h2">Сонымен, аяқты не ұстап тұрды?</h2>
+<div class="reflgrid">
+ <div class="card" id="reflCard"></div>
+ <figure class="reflfig"><img src="img/r_run.jpg" alt="3D-модель: адам шалқасынан ұйықтап жатыр, бұлшықеттері сұр, миы қызғылт сары. Үстінде жарқыраған мүсін жүгіріп барады" loading="lazy"><figcaption>Жарқыраған мүсін тек түсінде жүгіреді. Миы қызғылт сары, ол жұмыс істеп тұр. Ал сұр бұлшықеттер өшірулі. Қызыл белгі ми діңі бұйрықты өткізбейтін жерде тұр.</figcaption></figure>
+</div>
+</div></section>
+<!-- ================= ДОМАШКА ================= -->
+<section class="sec agx" id="home" style="background:#E8E2F3!important;color:#14201A"><div class="agw">
+<button class="agp" type="button" data-ag="hw" aria-label="Үй тапсырмасын ашу"><span class="ag4"><span><img src="img/pv_h1.jpg" alt=""><b><i>1</i>Ұйқы қашан келеді</b></span><span><img src="img/pv_h2.jpg" alt=""><b><i>2</i>Ұйқыны кім қашырды</b></span><span><img src="img/pv_h3.jpg" alt=""><b><i>3</i>Түнге арналған сөздер</b></span><span><img src="img/pv_h4.jpg" alt=""><b><i>4</i>Ұзақ ұйықтады, бірақ ұйқысы қанбады</b></span></span></button>
+<div><span class="agt">Үй тапсырмасы</span><h2>Ұйқы: төрт тәжірибе</h2><p class="agl">Ұйқы қашан келетінін, оған не кедергі болатынын және мидың түнде не істейтінін тексер. Жауаптарды өзің жазасың. Үй тапсырмасынсыз сабақ аяқталмайды.</p>
+<p class="ags" id="hwSt" style="color:#8E4807">4 тәжірибенің 0-і орындалды</p><button class="agb" id="hwOpen" data-ag="hw" type="button">Үй тапсырмасын ашу</button></div>
+</div></section>
+<div class="agm" id="gmBox" role="dialog" aria-modal="true" aria-label="49-сабақтың ойыны"><div><b>Ойын</b><button class="agb sm" id="gmClose" type="button">Сабаққа оралу</button></div><iframe id="gmFrame" title="49-сабақтың ойыны" allow="fullscreen"></iframe></div>
+<div class="agm" id="hwBox" role="dialog" aria-modal="true" aria-label="49-сабақтың үй тапсырмасы"><div><b>Үй тапсырмасы</b><button class="agb sm" id="hwClose" type="button">Сабаққа оралу</button></div><iframe id="hwFrame" title="49-сабақтың үй тапсырмасы"></iframe></div>
+
+
+<!-- ============ ПОВТОРЕНИЕ ============ -->
+<section class="sec" id="review"><div class="wrap">
+<h2 class="h2">Сабақ конспектісі</h2>
+<div class="sum">
+ <div>
+  <ol>
+   <li><b>Биологиялық ырғақтар</b> айналып қайталанып отырады. Тәуліктік ырғақты ми сағаты басқарады, ол уақытын жарыққа қарап түзейді. Кешке қараңғы түскенде эпифиз мелатонин бөле бастайды.</li>
+   <li><b class="sen">Баяу ұйқы</b> түннің 80 %-ға жуығын алады. Ми мен жүрек баяу жұмыс істейді, дене қалпына келеді.</li>
+   <li><b class="mot">Жылдам ұйқы</b> түннің 20 %-ға жуығын алады. Ми белсенді, анық түс көресің. Бұлшықеттердің бәрі дерлік өшірулі, тек анда-санда дір етеді.</li>
+   <li>Ұйқыда ми жаттағаныңды бекітеді. Ұйқың қанбаса, зейін қою және эмоцияны ұстау қиындайды, ауырып қалу да оңайырақ.</li>
+   <li>Ұйқың қануы үшін бір уақытта жат, кешке экранды қой, қимылда, еңбек пен демалысты кезектестір және мазалаған нәрсені жақындарыңа айт.</li>
+  </ol>
+  <figure class="sumfig"><img src="img/ph_boy.jpg" alt="Фото: бала төсекте ұйықтап қалған, қолы кітаптың үстінде жатыр" loading="lazy"><figcaption>Ұйықтар алдында телефоннан қағаз кітап жақсырақ. Бұл бала кітап оқып жатып ұйықтап кетіпті.</figcaption></figure>
+ </div>
+ <div>
+  <table class="kw"><thead><tr><th>Қазақша</th><th>Орысша</th><th>English</th></tr></thead><tbody>
+    <tr><td>Ұйқы</td><td>Сон</td><td>Sleep</td></tr>
+    <tr><td>Баяу ұйқы</td><td>Медленный сон</td><td>Non-REM sleep</td></tr>
+    <tr><td>Жылдам ұйқы</td><td>Быстрый сон</td><td>REM sleep</td></tr>
+    <tr><td>Мелатонин</td><td>Мелатонин</td><td>Melatonin</td></tr>
+    <tr><td>Биологиялық ырғақтар</td><td>Биологические ритмы</td><td>Biological rhythms</td></tr>
+    <tr><td>Күн тәртібі</td><td>Режим дня</td><td>Daily routine</td></tr>
+    <tr><td>Қажу</td><td>Утомление</td><td>Fatigue</td></tr>
+    <tr><td>Жұмысқа қабілеттілік</td><td>Работоспособность</td><td>Work capacity</td></tr>
+   </tbody>
+  </table>
+ </div>
+</div>
+  <h3 class="h3" style="margin:34px 0 16px">Үй тапсырмасы: ұйқы күнделігі</h3>
+  <div class="hw hw2"><div>
+   <p><b>Бес күн қатарынан жаз:</b></p>
+   <ol>
+    <li>қай уақытта жатып, қай уақытта тұратыныңды;</li>
+    <li>ұйықтар алдындағы соңғы сағатта не істейтініңді;</li>
+    <li>таңертең зейінің мен көңіл күйің қандай екенін, 1-ден 5-ке дейін.</li>
+   </ol></div><div>
+   <p><b>Салыстыр.</b> Ең жақсы және ең нашар күнді тап. Олардың алдындағы кештердің айырмашылығы неде?</p>
+   <p><b>Өз күн тәртібіңді құр.</b> Оқуды, қимылды, демалысты және ұйқыны жаз. Бес ережемен тексер.</p>
+  </div></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<details><summary>Модельдер мен деректердің көздері</summary><ul id="credits"></ul><p style="font-size:15px">Тақырып «Биология», 7-сынып (Соловьева, Ибраимова, Алина, Атамұра, 2025) оқулығының 44–46-параграфтарымен салыстырып тексерілген. Түстегі қимыл: Dresler және т. б., Current Biology, 2011. Ми сағаты мен мелатонин: АҚШ Ұлттық жалпы медицина ғылымдары институты (NIGMS). Ұйқы фазалары: StatPearls, NCBI. Сөздермен тәжірибе: Gais және т. б., Learning and Memory, 2006. Ұйқысыз мазасыздық: Yoo және т. б., Current Biology, 2007. Ұйқы мен суық тию: Cohen және т. б., Archives of Internal Medicine, 2009. 111 қызметі: gov.kz.</p></details>
+</div></footer>
+<div class="toast" id="toast" role="status"><img id="toastImg" src="img/st1.jpg" alt=""><span id="toastTxt"></span></div>
+
+<script src="../_lib/three.min.js"></script>
+<script src="lab.js"></script>
+<script src="brain.js"></script>
+<script src="scenes.js"></script>
+<script src="app.js"></script>
+<script>
+(function(){var $=function(i){return document.getElementById(i)},SRC={gm:'g/index.html#lesson',hw:'h/index.html#lesson'},cur='';
+function rd(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
+function upd(){var g=rd('aide-game49-v1'),h=rd('aide-hw49-v1'),n=0,i;if(h&&h.q)for(i=0;i<4;i++)if(h.q[i]&&h.q[i].done)n++;var s=g&&g.stars||0;$('gmSt').textContent=s?'Жұлдыз: '+s+' / 3':'Әлі ойналған жоқ';$('gmSt').className='ags'+(s?' done':'');$('hwSt').textContent=n===4?'Үй тапсырмасы орындалды':'Орындалды: '+n+' / 4 тәжірибе';$('hwSt').className='ags'+(n===4?' done':'')}
+function open(k){if(cur)close();cur=k;var f=$(k+'Frame');if(!f.getAttribute('src'))f.setAttribute('src',SRC[k]);$(k+'Box').className='agm on';document.documentElement.style.overflow='hidden';$(k+'Close').focus()}
+function close(){if(!cur)return;var k=cur;cur='';var o=$(k+'Frame'),c=o.cloneNode(false);c.removeAttribute('src');o.replaceWith(c);$(k+'Box').className='agm';document.documentElement.style.overflow='';$(k+'Open').focus();upd()}
+[].forEach.call(document.querySelectorAll('[data-ag]'),function(b){b.addEventListener('click',function(){open(b.getAttribute('data-ag'))})});
+$('gmClose').addEventListener('click',close);$('hwClose').addEventListener('click',close);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+addEventListener('message',function(e){if(!e.data||e.source!==$('gmFrame').contentWindow&&e.source!==$('hwFrame').contentWindow)return;var a=e.data.aide;if(a==='close')close();if(a==='homework')open('hw');if(a==='game')open('gm')});
+addEventListener('storage',upd);upd()})();
+</script>
+<script id="kkFit">(function(){function f(){var t=document.querySelector('.covertext');if(!t)return;t.style.zoom='';if(innerWidth<901)return;var b=t.parentElement;while(b&&b!==document.body&&getComputedStyle(b).overflowY==='visible')b=b.parentElement;if(!b||b===document.body)return;for(var z=1;z>.62;z-=.04){t.style.zoom=z;var m=0;[].forEach.call(t.children,function(c){m=Math.max(m,c.getBoundingClientRect().bottom)});if(m<=b.getBoundingClientRect().bottom-10)break}}
+f();addEventListener('resize',f);addEventListener('load',f);document.fonts&&document.fonts.ready.then(f)})();</script><style id="phCss">/* только телефон */
+html.kkph{scroll-behavior:auto!important}
+.kkph *,.kkph *::before,.kkph *::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}
+.kkph .kkpc{display:none!important}
+.kkph .pal,.kkph .pal-call{display:none!important}
+.kkph label.sw,.kkph .tsw{display:none!important}
+
+.kkph .cover .cl,.kkph .cover .callouts{display:none!important}
+</style>
+</body>
+</html>
