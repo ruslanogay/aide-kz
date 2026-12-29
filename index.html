@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AIDE — Қазақстан мектептеріне арналған интерактивті сабақтар</title>
+<meta name="description" content="AIDE Қазақстанның мектеп бағдарламасы бойынша интерактивті сабақтар жасайды. Сабақтарды тезірек дайындауға қолдау көрсететін серіктестер іздейміз.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="kk_KZ">
+<meta property="og:title" content="AIDE — оқушы өзі түсініп оқитын сабақтар">
+<meta property="og:description" content="3D-модельдері, ойындары және тәжірибелері бар интерактивті сабақтар. Серіктестер іздейміз.">
+<meta property="og:image" content="https://ruslanogay.github.io/aide-kz/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://ruslanogay.github.io/aide-kz/">
+<meta name="theme-color" content="#1D4435">
+<style>
+@font-face{font-family:"Rubik";font-weight:500;font-display:swap;src:url(fonts/rubik-cyrillic-ext-500-normal.woff2) format("woff2");unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:"Rubik";font-weight:500;font-display:swap;src:url(fonts/rubik-cyrillic-500-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Rubik";font-weight:500;font-display:swap;src:url(fonts/rubik-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Rubik";font-weight:700;font-display:swap;src:url(fonts/rubik-cyrillic-ext-700-normal.woff2) format("woff2");unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:"Rubik";font-weight:700;font-display:swap;src:url(fonts/rubik-cyrillic-700-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Rubik";font-weight:700;font-display:swap;src:url(fonts/rubik-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Rubik";font-weight:800;font-display:swap;src:url(fonts/rubik-cyrillic-ext-800-normal.woff2) format("woff2");unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:"Rubik";font-weight:800;font-display:swap;src:url(fonts/rubik-cyrillic-800-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Rubik";font-weight:800;font-display:swap;src:url(fonts/rubik-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Golos Text";font-weight:400;font-display:swap;src:url(fonts/golos-text-cyrillic-ext-400-normal.woff2) format("woff2");unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:"Golos Text";font-weight:400;font-display:swap;src:url(fonts/golos-text-cyrillic-400-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Golos Text";font-weight:400;font-display:swap;src:url(fonts/golos-text-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Golos Text";font-weight:500;font-display:swap;src:url(fonts/golos-text-cyrillic-ext-500-normal.woff2) format("woff2");unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:"Golos Text";font-weight:500;font-display:swap;src:url(fonts/golos-text-cyrillic-500-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Golos Text";font-weight:500;font-display:swap;src:url(fonts/golos-text-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Golos Text";font-weight:600;font-display:swap;src:url(fonts/golos-text-cyrillic-ext-600-normal.woff2) format("woff2");unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:"Golos Text";font-weight:600;font-display:swap;src:url(fonts/golos-text-cyrillic-600-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Golos Text";font-weight:600;font-display:swap;src:url(fonts/golos-text-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{
+  --pine:#1D4435;
+  --pine-2:#163628;
+  --paper:#F3F6F4;
+  --white:#FFFFFF;
+  --ink:#13201A;
+  --muted:#53635B;
+  --on-pine:#D5E3DB;
+  --sun:#F4C243;
+  --line:#CBD8D0;
+  --display:"Rubik","Golos Text",system-ui,sans-serif;
+  --body:"Golos Text",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+
+h1,h2,h3{font-family:var(--display);margin:0;letter-spacing:-.015em}
+h1{font-weight:800;font-size:clamp(40px,4.7vw,62px);line-height:1}
+h2{font-weight:800;font-size:clamp(30px,4vw,52px);line-height:1.02;max-width:18ch}
+h3{font-weight:700;font-size:23px;line-height:1.15}
+p{margin:0 0 14px;max-width:62ch}
+.lead{font-size:clamp(18px,1.55vw,21px);line-height:1.55}
+section{padding:96px 0}
+
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--white);color:var(--ink);border:2px solid var(--ink);
+  border-radius:999px;padding:6px 14px;font:700 14px/1.2 var(--display);white-space:nowrap}
+.tag{display:inline-block;font:700 15px/1.2 var(--display);color:var(--pine);margin-bottom:10px}
+
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:999px;
+  font:700 16px/1.2 var(--display);text-decoration:none;border:2px solid var(--ink);background:var(--white);color:var(--ink);
+  box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.btn.sun{background:var(--sun)}
+.btn[aria-disabled="true"]{box-shadow:none;color:var(--muted);border-color:var(--line);pointer-events:none}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+
+.top{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:2px solid var(--ink)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.logo{font:800 24px/1 var(--display);letter-spacing:.04em;text-decoration:none}
+.top nav{display:flex;gap:6px;flex-wrap:wrap}
+.top nav a{text-decoration:none;font:500 15px/1 var(--body);padding:10px 12px;border-radius:999px}
+.top nav a:hover{background:var(--paper)}
+.top .btn{min-height:42px;padding:8px 18px;font-size:15px;box-shadow:3px 3px 0 var(--ink)}
+
+.hero{background:var(--pine);color:var(--white);padding:72px 0 110px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.kz{font:500 16px/1.4 var(--body);color:var(--on-pine);margin-bottom:22px}
+.hero h1{color:var(--white)}
+.hero .lead{color:var(--on-pine);margin-top:26px}
+.count{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:32px;margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.22)}
+.count div{font:500 15px/1.35 var(--body);color:var(--on-pine);max-width:15ch}
+.count b{display:block;font:800 36px/1 var(--display);color:var(--white);margin-bottom:6px;white-space:nowrap}
+
+.stack{position:relative;aspect-ratio:1271/647;margin:20px 0 30px 20px}
+.cover{position:absolute;inset:0;border-radius:16px;overflow:hidden;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink);background:#0d1a20}
+.cover img{width:100%;height:100%;object-fit:cover}
+.stack .pill{position:absolute;z-index:3}
+.stack .pill::before{content:"";width:10px;height:10px;border-radius:50%;border:2px solid var(--ink);background:var(--sun);flex:none}
+.p-hook{left:-22px;top:-18px}
+.p-3d{right:18px;bottom:-20px}
+@media (prefers-reduced-motion:no-preference){
+      .stack .pill{animation:pop .4s .9s both}
+}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}}
+
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:46px}
+.intro p{margin:0}
+
+.facts{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.facts li{background:var(--white);border:2px solid var(--ink);border-radius:18px;padding:24px}
+.facts strong{display:block;font:800 26px/1.1 var(--display);margin-bottom:8px}
+.facts span{color:var(--muted);font-size:16px}
+
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;left:28px;right:28px;top:27px;height:2px;background:var(--ink)}
+.steps li{counter-increment:s;position:relative;padding-right:18px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:56px;height:56px;border-radius:50%;
+  background:var(--white);border:2px solid var(--ink);font:800 22px/1 var(--display);margin-bottom:18px;position:relative}
+.steps li:first-child::before{background:var(--sun)}
+.steps strong{display:block;font:700 20px/1.2 var(--display);margin-bottom:6px}
+.steps span{display:block;font-size:15px;color:var(--muted);line-height:1.5}
+
+.sheet{background:var(--pine);color:var(--white)}
+.sheet h2{color:var(--white)}
+.sheet .lead,.sheet p{color:var(--on-pine)}
+.ai-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.chat{background:var(--pine-2);border:2px solid var(--ink);border-radius:22px;padding:26px;box-shadow:8px 8px 0 var(--ink)}
+.msg{max-width:86%;padding:12px 16px;border-radius:18px;font-size:16px;line-height:1.45;margin-bottom:12px;border:2px solid var(--ink)}
+.msg.me{margin-left:auto;background:var(--sun);color:var(--ink);border-bottom-right-radius:6px}
+.msg.ai{background:var(--white);color:var(--ink);border-bottom-left-radius:6px}
+.msg.ai b{font-family:var(--display)}
+.chat small{display:block;color:var(--on-pine);font-size:13px;margin-top:6px}
+.ai-points{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:16px}
+.ai-points li{padding-left:28px;position:relative;color:var(--on-pine)}
+.ai-points li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;border-radius:50%;background:var(--sun);border:2px solid var(--ink)}
+.ai-points b{color:var(--white);font-family:var(--display);font-weight:700}
+
+.lesson-main{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;align-items:stretch}
+.lessons-side{display:contents}
+.lesson{background:var(--white);border:2px solid var(--ink);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:6px 6px 0 var(--ink)}
+.lesson figure{margin:0;border-bottom:2px solid var(--ink);background:#0d1a20}
+.lesson figure img{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:left center}
+.lesson .in{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.lesson h3{margin-bottom:8px}
+.lesson p{font-size:16px;color:var(--muted)}
+.lesson .btn{align-self:flex-start;margin-top:auto;min-height:46px;box-shadow:3px 3px 0 var(--ink)}
+.phys-h{margin:60px 0 22px}
+.phys-h h3{font-size:28px}
+.phys{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+
+.why-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.big-num{border-top:2px solid rgba(255,255,255,.5);padding:18px 0 22px;color:var(--on-pine)}
+.big-num b{display:block;font:800 clamp(36px,4.6vw,60px)/1 var(--display);margin-bottom:8px;color:var(--white)}
+.big-num:first-child b{color:var(--sun)}
+.src{font-size:13px}
+.src a{color:inherit}
+
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.way{background:var(--white);border:2px solid var(--ink);border-radius:20px;padding:26px;display:flex;flex-direction:column}
+.way.main{background:var(--sun);box-shadow:8px 8px 0 var(--ink)}
+.way h3{margin-bottom:16px}
+.way dl{margin:0 0 22px;font-size:16px}
+.way dt{font-weight:600;margin-top:12px}
+.way dd{margin:3px 0 0;color:var(--muted)}
+.way.main dd{color:#3c3412}
+.way .btn{margin-top:auto;align-self:flex-start;min-height:46px;box-shadow:3px 3px 0 var(--ink)}
+
+.yt{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.yt .kz{color:var(--pine);font-weight:600}
+.frame{margin:0;border:2px solid var(--ink);border-radius:18px;overflow:hidden;box-shadow:8px 8px 0 var(--ink);background:#000}
+.frame figcaption{background:var(--white);border-top:2px solid var(--ink);padding:10px 16px;font-size:14px;color:var(--muted)}
+
+.plan{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink)}
+.plan li{padding:22px 20px 0 0;position:relative}
+.plan li::before{content:"";position:absolute;top:-9px;left:0;width:16px;height:16px;border-radius:50%;background:var(--paper);border:2px solid var(--ink)}
+.plan li.now::before{background:var(--sun)}
+.plan strong{display:block;font:700 19px/1.2 var(--display);margin-bottom:6px}
+.plan span{color:var(--muted);font-size:16px}
+
+.team{display:grid;grid-template-columns:1fr 1fr 220px;gap:28px;align-items:stretch;margin-top:40px}
+.person{background:var(--white);border:2px solid var(--ink);border-radius:20px;padding:26px}
+.person h3{font-size:25px;margin-bottom:6px}
+.person p{color:var(--muted);font-size:16px;margin:0}
+.mascot{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:14px;color:var(--muted)}
+.mascot img{width:170px;image-rendering:pixelated;margin-bottom:6px}
+
+.contact{background:var(--pine);color:var(--white);padding:96px 0}
+.contact h2{color:var(--white);max-width:16ch}
+.contact .lead{color:var(--on-pine);margin-top:22px}
+.who{font:700 17px/1.3 var(--display);color:var(--white);margin:26px 0 0}
+.contact .btns{margin-top:14px}
+footer{background:var(--pine-2);color:var(--on-pine);font-size:13px;padding:22px 0}
+
+.gap-top-0{padding-top:0}
+.h2-space{margin-bottom:46px}
+
+@media (max-width:1020px){
+  .hero-grid,.ai-grid,.why-grid,.yt,.intro,.lesson-main{grid-template-columns:1fr}
+  .intro{gap:18px}
+  .stack{max-width:660px;margin:30px 0 30px 14px}
+  .lesson-main{grid-template-columns:1fr 1fr}
+  .ways,.facts{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;gap:18px}
+  .steps::before{left:27px;right:auto;top:28px;bottom:28px;width:2px;height:auto}
+  .steps li{display:grid;grid-template-columns:56px 1fr;column-gap:18px;padding:0}
+  .steps li::before{margin:0;grid-row:span 2}
+  .plan{grid-template-columns:1fr 1fr;row-gap:30px}
+  .team{grid-template-columns:1fr 1fr}
+  .mascot{grid-column:1/-1}
+  .top nav{display:none}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  section,.contact{padding:64px 0}
+  .gap-top-0{padding-top:0}
+  .wrap{padding:0 18px}
+  .hero{padding:44px 0 80px}
+  .stack{margin:34px 0 30px 8px}
+      .lesson-main{grid-template-columns:1fr}
+  .p-hook{left:-10px;top:-16px}
+  .p-3d{right:8px;bottom:-18px}
+  .pill{font-size:13px;padding:5px 11px}
+  .phys,.team,.plan{grid-template-columns:1fr}
+  .btns .btn{width:100%}
+  .lesson .btn,.way .btn{width:auto;align-self:stretch}
+  .count{grid-template-columns:repeat(3,auto);gap:18px}
+  .count b{font-size:26px}
+  .count div{font-size:13px}
+}
+
+.stack{aspect-ratio:1000/800}
+.big-num:first-child b{color:var(--white)}.soon{display:inline-block;margin-bottom:18px;padding:6px 14px;border:2px solid var(--on-pine);border-radius:999px;font:700 14px/1.2 var(--display);color:var(--white)}.hero{padding:64px 0 88px}.stack{margin:18px 0 22px 20px}@media (max-width:1020px){.hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:0}.hero-grid>div:first-child{display:contents}.hero-grid .kz{order:1}.hero-grid h1{order:2}.hero-grid .stack{order:3;margin:40px 0 26px;aspect-ratio:1000/800}.hero-grid .lead{order:4}.hero-grid .btns{order:5}.hero-grid .count{order:6}.p-hook{left:-6px}}.team{grid-template-columns:repeat(3,1fr) 190px}.subj{margin:0 0 20px}.subj.next{margin-top:64px}.subj h3{font-size:28px}.five{display:grid;grid-template-columns:repeat(6,1fr);gap:28px}.five .lesson{grid-column:span 2}.five .lesson:nth-child(-n+2){grid-column:span 3}.five .lesson figure img{object-position:center}@media (max-width:1020px){.team{grid-template-columns:1fr 1fr}.five{grid-template-columns:1fr 1fr}.five .lesson,.five .lesson:nth-child(-n+2){grid-column:auto}.five .lesson:first-child{grid-column:1/-1}}@media (max-width:640px){.team{grid-template-columns:1fr}.five{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;padding:0 18px 14px;scroll-padding:18px}.five .lesson{flex:0 0 82%;scroll-snap-align:start}}.note.last{margin:36px 0 0}.note{margin:0 0 28px;padding:14px 18px;border:2px solid var(--ink);border-radius:14px;background:var(--white);max-width:none;font-size:16px}
+@media (max-width:640px){h1{font-size:36px;line-height:1.05}@media (max-width:350px){.pill{font-size:11.5px;padding:5px 9px}}h2{font-size:29px;line-height:1.08}.count{gap:14px}}
+
+.viewer{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--paper)}.viewer[open]{display:flex;flex-direction:column}.vbar{display:flex;align-items:center;gap:18px;padding:9px 18px;border-bottom:2px solid var(--ink);background:var(--white)}.vbar .btn{min-height:42px;padding:8px 18px;font-size:15px;box-shadow:3px 3px 0 var(--ink);flex:none;cursor:pointer}.vbar strong{font:700 16px/1.25 var(--display);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.vbox{flex:1;position:relative;min-height:0}.vbox p{position:absolute;inset:0;margin:0;display:grid;place-items:center;color:var(--muted)}.vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--paper)}
+.modes{display:grid;grid-template-columns:1.55fr 1fr;gap:28px;align-items:stretch}
+.mode{border:2px solid var(--ink);border-radius:20px;background:var(--white);display:flex;flex-direction:column;overflow:hidden}
+.mode .view{background:var(--on-pine);border-bottom:2px solid var(--ink);height:330px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.board{position:relative;width:min(84%,500px);aspect-ratio:16/9;border:9px solid var(--ink);border-radius:10px;overflow:hidden;background:#d5dde0}
+.board img{width:100%;height:100%;object-fit:cover;object-position:62% center;display:block}
+.board p,.phone p{position:absolute;left:0;top:0;margin:0;font:700 18px/1.2 var(--display);color:var(--ink);padding:14px 16px;max-width:62%}
+.phone{position:relative;width:176px;height:300px;border:8px solid var(--ink);border-radius:26px;overflow:hidden;background:#b5d9ec}
+.phone img{position:absolute;left:0;bottom:0;width:100%;height:100%;object-fit:cover;object-position:32% center}
+.phone p{max-width:none;font-size:15px;padding:16px 14px}
+.mode .in{padding:28px;display:grid;gap:20px;align-content:start}
+.mode.school .in{grid-template-columns:1fr 1fr;row-gap:20px}
+.mode h3{font-size:28px;margin:0;grid-column:1/-1}
+.mode h4{font:700 19px/1.25 var(--display);margin:0 0 8px}
+.mode .in p{margin:0;font-size:16px;color:var(--muted)}
+.road{list-style:none;margin:0;padding:0;counter-reset:r;border-top:2px solid var(--ink)}
+.road li{counter-increment:r;display:grid;grid-template-columns:52px 1fr 1.35fr .95fr;gap:28px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
+.road li:last-child{border-bottom:2px solid var(--ink)}
+.road li::before{content:counter(r);width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font:700 19px/1 var(--display);background:var(--white)}
+.road li.now::before{background:var(--sun)}
+.road h3{font-size:22px;margin:0}
+.road h3 small{display:block;font:500 15px/1.4 var(--body);color:var(--muted);margin-top:6px}
+.road p{margin:0;font-size:16px}
+.road .m{color:var(--muted)}
+.road .m b{display:block;color:var(--pine);font:700 15px/1.3 var(--display);margin-bottom:4px}
+.also{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:34px}
+.also h3{font-size:20px;margin:0 0 6px}.also p{margin:0;font-size:16px;color:var(--muted)}
+.crew{margin-top:8px;border-top:2px solid var(--ink)}
+.mate{display:grid;grid-template-columns:200px 1fr 1.25fr;gap:36px;padding:34px 0;border-bottom:1px solid var(--line);align-items:start}
+.mate:last-child{border-bottom:0;padding-bottom:0}
+.face{width:200px;height:220px;border:2px solid var(--ink);border-radius:20px;overflow:hidden;background:var(--pine);color:var(--on-pine);display:grid;place-items:center;font:700 58px/1 var(--display)}
+.face img{width:100%;height:100%;object-fit:cover;display:block}
+.mate h3{font-size:27px;line-height:1.12;margin:0 0 10px}
+.mate p{margin:0;font-size:17px}
+.mate .edu{color:var(--muted);font-size:16px}
+.did{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
+.did li{display:grid;grid-template-columns:56px 1fr;gap:14px;font-size:16px;line-height:1.5}
+.did b{font:700 16px/1.5 var(--display);color:var(--pine)}
+.about{display:grid;grid-template-columns:1fr 210px;gap:56px;align-items:center;margin-bottom:40px}
+.about h2{margin-bottom:20px}
+@media (max-width:1020px){.modes{grid-template-columns:1fr}.road li{grid-template-columns:52px 1fr;gap:10px 18px}.road li::before{grid-row:span 3}.mate{grid-template-columns:150px 1fr;gap:18px 26px}.face{width:150px;height:170px;font-size:46px;grid-row:span 2}.mate>div:last-child{grid-column:2}}
+@media (max-width:640px){.mode .view{height:250px}.phone{height:236px;width:150px}.phone p{font-size:13.5px;padding:12px 11px}.board{width:88%;border-width:7px}.board p{font-size:14px;padding:10px 12px}.mode .in{padding:22px 20px 26px}.mode.school .in{grid-template-columns:1fr}.also{grid-template-columns:1fr;gap:22px}.about{grid-template-columns:1fr;gap:26px}.mate{grid-template-columns:104px 1fr;gap:16px 18px;align-items:center}.face{width:104px;height:118px;font-size:34px;border-radius:16px;grid-row:auto}.mate>div:last-child{grid-column:1/-1}.mate h3{font-size:22px}}
+</style>
+<script>
+/* бет әрдайым басынан ашылады */
+if('scrollRestoration' in history) history.scrollRestoration='manual';
+if(location.hash) history.replaceState(null,'',location.pathname+location.search);
+function aideTop(){window.scrollTo(0,0)}
+window.addEventListener('load',aideTop);
+window.addEventListener('pageshow',function(e){if(e.persisted)aideTop()});
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="AIDE, беттің басына">AIDE</a>
+    <nav aria-label="Бөлімдер">
+      <a href="#modes">Кімге арналған</a>
+      <a href="#lessons">Сабақтар</a>
+      <a href="#ai">ЖИ-көмекші</a>
+      <a href="#plan">Жоспар</a>
+      <a href="#team">Команда</a>
+    </nav>
+    <a class="btn sun" href="#help">Қолдау көрсету</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kz">Қазақстан мектептеріне арналған интерактивті сабақтар</p>
+      <h1>Оқушы жаттамай, өзі түсініп оқитын сабақтар</h1>
+      <p class="lead">AIDE Қазақстанның мектеп бағдарламасы бойынша интерактивті сабақтар жасайды. Оларда 3D-модельдер, тәжірибелер мен ойындар бар. Қазақ тіліндегі жаңа сабақтарды тезірек дайындауға қаржылай қолдау көрсететін серіктестер іздейміз.</p>
+      <div class="btns">
+        <a class="btn sun" href="#help">Қалай қолдауға болады</a>
+        <a class="btn" href="#lessons">Сабақтарды көру</a>
+      </div>
+      <div class="count">
+        <div><b>97</b>дайын сабақ, 7‑сынып</div>
+        <div><b>63</b>сабақ қазақ тілінде</div>
+        <div><b>№ 110</b>алғашқы мектеп, 2026 жылғы желтоқсан</div>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="cover c1"><img src="img/hero.jpg" width="1400" height="1120" alt="«Вирустар» сабағының мұқабасы: бактерияға қонған вирустың 3D-моделі. Сұрақ: «Ол қоректенбейді, тыныс алмайды. Сонда тірі ме?»"></div>
+      <span class="pill p-hook">Ойландыратын сұрақ</span>
+      <span class="pill p-3d">Вирустың 3D-моделі</span>
+    </div>
+  </div>
+</section>
+
+<section id="what">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Сілтеме арқылы ашылатын дайын сабақ</h2>
+      <p class="lead">AIDE-нің әр сабағы — жеке веб-бет. Ол телефонда да, планшетте де, мектеп компьютерінде де ашылады. Бағдарлама орнатудың да, тіркелудің де қажеті жоқ.</p>
+    </div>
+    <ul class="facts">
+      <li><strong>3D-модельдер</strong><span>Жүректі, миды, жасушаны немесе вирусты айналдырып, бөлшектеп, ішіне үңілуге болады.</span></li>
+      <li><strong>Ойындар мен тәжірибелер</strong><span>Виртуалды зертхана, тақырыпқа сай ойын және оқушы үйде өзі жасайтын тәжірибе.</span></li>
+      <li><strong>Тест пен үй тапсырмасы</strong><span>Оқушы білімін бірден тексереді, жетістігі үшін марапат жинайды, үйде тағы бір тәжірибе жасайды.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="modes" class="gap-top-0">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Мектепте де, үйде де оқуға болады</h2>
+      <p class="lead">AIDE мектепке де, өз бетімен оқитын балаға да арналған. Сабақ біреу, ал оны пайдаланудың үш жолы бар.</p>
+    </div>
+    <div class="modes">
+      <div class="mode school">
+        <div class="view" aria-hidden="true"><div class="board"><img src="img/b47.jpg" width="1200" height="600" alt="" loading="lazy"><p style="inset:auto auto 0 0;top:auto;bottom:0;left:0;right:auto;max-width:62%;background:var(--white);color:var(--ink);border-radius:0 10px 0 0">Бүркіт аңшыға неге қайтып келеді?</p></div></div>
+        <div class="in">
+          <h3>Мектепке</h3>
+          <div><h4>Сабақ үстінде</h4><p>Мұғалім сабақты интерактивті тақтада ашып, тақырыпты 3D-модель арқылы түсіндіреді, сыныппен бірге тәжірибе жасап, тест өткізеді.</p></div>
+          <div><h4>Қосымша білім беру</h4><p>Үйірмеде, факультативте немесе қосымша сабақта оқушылар тақырыпты тереңірек зерттейді: тәжірибені қайталап, нәтижесін бірге талқылайды.</p></div>
+        </div>
+      </div>
+      <div class="mode">
+        <div class="view" aria-hidden="true"><div class="phone"><img src="img/b39.jpg" width="1200" height="600" alt="" loading="lazy"><p>Сүйегі жоқ шегіртке қалай секіреді?</p></div></div>
+        <div class="in">
+          <h3>Балаға</h3>
+          <div><h4>Үйде өз бетімен оқу</h4><p>Сабақтан қалған, тақырыпты түсінбей қалған немесе көбірек білгісі келген бала сілтемені ашып, өз қарқынымен оқиды. Түсінбеген жеріне қайта оралып, білімін тестпен тексереді.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="sheet">
+  <div class="wrap why-grid">
+    <div>
+      <h2>Сапалы сабақ баланың қайда тұратынына байланысты болмауы керек</h2>
+      <p class="lead" style="margin-top:22px">Ауылдағы оқушы да Астана мен Алматыдағы құрдасымен бірдей сапалы сабақ оқыса дейміз. Әрі ол сабақ қазақ тілінде де болуы керек.</p>
+      <p>AIDE сабағына интернет пен экран жеткілікті. Қымбат зертхана мен құрал-жабдық қажет емес: тәжірибелер симуляцияда өтеді, ал үй тәжірибелері қолда бар заттармен жасалады.</p>
+    </div>
+    <div>
+      <div class="big-num"><b>40%</b>Қазақстан оқушыларының ауыл мектептерінде оқитын бөлігі</div>
+      <div class="big-num"><b>5 247</b>ауыл мектебі бар, ал елдегі мектептердің жалпы саны — шамамен 8 000. Ауыл мектептерінің жартысы — шағын жинақты.</div>
+      <div class="big-num"><b>18 балл</b>PISA-2022 зерттеуіндегі қала мен ауыл оқушыларының математикадан алған нәтижелерінің айырмасы</div>
+      <p class="src">Дереккөздер: ҚР Оқу-ағарту министрлігі (<a href="https://rus.azattyq-ruhy.kz/news/77623-polovina-selskikh-shkol-kazakhstana-iavliaiutsia-malokomplektnymi/amp" target="_blank" rel="noopener">Azattyq Rýhy</a>), <a href="https://kazpravda.kz/n/razryv-v-znaniyah-mezhdu-gorodskimi-i-selskimi-shkolnikami-sokrashchaetsya-v-kazahstane/" target="_blank" rel="noopener">Kazpravda.kz</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2 class="h2-space">Бір сабақтың бес қадамы</h2>
+    <ol class="steps">
+      <li><strong>Қызығушылық ояту</strong><span>Алғашқы минуттан баурайтын сұрақ немесе көрініс. Оқушы жауабын білуге асығады.</span></li>
+      <li><strong>Теория</strong><span>3D-модельдері бар қысқа бөлімдер. Әрқайсысында бір ғана ой айтылады, артық термин жоқ.</span></li>
+      <li><strong>Практика</strong><span>Зертхана, ойын және тест. Қателескен оқушы жазаланбайды: әр қате дұрыс жауапқа жетелейді.</span></li>
+      <li><strong>Рефлексия</strong><span>Оқушы нені түсінгенін, нені қайталау керегін өзі белгілейді.</span></li>
+      <li><strong>Қайталау</strong><span>Үйде жасалатын «Неге олай?» тәжірибесі: алдымен оқушы өзі тексереді, содан кейін жауабын біледі.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="lessons">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Сабақтарды өзіңіз көріңіз</h2>
+      <p class="lead">Сабақты сілтеме арқылы кез келген адам аша алады, аккаунтқа кірудің қажеті жоқ. Компьютерден немесе планшеттен қараған ыңғайлы, бірақ телефонда да жақсы ашылады.</p>
+    </div>
+    <div class="subj"><h3>Биология, 7‑сынып</h3></div>
+    <div class="five">
+      <article class="lesson ">
+        <figure><img src="img/b47.jpg" width="1200" height="600" alt="«Рефлекстер» сабағы: аңшының қолына қарай ұшып келе жатқан бүркіт" loading="lazy"></figure>
+        <div class="in"><span class="tag">47-сабақ</span>
+          <h3>Рефлекстер</h3>
+          <p>Бүркіт ұшып кете алар еді. Ол неге қайтып келеді? Оқушы Павлов тәжірибесін өзі қайталап, шартты рефлекстің қалай пайда болатынын көреді.</p>
+          <a class="btn" href="sabaq/b47/index.html" data-lesson="47-сабақ. Рефлекстер">Сабақты ашу</a>
+        </div>
+      </article>
+      <article class="lesson ">
+        <figure><img src="img/b41.jpg" width="1200" height="600" alt="«Жүйке жүйесінің қызметтері» сабағы: секіріп бара жатқан қосаяқ пен нейронның 3D-моделі" loading="lazy"></figure>
+        <div class="in"><span class="tag">41-сабақ</span>
+          <h3>Жүйке жүйесінің қызметтері</h3>
+          <p>«Секір!» деген бұйрық қосаяқтың аяғына қалай лезде жетеді? Оқушы жүйке жасушасын бөлшектеп көріп, сигналдың жолын бақылайды.</p>
+          <a class="btn" href="sabaq/b41/index.html" data-lesson="41-сабақ. Жүйке жүйесінің қызметтері">Сабақты ашу</a>
+        </div>
+      </article>
+      <article class="lesson ">
+        <figure><img src="img/b27.jpg" width="1200" height="600" alt="«Өсімдіктердің тыныс алуы» сабағы: қайыңдар, олардың тамыры және банкадағы үрмебұршақ" loading="lazy"></figure>
+        <div class="in"><span class="tag">27-сабақ</span>
+          <h3>Өсімдіктердің тыныс алуы</h3>
+          <p>Өкпесі жоқ қайың қалай тыныс алады? Оқушы өскін шығарған үрмебұршақпен тәжірибе жасап, өсімдіктің де оттек жұмсайтынына көз жеткізеді.</p>
+          <a class="btn" href="sabaq/b27/index.html" data-lesson="27-сабақ. Өсімдіктердің тыныс алуы">Сабақты ашу</a>
+        </div>
+      </article>
+      <article class="lesson ">
+        <figure><img src="img/b39.jpg" width="1200" height="600" alt="«Жануарлардың қозғалыс мүшелері» сабағы: шегіртке мен қосаяқтың 3D-моделі" loading="lazy"></figure>
+        <div class="in"><span class="tag">39-сабақ</span>
+          <h3>Жануарлардың қозғалыс мүшелері</h3>
+          <p>Бірде-бір сүйегі жоқ шегіртке қалай секіреді? Су тамшысындағы жасушадан даланың секіргіштеріне дейін 3D-модельдерді бөлшектеп көруге болады.</p>
+          <a class="btn" href="sabaq/b39/index.html" data-lesson="39-сабақ. Жануарлардың қозғалыс мүшелері">Сабақты ашу</a>
+        </div>
+      </article>
+      <article class="lesson ">
+        <figure><img src="img/b49.jpg" width="1200" height="600" alt="«Ұйқының маңызы» сабағы: пойызда ұйықтап жатқан адам" loading="lazy"></figure>
+        <div class="in"><span class="tag">49-сабақ</span>
+          <h3>Ұйқының маңызы</h3>
+          <p>Түсіңде неге жүгіре алмайсың? Оқушы бір түнді күн батқаннан таңға дейін бақылап, ұйқы кезінде мидың не істейтінін біледі.</p>
+          <a class="btn" href="sabaq/b49/index.html" data-lesson="49-сабақ. Ұйқының маңызы">Сабақты ашу</a>
+        </div>
+      </article>
+    </div>
+    <div class="subj next"><h3>Физика, 7‑сынып</h3></div>
+    <div class="five">
+      <article class="lesson ">
+        <figure><img src="img/m5.jpg" width="1200" height="600" alt="«Векторлар мен скалярлар» сабағы: орман үстіндегі тікұшақ пен бағыт көрсеткісі" loading="lazy"></figure>
+        <div class="in"><span class="tag">5-сабақ</span>
+          <h3>Векторлар мен скалярлар</h3>
+          <p>Турист лагерьден 3 км жерде адасып қалды. Оны табуға бір сан жеткілікті ме? Оқушы тікұшаққа бағыт беріп, вектордың не үшін керегін түсінеді.</p>
+          <a class="btn" href="https://claude.ai/artifact/5qmRYxhsotkFZUETNrzXE3" target="_blank" rel="noopener">Сабақты ашу</a>
+        </div>
+      </article>
+      <article class="lesson ">
+        <figure><img src="img/m32.jpg" width="1200" height="600" alt="«Механикалық жұмыс. Қуат» сабағы: шаңырақ көтеріп тұрған ат, қыз бен қария" loading="lazy"></figure>
+        <div class="in"><span class="tag">32-сабақ</span>
+          <h3>Механикалық жұмыс. Қуат</h3>
+          <p>Шаңырақты көтерген ат жұмыс істейді, ал оны қозғалтпай ұстап тұрса, жұмыс нөлге тең. Неге?</p>
+          <a class="btn" href="https://claude.ai/artifact/8JxbVpca6RqARQETowJ1oP" target="_blank" rel="noopener">Сабақты ашу</a>
+        </div>
+      </article>
+      <article class="lesson ">
+        <figure><img src="img/m34.jpg" width="1200" height="600" alt="«Энергияның айналуы» сабағы: алтыбақан теуіп тұрған қыз" loading="lazy"></figure>
+        <div class="in"><span class="tag">34-сабақ</span>
+          <h3>Энергияның айналуы</h3>
+          <p>Алтыбақан қоңырауға жете ме? Оқушы бастапқы биіктікті өзгертіп, жауабын өзі табады.</p>
+          <a class="btn" href="https://claude.ai/artifact/HonSBUiNSojjHCrQVoqFsa" target="_blank" rel="noopener">Сабақты ашу</a>
+        </div>
+      </article>
+      <article class="lesson ">
+        <figure><img src="img/m41.jpg" width="1200" height="600" alt="«Күн жүйесі» сабағы: Күн мен комета үстіндегі қария" loading="lazy"></figure>
+        <div class="in"><span class="tag">41-сабақ</span>
+          <h3>Күн жүйесі</h3>
+          <p>Қай жерде бір тәулікте екі туған күн болады? Оқушы кометаға мініп, Күннен Плутонға дейін ұшады.</p>
+          <a class="btn" href="https://claude.ai/artifact/QBiwFYzGbUZLD4hY6E6hQJ" target="_blank" rel="noopener">Сабақты ашу</a>
+        </div>
+      </article>
+      <article class="lesson ">
+        <figure><img src="img/m33.jpg" width="1200" height="600" alt="«Кинетикалық және потенциалдық энергия» сабағы: тас тиелген шана, мұз қабырға және қой" loading="lazy"></figure>
+        <div class="in"><span class="tag">33-сабақ</span>
+          <h3>Кинетикалық және потенциалдық энергия</h3>
+          <p>Шананың жылдамдығы екі есе артты. Ал энергиясы ше? Оқушы шананы екпіндетіп, мұз қабырғаны бұзып көреді.</p>
+          <a class="btn" href="https://claude.ai/artifact/7QhkwV2zJAZvfS4bLG7vAv" target="_blank" rel="noopener">Сабақты ашу</a>
+        </div>
+      </article>
+    </div>
+    <p class="note last">Биология сабақтарының әрқайсысында ойын мен үй тапсырмасы да бар.</p>
+  </div>
+</section>
+
+<section id="ai" class="sheet">
+  <div class="wrap ai-grid">
+    <div>
+      <span class="soon">Қолдау қажет</span>
+      <h2>Мұғалім үлгермегенде жауап беретін көмекші</h2>
+      <p class="lead" style="margin-top:22px">Сыныпта оқушы көп, мұғалім біреу. Ол әр оқушыға жеке көңіл бөліп үлгере бермейді, ал үйде сұрайтын адам көбіне табылмайды. Сондықтан сабаққа жасанды интеллект (ЖИ) негізіндегі көмекші қосқымыз келеді. Ол әлі іске қосылған жоқ: оны әзірлеуге, сынақтан өткізуге және серверге қаражат керек. Көмекші мынадай болады:</p>
+      <ul class="ai-points">
+        <li><b>Дайын жауап бермейді, бағыт береді.</b> Қарапайым тілмен түсіндіріп, оқушыны жауапқа өзі жетуге жетелейді.</li>
+        <li><b>Сыныпта да, үйде де көмектеседі.</b> Оқушы кешке үй тапсырмасын орындап отырса да, қасында болады.</li>
+        <li><b>Мұғалімнің жұмысын жеңілдетеді.</b> Қарапайым сұрақтарды көмекші түсіндіреді, ал мұғалім көмек қажет оқушыларға көбірек уақыт бөледі.</li>
+      </ul>
+    </div>
+    <div class="chat" role="img" aria-label="Оқушы мен ЖИ-көмекшінің әңгімесінен үлгі">
+      <div class="msg me">Түнде ұйықтап жатқанда ойламасам да, неге дем ала беремін?</div>
+      <div class="msg ai">Сабақтағы сызбаны еске түсірші: сен ұйықтап жатқанда тыныс алуды мидың қай бөлігі басқарады: ми сыңарлары ма, әлде ми діңі ме?</div>
+      <div class="msg me">Ми діңі ме?</div>
+      <div class="msg ai"><b>Дұрыс.</b> Ми діңі көкетке сигналды өзі жібереді, ол үшін сенің ойлануың қажет емес. Сондықтан түнімен мыңдаған рет дем аласың, бірақ біреуі де есіңде қалмайды.</div>
+      <small>Болашақ көмекшінің үлгісі: «Ми» тақырыбы бойынша әңгіме</small>
+    </div>
+  </div>
+</section>
+
+<section id="help">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Қолдауыңыз қайда жұмсалады</h2>
+      <p class="lead">Қазір AIDE-ні үш адам жасап жатыр. Серіктестердің қолдауы тікелей сабақ әзірлеуге жұмсалады. Соның арқасында оқушыларға қазір жетіспейтін үш нәрсе тезірек дайын болады.</p>
+    </div>
+    <div class="ways">
+      <div class="way "><h3>Қазақ тіліндегі сабақтар</h3>
+        <dl><dt>Не істейміз</dt><dd>Дайын сабақтарды қазақ тіліне бейімдеп, бейнесабақтарды қазақша дыбыстаймыз. Олар YouTube-та тегін жарияланады.</dd><dt>Балаларға не береді</dt><dd>Еліміздің кез келген оқушысы аша алатын, ана тіліндегі сапалы сабақ.</dd></dl>
+        <a class="btn" href="#contact">Қолдау көрсету</a></div>
+      <div class="way "><h3>ЖИ-көмекші</h3>
+        <dl><dt>Не істейміз</dt><dd>Сабақ тақырыбын түсіндіріп, оқушының сұрағына жауап беретін көмекшіні әзірлеп, сынақтан өткіземіз. Қолдау сервер мен ЖИ қызметінің ақысына да жұмсалады.</dd><dt>Балаларға не береді</dt><dd>Мұғалімнің қолы тимей жатса да, оқушы сыныпта да, үйде де кез келген сәтте көмек алады.</dd></dl>
+        <a class="btn" href="#contact">Қолдау көрсету</a></div>
+      <div class="way "><h3>Жаңа сабақтар</h3>
+        <dl><dt>Не істейміз</dt><dd>Жаңа тақырыптар, сыныптар мен пәндер бойынша сабақ жасаймыз.</dd><dt>Балаларға не береді</dt><dd>8–9‑сынып физикасы, одан кейін мектеп бағдарламасындағы басқа пәндер.</dd></dl>
+        <a class="btn" href="#contact">Қолдау көрсету</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="youtube" class="gap-top-0">
+  <div class="wrap yt">
+    <div>
+      <h2>Қазақ тіліндегі алғашқы бейнесабақтар YouTube-та жарияланады</h2>
+      <p class="lead" style="margin-top:22px">Кез келген оқушы тегін, тіркелмей көре алады. Ең сәтті сабақтардан бастаймыз, ал серіктестер жаңаларын шығаруға көмектеседі.</p>
+      <div class="btns"><a class="btn" aria-disabled="true">Арна жақында ашылады</a></div>
+    </div>
+    <figure class="frame">
+      <img src="img/video_cells.jpg" width="1280" height="720" alt="AIDE бейнеролигінен кадр: қамалға ұқсаған өсімдік жасушасы мен аңшыға ұқсаған жануар жасушасы" loading="lazy">
+      <figcaption>Жасушалар туралы ғылыми-танымал бейнеролигімізден кадр</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="plan" class="gap-top-0">
+  <div class="wrap">
+    <div class="intro">
+      <h2>AIDE-ні оқушыларға қалай жеткіземіз</h2>
+      <p class="lead">Алдымен бір мектепте сынап көреміз, содан кейін басқа мектептерге ұсынамыз. Жарнамаға соңында ғана кірісеміз: ол кезде қай сабақтың балаларға көбірек көмектесетінін білетін боламыз.</p>
+    </div>
+    <ol class="road">
+      <li class="now"><h3>№ 110 мектептен бастаймыз<small>2026 жылғы желтоқсан</small></h3><p>Дайын сабақтарды сыныпта және қосымша сабақтарда қолданамыз. Мұғалімдер мен оқушылардың пікірін тыңдап, сабақтардың түсініксіз жерлерін түзетеміз.</p><p class="m"><b>Нәтижесін неден білеміз</b>Оқушылардың тест нәтижесі мен мұғалімдердің пікірінен</p></li>
+      <li><h3>Басқа мектептерге ұсынамыз</h3><p>Мұғалімдерге ашық сабақ көрсетіп, № 110 мектепте не өзгергенін айтып береміз. Дайын сабақтарды өз сыныптарында сынап көруді ұсынамыз.</p><p class="m"><b>Нәтижесін неден білеміз</b>AIDE сабақтарын тұрақты қолданатын мектептердің санынан</p></li>
+      <li><h3>YouTube-та қазақша бейнесабақтар шығарамыз</h3><p>Бейнесабақтарды кез келген бала тегін көреді. Әр бейненің астында сол тақырыптағы интерактивті сабаққа сілтеме тұрады.</p><p class="m"><b>Нәтижесін неден білеміз</b>Бейнені көріп, сабақты ашқан оқушылардың санынан</p></li>
+      <li><h3>Баланың үйде өз бетімен оқуына жағдай жасаймыз</h3><p>Мұғалімдер сабақ сілтемесін оқушылар мен ата-аналарға жібереді. Бала өз сыныбына арналған тақырыпты тауып, үйде өзі оқиды.</p><p class="m"><b>Нәтижесін неден білеміз</b>Сабақты соңына дейін оқып, келесісін ашқан балалардың санынан</p></li>
+      <li><h3>Жарнамаға кірісеміз</h3><p>Оқушылар ең көп ұнатқан сабақтарды әлеуметтік желілерде ата-аналар мен мұғалімдерге көрсетеміз.</p><p class="m"><b>Нәтижесін неден білеміз</b>Жарнама арқылы келіп, оқуын жалғастырған балалардың санынан</p></li>
+    </ol>
+    <div class="also">
+      <div><h3>Сабақтар да көбейе береді</h3><p>Келесі кезекте — 8–9‑сынып физикасы, одан кейін басқа пәндер.</p></div>
+      <div><h3>Ауыл мектептеріне тегін</h3><p>Серіктестердің қолдауымен ауыл мектептері сабақтарды тегін пайдаланады.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="gap-top-0">
+  <div class="wrap">
+    <div class="about">
+      <div>
+        <h2>Біз кімбіз</h2>
+        <p class="lead">AIDE-ні бір мұғалім мен екі студент жасап жатыр. Абдулла оқушыға тақырыпты қалай түсіндіру керегін біледі, ал Руслан мен Мансұр соны 3D-модельге, ойынға және тәжірибеге айналдырады.</p>
+      </div>
+      <div class="mascot">
+        <img src="img/aktos.webp" width="300" height="294" alt="AIDE сабақтарының кейіпкері — Ақтөс күшік">
+        Ақтөс — сабақтарымыздың кейіпкері. Ол сабақ бойы оқушының қасында жүреді.
+      </div>
+    </div>
+    <div class="crew">
+      <div class="mate">
+        <div class="face" aria-hidden="true">АМ</div>
+        <div><span class="tag">Құрылтайшы</span><h3>Абдулла Мурзахметов</h3><p class="edu">STEM және жаратылыстану пәндерінің мұғалімі</p></div>
+        <div><p>AIDE идеясының авторы. Сабақтардағы бейнероликтердің сценарийін жазады.</p></div>
+      </div>
+      <div class="mate">
+        <div class="face" aria-hidden="true">РО</div>
+        <div><span class="tag">Тең құрылтайшы</span><h3>Руслан Огай</h3><p class="edu">Назарбаев Университетінің студенті, мамандығы — робототехника</p></div>
+        <div><p>Сабақтарды құрастырады: 3D-модельдерін, ойындары мен тәжірибелерін жасайды. Мектепте жүргенде робототехникадан халықаралық жарыстарға қатысқан.</p>
+          <ul class="did">
+            <li><b>2023</b><span>АҚШ-та өткен FIRST LEGO League US Open жарысының басты номинациясы — Champions Award бойынша командасымен бірге 3‑орын алды. Қазақстан командасы бұл марапатқа <a href="https://turantimes.kz/qogam/43568-araandyly-oushylar-ash-ta-tken-robototehnika-chempionatynda-zhldeger-atandy.html" target="_blank" rel="noopener">тұңғыш рет</a> қол жеткізді.</span></li>
+            <li><b>2023</b><span>Оңтүстік Кореяда өткен RoboCup Asia-Pacific жарысына қатысты.</span></li>
+            <li><b>2025</b><span>Хьюстонда өткен FIRST Championship әлем чемпионатына қатысты.</span></li>
+          </ul></div>
+      </div>
+      <div class="mate">
+        <div class="face"><img src="img/team-3.jpg" width="400" height="440" alt="Әбіл Мансұр Қанатұлы" loading="lazy"></div>
+        <div><span class="tag">Команда мүшесі</span><h3>Әбіл Мансұр Қанатұлы</h3><p class="edu">Кипрдегі университеттің студенті</p></div>
+        <div><p>Физика сабақтарын жаңартып жатыр.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>AIDE сабақтарына қолдау көрсетіңіз</h2>
+    <p class="lead">AIDE сабақтары алдымен № 110 мектепте өтеді. Бізге жазыңыз: сабақтарды бірге ашып көрсетіп, сұрақтарыңызға жауап береміз.</p>
+    <p class="who">Абдулла Мурзахметов, AIDE құрылтайшысы</p>
+    <div class="btns"><a class="btn sun" href="https://wa.me/77086926576" target="_blank" rel="noopener">WhatsApp-қа жазу</a>
+<a class="btn" href="tel:+77086926576">Қоңырау шалу: +7 708 692 65 76</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">AIDE, Қазақстан, 2026</div>
+</footer>
+
+<dialog class="viewer" id="viewer" aria-labelledby="vt">
+  <div class="vbar"><button type="button" class="btn" id="vx">Сайтқа қайту</button><strong id="vt"></strong></div>
+  <div class="vbox"><p id="vw">Сабақ ашылып жатыр…</p></div>
+</dialog>
+<script>
+(function(){
+  var d=document.getElementById('viewer'),box=d.querySelector('.vbox'),t=document.getElementById('vt'),f=null,pushed=false;
+  if(!d.showModal)return;
+  function shut(){if(f){f.remove();f=null}document.documentElement.style.overflow='';if(d.open)d.close()}
+  function back(){var p=pushed;pushed=false;shut();if(p)history.back()}
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[data-lesson]');
+    if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;
+    e.preventDefault();t.textContent=a.dataset.lesson;
+    f=document.createElement('iframe');f.title=a.dataset.lesson;f.allow='fullscreen; autoplay';f.src=a.getAttribute('href');box.appendChild(f);
+    document.documentElement.style.overflow='hidden';d.showModal();
+    try{history.pushState({sabaq:1},'');pushed=true}catch(x){}
+  });
+  document.getElementById('vx').addEventListener('click',back);
+  d.addEventListener('cancel',function(e){e.preventDefault();back()});
+  addEventListener('popstate',function(){pushed=false;shut()});
+})();
+</script>
+<script>
+/* бөлімдерге өткенде мекенжайға #белгі қосылмайды */
+document.addEventListener('click',function(e){
+  var a=e.target.closest('a[href^="#"]'); if(!a) return;
+  var id=a.getAttribute('href').slice(1), el=id?document.getElementById(id):null; if(!el) return;
+  e.preventDefault();
+  var y=el.getBoundingClientRect().top+window.scrollY-66;
+  window.scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+});
+</script>
+</body>
+</html>
