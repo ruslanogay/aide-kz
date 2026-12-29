@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Векторлар мен скалярлар, физика 7-сынып</title>
+<link rel="stylesheet" href="core.css"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="extra.css">
+</head>
+<body>
+<header><div class="w"><a class="brand" href="#cover">AIDE</a><div class="bar" aria-hidden="true"><i id="pbar"></i></div><span id="ptext" aria-live="polite"></span></div></header>
+<main>
+<section id="cover"><div id="cvs"></div><div class="ttl"><h1>Турист лагерьден 3 км жерде. Оны қайдан іздейміз?</h1><div class="ctl"><p class="sms" id="cvm"></p><p id="cvn" aria-live="polite"></p><label class="fl" for="cvr">Қайда ұшамыз: <span id="cvo"></span></label><input type="range" id="cvr" min="0" max="7" step="1" value="5"><button class="btn main" id="cvb">Ұшу</button><p class="hint" style="margin:12px 0 0;font-size:14px">Орман мен шатырлар үлкейтіліп салынған.</p></div></div></section>
+
+<section id="hook" class="s sno"><div class="w">
+  <h2>Сен қалай ойлайсың?</h2>
+  <div class="tb"><div class="sch" id="hkv"></div><div><p class="def">Аружан стадионды толық бір айналып, 400 м жүгірді де, бастаған жеріне тоқтады.</p><p class="fl">Ол бастаған жерінен қанша метрге орын ауыстырды?</p><div class="opts" id="prd"></div><p class="fb" id="prf" aria-live="polite"></p></div></div>
+  <h3 class="gap" id="map">Жоспар</h3><nav id="route" aria-label="Сабақтың аялдамалары"></nav>
+</div></section>
+
+<section id="s1" class="s sky"><div class="w"><h2>Бір сан жеткілікті ме?</h2>
+  <p class="def">Кейде бірлігі бар сан жеткілікті. Ал кейде қай жаққа екенін де білу керек. Төрт мысалмен тексеріп көр.</p>
+  <div class="tb gap2"><div class="sch" id="scv"></div><div><div class="seg" id="scs"></div><p class="lead gap3" id="scn" aria-live="polite"></p><div id="scd"></div></div></div>
+  <div class="two gap2 top"><div><h3>Скаляр</h3><p class="lead">Тек бірлігі бар санмен берілетін шама. Оның бағыты болмайды.</p><p>Уақыт, аудан, көлем, масса, температура, жол.</p></div><div><h3>Вектор</h3><p class="lead">Бірлігі бар санмен және бағытпен берілетін шама.</p><p>Күш, жылдамдық, орын ауыстыру.</p></div></div>
+  <div class="gap" data-quiz="s1"></div>
+</div></section>
+
+<section id="s2" class="s sno"><div class="w"><h2>Вектор – көрсеткі</h2>
+  <p class="def">Векторды ұшында көрсеткісі бар кесіндімен салады. Ұзындығы қанша екенін көрсетеді. Ұшы қай жаққа екенін көрсетеді.</p>
+  <div class="tb gap2"><div class="sch" id="vcv"></div><div><label class="fl" for="vcm">Күштің модулі: <span id="vcmo"></span></label><input type="range" id="vcm" min="10" max="60" step="10" value="40"><label class="fl" for="vca">Бағыты: <span id="vcao"></span></label><input type="range" id="vca" min="0" max="345" step="15" value="30"><p class="lead" id="vcn" aria-live="polite"></p></div></div>
+  <div class="main3 gap2"><div><h3>Қалай белгілейді</h3><p class="big F">{v:F}</p><p>Үстінде көрсеткісі бар әріппен. Вектор A нүктесінен B нүктесіне бағытталса, былай жазады: {v:AB}, ал оның модулі: <span style="white-space:nowrap">|{v:AB}|</span>. Кітаптарда кейде көрсеткінің орнына қалың әріп жазады: <b>F</b>.</p></div><div><h3>Вектордың модулі</h3><p class="big F">|{v:F}| = F</p><p>Модуль – көрсеткінің ұзындығы, тек бірлігі бар сан. Әріпті көрсеткісіз жазады: F = 40 Н.</p></div><div><h3>Масштаб</h3><p class="big">1 см – 10 Н</p><p>Масштабты өзің таңдап, суреттің қасына жазасың. Сонда 40 Н – ұзындығы 4 см көрсеткі.</p></div></div>
+  <h3 class="gap">Тең және қарама-қарсы</h3>
+  <div class="tb rev gap3"><div><p class="fl">Вектордың ұзындығы {v:b}</p><div class="seg" id="eql"></div><p class="fl gap3">Вектордың бағыты {v:b}</p><div class="seg" id="eqd"></div><p class="lead gap3" id="eqn" aria-live="polite"></p></div><div class="sch" id="eqv"></div></div>
+  <div class="gap" data-quiz="s2"></div>
+</div></section>
+
+<section id="s3" class="s pin"><div class="w"><h2>Жол және орын ауыстыру</h2>
+  <p class="def">Құтқарушы лагерьден көл жағасына барады. Жол көп. Бағытты таңда да, екі санды салыстыр.</p>
+  <div class="tb gap2"><div class="sch" id="mpv"></div><div><div class="seg" id="mps"></div><div class="vals" id="mpk"></div><p class="lead" id="mpn" aria-live="polite"></p></div></div>
+  <div class="two gap2 top"><div><h3>Жол s – скаляр</h3><p class="lead">Жүріп өткен бүкіл сызықтың ұзындығы. Жол орын ауыстыру модулінен кем болмайды.</p></div><div><h3>Орын ауыстыру {v:s} – вектор</h3><p class="lead">Басынан соңына қарай жүргізілген көрсеткі. Қайдан шығып, қайда келгені ғана маңызды.</p></div></div>
+  <p class="hint">Бұл шамалар туралы толығырақ – «Механикалық қозғалыс» сабағында.</p>
+  <div class="gap" data-quiz="s3"></div>
+</div></section>
+
+<section id="s4" class="s sky"><div class="w"><h2>Векторларды қосамыз</h2>
+  <p class="def">Жәшікті екі адам итереді. Күштер мен бағытты өзгерт. Жәшік қай жаққа жылжиды және оны екеуі бірге қандай күшпен итереді?</p>
+  <div class="sch wide gap2" id="adv"></div>
+  <div class="tb rev gap3"><div><label class="fl" for="adf">Аружанның күші F_(1): <span id="adfo"></span></label><input type="range" id="adf" min="0" max="200" step="10" value="120"><label class="fl" for="adg">Атаның күші F_(2): <span id="adgo"></span></label><input type="range" id="adg" min="0" max="200" step="10" value="80"></div><div><div class="seg" id="ads"></div><p class="big gap3" id="adb"></p><p class="lead" id="adn" aria-live="polite"></p></div></div>
+  <p class="def gap2">Бірнеше векторды алмастыратын бір векторды теңәрекетті вектор дейді.</p>
+  <div class="main3 gap2"><div><h3>Бір жаққа</h3><p class="big F">F = F_(1) + F_(2)</p><p>Модульдерін қосамыз. Бағыты сол күйі қалады.</p></div><div><h3>Қарама-қарсы</h3><p class="big F">F = F_(1) − F_(2)</p><p>Үлкен модульден кішісін азайтамыз. Бағыты – үлкенінің бағытымен бірдей.</p></div><div><h3>Тең болса</h3><p class="big F">F = 0</p><p>Қарама-қарсы екі вектордың қосындысы нөл болады. Жәшік қозғалмайды.</p></div></div>
+  <div class="gap2"><details><summary>Қашан бұлай есептеуге болмайды</summary><div><p>Векторлар бір түзудің бойында жатпаса. Онда сандарды жай қоса салуға болмайды. Төмендегі екі арқан салынған суретті қара.</p></div></details><details><summary>Күштердің бірін қалай табады</summary><div><p>F = F_(1) − F_(2) формуласынан F_(2) = F_(1) − F шығады. Мысал: F_(1) = 90 Н, F = 30 Н. Сонда F_(2) = 90 − 30 = 60 Н.</p></div></details><details><summary>Модульдерді неге қосады немесе азайтады</summary><div><p>Екінші көрсеткінің басын біріншінің ұшына қой. Бір жаққа қараған көрсеткілер бірін-бірі ұзартады. Қарсы көрсеткі кері қайтарады.</p></div></details><details><summary>0x осі арқылы қалай жазады</summary><div><p>Күштердің бойымен оңға қарай 0x осін жүргіз. Ось бағытындағы күшті плюспен, оған қарсы күшті минуспен жаз: 120 − 80 = 40 Н. Плюс шықты, демек, теңәрекетті күш оңға бағытталған.</p></div></details><details><summary>Бұл қайда кездеседі</summary><div><p>Арқан тартыс, баржаны сүйреген кеме, екеуі тартып, үшіншісі ұстап тұрған шана. Жылдамдықпен де солай: қайық пен ағыс, ұшақ пен жел.</p></div></details></div>
+  <h3 class="gap">Қайық және ағыс</h3>
+  <div class="tb gap3"><div class="sch" id="btv"></div><div><div class="seg" id="bts"></div><label class="fl gap3" for="btr">Ағыстың жылдамдығы: <span id="bto"></span></label><input type="range" id="btr" min="0" max="7" step="1" value="2"><p class="big" id="btb"></p><p class="lead" id="btn_" aria-live="polite"></p></div></div>
+  <h3 class="gap">Бұрыш жасап тартылған екі арқан</h3>
+  <div class="tb rev gap3"><div><p class="lead">Екі адам жүкті екі жаққа тартады. Жүк біріне де, екіншісіне де қарай жүрмейді. Ол екеуінің арасымен, теңәрекетті күштің бойымен жылжиды: {v:F} = {v:F}_(1) + {v:F}_(2).</p><label class="fl" for="prr">Екіншісінің күші: <span id="pro"></span></label><input type="range" id="prr" min="40" max="160" step="20" value="100"><p id="prn" aria-live="polite"></p></div><div class="sch" id="prv"></div></div>
+  <h3 class="gap">Көп адам былай ойлайды</h3>
+  <div class="main3"><div><h3>«120 Н мен 80 Н – қашанда 200 Н»</h3><p>Шын мәнінде 40 Н болуы да мүмкін. Бәрі бағытына байланысты.</p></div><div><h3>«Вектордың алдындағы минус – кішкентай вектор»</h3><p>Шын мәнінде минус қарама-қарсы бағытты көрсетеді. Ұзындығы бірдей.</p></div><div><h3>«Жол ұзақ болса, орын ауыстыру да үлкен»</h3><p>Шын мәнінде стадионды бір айналғанда орын ауыстыру нөлге тең.</p></div></div>
+  <div class="gap" data-quiz="s4"></div>
+</div></section>
+
+<section id="video" class="s sno"><div class="w"><h2>Қайдасың? Мультфильм</h2><p class="def">Аружан ойында Ержанды іздейді. Ержан: «Базадан елу блок жердемін», – дейді. Бірақ қай жаққа жүру керек? Мультфильм қазақ тілінде, субтитрі бар.</p><div class="vd gap3"><video src="video.mp4" poster="video.webp" controls playsinline preload="none" width="1280" height="720" aria-label="Қайдасың? Мультфильм"></video><p class="vq">2 мин 3 с. Аружан 70 блок жүрді, ал орын ауыстыруының модулі 50 блок. Неге екенін өз сөзіңмен түсіндір.</p></div></div></section>
+
+<section id="lab" class="s pin"><div class="w"><h2>Зертхана</h2>
+  <p class="def">Көрсеткілерді сызғышпен, күштерді динамометрмен өлше.</p>
+  <div class="seg gap2" id="lbt"></div><div class="tb gap3 top"><div class="sch" id="lbv"></div><div><p class="lead" id="lbp"></p><div id="lbx"></div><div id="lbf"></div></div></div>
+</div></section>
+
+<section id="games" class="s res"><div class="w"><h2>Ойындар</h2>
+  <div class="gm" id="g1"><div class="gh"><h3>Құтқарушылар</h3><span class="gst"></span><span class="rec"></span></div><div class="stg"></div><p class="gfb" aria-live="polite"></p><div class="pad"></div></div>
+  <div class="gm" id="g2"><div class="gh"><h3>Жәшікті жылжыт</h3><span class="gst"></span><span class="rec"></span></div><div class="stg"></div><p class="gfb" aria-live="polite"></p><div class="pad"></div></div>
+  <div class="gm" id="g3"><div class="gh"><h3>Скаляр ма, вектор ма?</h3><span class="gst"></span><span class="rec"></span></div><div class="stg"></div><p class="gfb" aria-live="polite"></p><div class="pad"></div></div>
+</div></section>
+
+<section id="tasks" class="s sno"><div class="w"><h2>Есеп шығарамыз</h2>
+  <details><summary>Алдымен мысалды қара</summary><div><p>Шананы оңға 90 Н, солға 60 Н күшпен тартады. Теңәрекетті күшті тап.</p><ol class="ex" id="ex"><li>Берілгені: F_(1) = 90 Н оңға, F_(2) = 60 Н солға. Табу керек: F.</li><li>Күштер бір түзудің бойында, бағыттары қарама-қарсы. Демек, азайтамыз.</li><li>F = 90 − 60 = <b>30 Н.</b></li><li>Оңға бағытталған күш үлкенірек. Жауабы: 30 Н, <b>оңға.</b> Бағыты айтылмаса, жауап толық емес.</li></ol><button class="btn main gap3" id="exn">Шығаруды бастау</button></div></details>
+  <p class="gap2">Оқулықтың §4-тақырыбында есептер жоқ, сондықтан бұл есептер соның ережелері бойынша құрастырылды. <span id="tcnt"></span></p>
+  <div class="tabs" id="ttabs"></div><div class="two top" id="task"></div>
+</div></section>
+
+<section id="path" class="s sky"><div class="w"><h2>Ғалым жолы</h2>
+  <p class="def">Көрсеткілерді «вектор» деген сөз шықпай тұрып-ақ қолданған. Алдымен өзің ойлан, содан кейін қалай болғанын біл.</p>
+  <div class="seg chn gap2" id="chn"></div><div id="chb"></div>
+</div></section>
+
+<section id="refl" class="s res"><div class="w"><h2>Туристке қайта келейік</h2><div class="two top"><div id="reflt" class="lead"></div>
+  <div><p class="fl">Құтқарушылар сені бірден табатындай хабарлама жаз. Ондағы әр бөліктің не үшін керек екенін түсіндір.</p><textarea id="refw" aria-label="Құтқарушыларға хабарлама"></textarea><p class="hint" id="refh" hidden>Тексер: саны, бірлігі, бағыты және санақ басы бар ма?</p></div></div>
+  <details class="gap2"><summary>Өзіңді тексеруге арналған сұрақтар</summary><div><ol class="qs"><li>Қандай шаманы скаляр дейді? Мысал келтір.</li><li>Қандай шаманы вектор дейді? Вектордың модулі деген не? Оларды қалай белгілейді?</li><li>Қандай векторларды тең, қандай векторларды қарама-қарсы дейді?</li><li>Бір түзудің бойында жатқан екі векторды қалай қосады және азайтады?</li><li>Векторлардың бағыты бірдей болса, теңәрекетті вектордың модулін қалай табады? Ал қарама-қарсы болса ше?</li></ol></div></details></div></section>
+
+<section id="sum" class="s sno"><div class="w"><h2>Сабақтың ең бастысы</h2>
+  <div class="main3 gap2"><div><h3>Скаляр</h3><p class="big">m = 2 кг</p><p>Тек бірлігі бар сан. Уақыт, масса, көлем, аудан, температура, жол.</p></div><div><h3>Вектор</h3><p class="big V">{v:v}, {v:F}, {v:s}</p><p>Бірлігі бар сан және бағыт. Модуль – көрсеткінің ұзындығы: |{v:F}| = F.</p></div><div><h3>Теңәрекетті вектор</h3><p class="big F">F = F_(1) + F_(2)</p><p>Векторлардың бағыты бірдей болса.</p><p class="big F">F = F_(1) − F_(2)</p><p>Қарама-қарсы болса. Бағыты – үлкенінің бағытымен бірдей.</p></div></div>
+  <p class="lead gap2"><b>Тең векторлардың</b> ұзындығы да, бағыты да бірдей. <b>Қарама-қарсы векторлардың</b> ұзындығы бірдей, бірақ бағыттары қарама-қарсы. Модульдердің бірліктері ХБЖ-дан алынады: Н, м/с, м.</p>
+  <h3 class="gap">Сенің жапсырмаларың</h3><ul id="stk"></ul>
+  <h3 class="gap" id="home">Үй тапсырмасы</h3><div id="hw"></div>
+  <h3 class="gap">Тәжірибе: мектепке баратын жол</h3>
+  <div class="tb gap3"><div class="sch" id="exv"></div><div><p class="lead">Картадан үйің мен мектебіңді тап. Көшелермен жүретін жолды және түзу сызықпен қашықтықты өлше. Соңғысы – орын ауыстырудың модулі.</p><div class="row"><label>Жол, м <input class="num" id="ks" inputmode="decimal"></label><label>Түзу сызықпен, м <input class="num" id="kr" inputmode="decimal"></label></div><p class="lead gap3" id="ko" aria-live="polite"></p><p>Ал мектепке барып, үйге қайтып келсең, орын ауыстыру қандай болады?</p><textarea id="kx" aria-label="Тәжірибе туралы қорытынды"></textarea></div></div>
+  <details class="gap2"><summary>Үш тілдегі сөздер</summary><div class="scr"><table class="lbt"><tr><th>Қазақша</th><th>Орысша</th><th>English</th></tr><tr><td>скаляр</td><td>скаляр</td><td>scalar</td></tr><tr><td>вектор</td><td>вектор</td><td>vector</td></tr><tr><td>вектордың модулі</td><td>модуль вектора</td><td>magnitude of a vector</td></tr><tr><td>бағыт</td><td>направление</td><td>direction</td></tr><tr><td>тең векторлар</td><td>равные векторы</td><td>equal vectors</td></tr><tr><td>қарама-қарсы векторлар</td><td>противоположные векторы</td><td>opposite vectors</td></tr><tr><td>теңәрекетті вектор</td><td>равнодействующий вектор</td><td>resultant vector</td></tr><tr><td>жол</td><td>путь</td><td>distance</td></tr><tr><td>орын ауыстыру</td><td>перемещение</td><td>displacement</td></tr></table></div></details>
+</div></section>
+</main>
+<footer><div class="w"><p>AIDE. Физика, 7-сынып, §4. Оқулық бойынша: Р. Башарұлы, С. Тезекеев, Н. Ахметжанова. Физика, 7-сынып. Алматы, «Атамұра», 2025. «Ғалым жолы» және есептер – оқулыққа қосымша.</p><p>Суреттерді AIDE командасы жасаған.</p></div></footer>
+<script src="lesson-data.js"></script><script src="bb.js"></script><script src="geo.js"></script><script src="core.js"></script><script src="lesson.js"></script><script src="extra.js"></script>
+</body>
+</html>

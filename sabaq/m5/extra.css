@@ -1,0 +1,23 @@
+.vd{max-width:max(320px,min(100%,calc((100vh - 150px)*1.7778)))}
+@media(orientation:landscape) and (max-height:520px){.vd{max-width:min(100%,calc((100vh - 64px)*1.7778))}}
+@media(orientation:portrait){.vd{max-width:none}}
+.vd video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--br,16px);background:#0b1016;object-fit:contain}
+.vd .vq{margin-top:18px}
+.xg{margin-bottom:92px}
+.xgb{position:relative;aspect-ratio:16/9;margin-top:20px;border-radius:var(--br,16px);overflow:hidden;background:#0b1622;color:#fff}
+.xgb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.xgb iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.xgb .xgp{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);min-width:200px;min-height:60px;padding:14px 34px;border:0;border-radius:var(--br,16px);background:#fff;color:#0d2233;font-family:var(--hd);font-size:24px;font-weight:800;cursor:pointer;box-shadow:0 8px 28px rgba(0,0,0,.45)}
+.xgb .xgp:hover{background:#ffe9a6}
+.xgw{position:absolute;inset:0;display:grid;place-items:center;font-size:18px}
+.xgc{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.xgc[hidden],.xgt[hidden]{display:none}
+.xgt{display:none}
+.xgb.full{position:fixed;inset:0;z-index:2147483000;aspect-ratio:auto;margin:0;border-radius:0;display:flex;flex-direction:column;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.xgb.full .xgt{display:flex;flex:none;align-items:center;justify-content:space-between;gap:12px;height:48px;padding:2px 6px 2px 16px;background:#0b1622;font-weight:700;font-size:16px}
+.xgb.full .xgt button{min-width:104px;min-height:44px;border:0;border-radius:10px;background:#fff;color:#0d2233;font:inherit;cursor:pointer}
+.xgb.full iframe{position:static;flex:1;min-height:0;height:auto}
+.xgb.full img{display:none}
+html.xgl,html.xgl body{overflow:hidden}
+@media(max-width:700px){.xg{margin-bottom:64px}.xgb .xgp{min-width:160px;min-height:52px;padding:10px 26px;font-size:20px}}
+@media(max-height:480px){.xgb.full .xgt{height:44px;font-size:14px}}
