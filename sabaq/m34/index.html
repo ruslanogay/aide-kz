@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Энергияның айналуы, физика 7-сынып</title>
+<link rel="stylesheet" href="../_lib/physics.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="w"><a class="brand" href="#cover">AIDE</a><div class="bar" aria-hidden="true"><i id="pbar"></i></div><span id="ptext" aria-live="polite"></span></div></header>
+<main>
+<section id="cover"><div id="cvs"></div><div class="ttl"><h1>Алтыбақан қоңырауға&nbsp;жете ме?</h1><div class="ctl"><p>Қоңырау 0,9 м биіктікте ілулі тұр. Алтыбақанды ауытқытып, жібер.</p><label class="bl"><span class="fl">Бастапқы биіктік</span><input type="range" id="cvr" min="3" max="11" step="1" value="7"></label><div class="cnt"><div>жіберілгені<b id="cvv"></b></div><div>көтерілгені<b id="cvt"></b></div></div><button class="btn main" id="cvb"></button><p id="cvn" aria-live="polite"></p></div></div></section>
+
+<section id="hook" class="s snw"><div class="w">
+  <h2>Сен қалай ойлайсың?</h2>
+  <div class="tb"><div class="sch" id="hkv"></div><div><p class="def">Алтыбақанды 1 м биіктікке ауытқытып, итермей жіберді. Екінші жақта ол қандай биіктікке көтеріледі?</p><div class="opts" id="pred"></div><p class="hint" id="predfb" aria-live="polite"></p></div></div>
+  <h3 class="gap" id="map">Жоспар</h3><nav id="route" aria-label="Сабақтың аялдамалары"></nav>
+</div></section>
+
+<section id="s1" class="s nig"><div class="w"><h2>Екі энергия бірден</h2>
+  <p class="def">Ұшып бара жатқан алтыбақанның жылдамдығы да, биіктігі де бар. Демек, кинетикалық энергиясы E<sub>к</sub> да, потенциалдық энергиясы E<sub>п</sub> да бар. Жүгірткіні жылжытып, бағандарға қара.</p>
+  <div class="sch wide gap2" id="swv"></div>
+  <div class="tb rev gap3"><div><label class="bl"><span class="fl">Алтыбақанның орны</span><input type="range" id="swr" min="-100" max="100" step="1" value="-100"></label><button class="btn main gap3" id="swb"></button></div><div><div class="vals mt0" id="swk"></div><p class="lead" id="swn" aria-live="polite"></p></div></div>
+  <p class="hint">Аружан мен тақтайдың массасы 40 кг. Мұнда үйкелісті ескермейміз.</p>
+  <p class="def gap">Энергия үнемі бір түрден екінші түрге өтіп тұрады. Біреуі қанша азайса, екіншісі сонша артады.</p>
+  <div class="g3 gap2 trio"><figure><div class="sch" id="tr1"></div><figcaption>Ұшып бара жатқан ұшақтың екі энергиясы бірден бар: ол қозғалады әрі жерден жоғары көтерілген.</figcaption></figure><figure><div class="sch" id="tr2"></div><figcaption>Садақ жазылды. Серпімді деформация энергиясы жебенің қозғалысына өтті.</figcaption></figure><figure><div class="sch" id="tr3"></div><figcaption>Алма құлап келеді. E<sub>п</sub> азаяды, E<sub>к</sub> артады.</figcaption></figure></div>
+  <div class="gap" data-quiz="s1"></div>
+</div></section>
+
+<section id="s2" class="s snw"><div class="w"><h2>Болат плитаға түскен шар</h2>
+  <p class="def">Массасы 0,5 кг болат шарды 2 м биіктіктен жіберді. Соққыға дейінгі және кейінгі энергиясын бақыла.</p>
+  <div class="sch wide gap2" id="blv"></div>
+  <div class="tb rev gap3"><div><label class="bl"><span class="fl">Шардың жолы: төмен, соққы, жоғары</span><input type="range" id="blr" min="0" max="100" step="0.5" value="0"></label><button class="btn main gap3" id="blb"></button><p class="lead gap3" id="bln" aria-live="polite"></p></div><div id="blg" class="grf plate"></div></div>
+  <h3 class="gap">Қосынды неге өзгермейді</h3>
+  <div class="g2"><div class="kind"><h3>Толық механикалық энергия</h3><p class="lead">Бұл – дененің кинетикалық және потенциалдық энергиясының қосындысы: E = E<sub>к</sub> + E<sub>п</sub>.</p></div><div class="kind"><h3>Тұйық жүйе</h3><p class="lead">Бұл – тек бір-біріне әсер ететін денелер. Сыртқы денелер оларға әсер етпейді. Бізде бұл – шар, плита және Жер.</p></div></div>
+  <div class="fbox gap"><p class="big">E = E<sub>к</sub> + E<sub>п</sub> = const</p><div><p class="lead">Const «тұрақты» дегенді білдіреді. Денелер қалай орналасса да, тұйық жүйенің толық механикалық энергиясы өзгермейді. Ол тек бір түрден екінші түрге өтеді. Бұл – энергияның сақталу және айналу заңы.</p>
+    <details><summary>Формула қашан дұрыс</summary><div><p>E<sub>п</sub> құрамына биіктік энергиясы да, серпімді деформация энергиясы да кіреді: сығылған шардың энергиясы да потенциалдық.</p><p>Денелер арасында тек ауырлық күші мен серпімділік күші әсер етіп, үйкеліс пен ауаның кедергісі болмаса, формула дұрыс.</p></div></details>
+    <details><summary>Мұнда неге қосамыз</summary><div><p>Екі энергия да – жұмыс қоры, екеуі де джоульмен өлшенеді. Жалпы қор екеуінің қосындысына тең, екі қалтадағы ақша сияқты.</p></div></details>
+    <details><summary>Бір энергияны қалай табады</summary><div><p>E<sub>к</sub> = E − E<sub>п</sub> және E<sub>п</sub> = E − E<sub>к</sub>. Мысалы, бүкіл энергия 9,8 Дж, ал E<sub>п</sub> = 4,9 Дж. Сонда E<sub>к</sub> = 9,8 − 4,9 = 4,9 Дж.</p></div></details></div></div>
+  <div class="gap" data-quiz="s2"></div>
+</div></section>
+
+<section id="s3" class="s gol"><div class="w"><h2>Заңды дәлелдейік</h2>
+  <p class="def">Өткен сабақтағы бір ой жеткілікті: жұмыс энергияның өзгерісіне тең.</p>
+  <div class="tb gap2"><div class="sch" id="prv"></div><div class="prf" id="prt" aria-live="polite"></div></div>
+  <h3 class="gap">Сандармен тексерейік</h3>
+  <p class="lead">Сол 0,5 кг шар 2 м-⁠ден құлайды. Жылдамдық ауасыз құлау үшін есептеліп, дөңгелектелген, сондықтан тексергенде жүздік бөлігінде айырма шығуы мүмкін.</p>
+  <table class="lbt wide" id="prb"></table>
+  <div class="gap" data-quiz="s3"></div>
+</div></section>
+
+<section id="s4" class="s ice"><div class="w"><h2>Шананың энергиясы қайда кетті?</h2>
+  <p class="def">Тас тиелген 40 кг шана биіктігі 2 м төбеден түседі. Әрі қарай жол тегіс. Ол қандай жол екенін таңда.</p>
+  <div class="seg gap2" id="hes"></div>
+  <div class="sch wide gap3" id="hev"></div>
+  <div class="row between gap3"><div class="vals mt0" id="hek" aria-live="polite"></div><button class="btn main" id="heb"></button></div><p class="lead" id="hen" aria-live="polite"></p>
+  <p class="lead">Жол қайдан шықты? Үйкеліс күшінің жұмысы жылуға кеткен энергияға тең: F · s = E. Осыдан s = <span class="fr"><i>E</i><i>F</i></span>.</p>
+  <h3 class="gap">Жоғалған энергия ісі</h3>
+  <p class="lead">Өткен сабақта шана тоқтап, жұмбақ қалды: оның энергиясы қайда? Аружан жауап іздеп жүр.</p>
+  <figure class="vid gap3"><video controls playsinline preload="none" poster="video/kuda.jpg" src="video/ketti.mp4" aria-label="«Энергия қайда кетті?» ролигі (қазақ тілінде)"></video><figcaption><b>Энергия қайда кетті?</b><span>2 минут 8 секунд, қазақ тілінде, субтитрі бар. Қой шөмелеге қарай келеді, бірақ бір метр жетпей қалады.</span></figcaption></figure>
+  <p class="def gap3">Энергия жоғалған жоқ. Үйкеліс оны жылуға айналдырды.</p>
+  <h3 class="gap">Доп сөреден құлады</h3>
+  <div class="sch wide gap3" id="bnv"></div>
+  <p class="lead gap3">Доп енді сөреге дейін секіре алмайды. Әр соққыда және ауада энергияның бір бөлігі жылуға кетеді.</p>
+  <h3 class="gap">Механикалық энергия қашан сақталады</h3>
+  <div class="cond"><div><h3>Жүйе тұйық</h3><p class="lead">Сыртқы денелер әсер етпейді.</p></div><div><h3>Тек екі күш әсер етеді</h3><p class="lead">Ауырлық күші және серпімділік күші.</p></div><div><h3>Үйкеліс жоқ</h3><p class="lead">Ауа да қозғалысқа кедергі жасамайды.</p></div></div>
+  <div class="fbox gap"><p class="big">Q = E<sub>1</sub> − E<sub>2</sub></p><div><p class="lead">Q – жылуға кеткен энергия. E<sub>1</sub> – бастапқы механикалық энергия, E<sub>2</sub> – соңғысы.</p>
+    <details><summary>Бұл формула қайдан шықты</summary><div><p>Энергияның жалпы мөлшері өзгермейді: E<sub>1</sub> = E<sub>2</sub> + Q. E<sub>2</sub>-ні сол жаққа шығарсаң, Q шығады. Басқасын табу керек болса: E<sub>2</sub> = E<sub>1</sub> − Q, E<sub>1</sub> = E<sub>2</sub> + Q.</p></div></details>
+    <details><summary>Оны қашан қолданады</summary><div><p>Үйкеліс немесе соққы болып, денені ешкім итермесе де, тартпаса да. Q = 0 болса, үйкеліс жоқ, сонда E<sub>1</sub> = E<sub>2</sub>.</p></div></details>
+    <details><summary>Жиі кездесетін қате</summary><div><p>«Энергия жоғалды». Ол жоғала алмайды. Механикалық энергия азайды, есесіне денелер мен айналадағы ауа қызды.</p></div></details></div></div>
+  <div class="gap" data-quiz="s4"></div>
+</div></section>
+
+<section id="s5" class="s nig"><div class="w"><h2>Бұл қайда жұмыс істейді</h2>
+  <p class="def">Осы заң арқылы астрономдар жұлдыздар мен планеталардың қозғалысын зерттейді, ал инженерлер машиналар мен зымырандарды есептейді.</p>
+  <h3 class="gap">Жерсерік</h3>
+  <p class="lead">Ғарышта ауа жоқтың қасы, сондықтан жерсеріктің механикалық энергиясы сақталады.</p>
+  <div class="sch wide gap3" id="orv"></div>
+  <div class="row gap3" style="align-items:center"><button class="btn main" id="orb"></button><p class="lead" id="orn" aria-live="polite" style="margin:0;flex:1 1 320px"></p></div>
+  <h3 class="gap">Айналамызда</h3>
+  <div class="g3"><figure><img src="illus/p/rw_hydro.webp" alt="Су бөгеттен құлап жатыр" loading="lazy" class="ph"><figcaption>СЭС. Су құлап, жылдамдайды. Бөгеттің ішіндегі құбырмен турбинаға келіп, оны айналдырады. E<sub>п</sub> энергиясы E<sub>к</sub> энергиясына, содан кейін электрге айналады.</figcaption></figure><figure><img src="illus/p/rw_jump.webp" alt="Шаңғышы трамплиннен ұшып барады" loading="lazy" class="ph"><figcaption>Трамплин. Түскенде биіктік жылдамдыққа айналып, шаңғышы алысқа ұшады.</figcaption></figure><figure><img src="illus/p/rw_brake.webp" alt="Мотоциклдің қызарған тежегіш дискісі" loading="lazy" class="ph"><figcaption>Тежегіштер. Қозғалыс энергиясы жылуға кетіп, диск қатты қызады.</figcaption></figure></div>
+  <div class="gap" data-quiz="s5"></div>
+</div></section>
+
+<section id="lab" class="s snw"><div class="w"><h2>Зертхана</h2>
+  <p class="def">Аспаптардың көрсеткішін оқы, есепте және тексер. Нәтижелер сақталады.</p>
+  <div class="seg gap2" id="lbt"></div><div id="lbb" class="gap2"></div>
+</div></section>
+
+<section id="games" class="s lil"><div class="w"><h2>Ойындар</h2>
+  <div class="gm" id="g1"><div class="gh"><h3>Трассадағы бағандар</h3><span class="rec"></span></div><div class="stg"><canvas></canvas><div class="ov"></div></div><div class="pad"><button class="btn"></button><button class="btn"></button><button class="btn"></button><button class="btn"></button></div></div>
+  <div class="gm gap" id="g2"><div class="gh"><h3>Энергия қай түрге айналды?</h3><span class="rec"></span></div><div class="stg"><canvas></canvas><div class="ov"></div></div><div class="pad"><button class="btn">E<sub>п</sub> → E<sub>к</sub></button><button class="btn">Жылуға</button><button class="btn">E<sub>к</sub> → E<sub>п</sub></button></div></div>
+  <div class="gm gap" id="g3"><div class="gh"><h3>Дәл тоқтау</h3><span class="rec"></span></div><div class="stg"><canvas></canvas><div class="ov"></div></div><label class="bl rng"><span class="fl">Бастапқы биіктік: <span id="g3l"></span></span><input type="range" id="g3r" min="1" max="9.8" step="0.1" value="4"></label><div class="pad"><button class="btn main">Жіберу</button></div></div>
+  <div class="ges gap" id="ges"><img src="illus/ges.webp" alt="СЭС-тегі кезекшінің қараңғы бөлмесі, дәлізде робот тұр" loading="lazy"><div><h3>СЭС-тегі бес ауысым <span class="hor">Хоррор</span></h3><p>Сен СЭС-тегі түнгі кезекшісің. Жарық пен есіктерге таңға дейін жетуі үшін су мен батареяның энергиясын есепте.</p>
+    <div class="warn"><p><b>Бұл – қорқынышты ойын.</b> Онда қараңғы, экран жыпылықтайды, қатты дыбыстар шығады, ал роботтар кенеттен шыға келеді.</p><p>Осындайдан қорықсаң немесе жыпылықтау мен қатты дыбыстан өзіңді жаман сезінсең, ойнама. Сабақ үшін бұл ойын міндетті емес.</p></div>
+    <button class="btn main" id="gesb" aria-expanded="false">Ойнау</button><div id="gesq" hidden><p>Қандай шабуылдарды қосу керек?</p><div class="row"><button class="btn main" data-s="1">Жұмсақ</button><button class="btn" data-s="0">Қорқынышты</button><button class="btn" data-s="x">Ойнамау</button></div><p class="hint">Жұмсақ: робот қатты дыбыссыз, баяу пайда болады. Қараңғылық пен жыпылықтау қалады.</p></div><p class="hint" id="gesm" aria-live="polite"></p></div></div>
+</div></section>
+
+<section id="tasks" class="s snw"><div class="w"><h2>Есеп шығарамыз</h2>
+  <details><summary>Алдымен үлгіге қара</summary><div class="two top"><div class="sch" id="exv"></div><div>
+    <p>Массасы 10 г оқтың жылдамдығы 800 <span class="fr"><i>м</i><i>с</i></span>, ол ағашқа тиіп, 10 см тереңдікте қалып қойды. Ағаш оқты қандай орташа күшпен тежеді?</p>
+    <ol class="ex" id="ex"><li>m = 10 г = 0,01 кг, s = 10 см = 0,1 м. Басында E<sub>к1</sub> = <span class="fr"><i>0,01 · 800²</i><i>2</i></span> = 3200 Дж, соңында E<sub>к2</sub> = 0.</li><li>Оқ кедергі күшіне қарсы жұмыс істеді. Жұмыс энергияның азаюына тең: A = 3200 − 0 = 3200 Дж.</li><li>A = F · s, демек, F = <span class="fr"><i>A</i><i>s</i></span> = <span class="fr"><i>3200</i><i>0,1</i></span> = 32 000 Н = <b>32 кН.</b></li><li>Оқулықтағыдай бір формуламен: F = <span class="fr"><i>m · v²</i><i>2 · s</i></span> = <span class="fr"><i>0,01 · 640 000</i><i>2 · 0,1</i></span> = 32 000 Н. Ал энергия жылуға және ағашты бүлдіруге кетті.</li></ol>
+    <button class="btn main" id="exn">Шығаруды бастау</button></div></div></details>
+  <p class="gap2">Алғашқы үш есеп оқулықтың 7.4-жаттығуынан. Кез келген алтауын шығар.</p>
+  <div class="tabs" id="ttabs"></div><div class="two top" id="task"></div>
+</div></section>
+
+<section id="path" class="s nig"><div class="w"><h2>Ғалым жолы</h2>
+  <p class="def">Ғалымдар энергияның сақталу заңына екі жүз жыл бойы жетті. Алдымен өзің шеш, содан кейін шын мәнінде қалай болғанын біл.</p>
+  <div class="seg chn gap2" id="chn"></div><div id="chb"></div>
+</div></section>
+
+<section id="refl" class="s gol"><div class="w"><h2>Болжамыңды еске түсір</h2><div class="two top"><div id="reflt" class="lead"></div>
+  <div><p class="fl">Досың: «Шана тоқтады, демек, оның энергиясы жоғалды», – дейді. Оған қатесін түсіндір. 5 сөйлемнен асырма.</p><textarea id="refw" aria-label="Досыңа шананың энергиясын түсіндіру"></textarea><p class="hint" id="refh" hidden>Өзіңді тексер: «үйкеліс», «жылу», «жоғалмайды» деген сөздер бар ма?</p></div></div>
+  <details class="gap2"><summary>Өзіңді тексеруге арналған сұрақтар</summary><div><ol class="qs"><li>Потенциалдық энергияның кинетикалық энергияға және керісінше айналуына мысал келтір.</li><li>Денелердің қандай жүйесін тұйық деп атайды?</li><li>Механикалық энергияның сақталу заңының формуласын жазып, сөзбен оқы.</li><li>Құлаған шар үшін бұл заңды қалай дәлелдейді?</li><li>Үйкеліс болса, механикалық энергияның сақталу заңы орындала ма? Энергия қайда кетеді?</li><li>Механикалық энергия қандай шарттарда сақталады?</li></ol></div></details></div></section>
+
+<section id="sum" class="s snw"><div class="w"><h2>Сабақтың ең бастысы</h2>
+  <div class="sum3" id="sum3"></div>
+  <p class="lead gap2">Энергия жоқтан пайда болмайды және жоғалмайды. Ол бір түрден екінші түрге өтеді. Тек ауырлық күші мен серпімділік күші әсер етсе, тұйық жүйенің механикалық энергиясы сақталады. Бұл – табиғаттың жалпы заңының бір бөлігі: ол жылуға да, электрге де қатысты.</p>
+  <h3 class="gap">Сенің нәтижең</h3><ul id="stk"></ul>
+  <h3 class="gap" id="home">Үй тапсырмасы</h3><div id="hw"></div>
+  <h3 class="gap">Тәжірибе: секіретін доп</h3>
+  <p class="lead">Доп әрқашан құлаған биіктігінен төменірек секіреді. Сенің добың энергияның қандай бөлігін сақтайтынын біл.</p>
+  <div class="dv" id="jar"></div>
+  <details class="gap2" id="project" open><summary>Есептеу</summary><div><div class="row" id="btin"></div><p class="lead gap2" id="btout" aria-live="polite"></p><p class="fl gap2">Допты әртүрлі биіктіктен жіберсе, бұл бөлік өзгере ме? Қалған энергия қайда кетті? Қорытындысын жаз.</p><textarea id="btx" aria-label="Доппен тәжірибенің қорытындысы"></textarea></div></details>
+  <details><summary>Үш тілдегі сөздер</summary><div><table class="words"><tr><th>Қазақша</th><th>Орысша</th><th>English</th></tr><tr><td>энергияның айналуы</td><td>превращение энергии</td><td>energy conversion</td></tr><tr><td>энергияның сақталуы</td><td>сохранение энергии</td><td>conservation of energy</td></tr><tr><td>толық механикалық энергия</td><td>полная механическая энергия</td><td>total mechanical energy</td></tr><tr><td>тұйық жүйе</td><td>замкнутая система</td><td>closed system</td></tr><tr><td>кинетикалық энергия</td><td>кинетическая энергия</td><td>kinetic energy</td></tr><tr><td>потенциалдық энергия</td><td>потенциальная энергия</td><td>potential energy</td></tr><tr><td>үйкеліс</td><td>трение</td><td>friction</td></tr><tr><td>жылу</td><td>тепло</td><td>heat</td></tr><tr><td>маятник</td><td>маятник</td><td>pendulum</td></tr><tr><td>әткеншек, алтыбақан</td><td>качели</td><td>swing</td></tr></table></div></details>
+</div></section>
+</main>
+<footer><div class="w"><p>AIDE. Физика, 7-сынып, §32. Оқулық бойынша: Р. Башарұлы, С. Тезекеев, Н. Ахметжанова. Физика, 7-сынып. Алматы, «Атамұра», 2025.</p><p>Суреттерді AIDE командасы дайындады, бір бөлігі жасанды интеллектпен салынды.</p></div></footer>
+<script src="app.js"></script><script src="games.js"></script><script src="ges.js"></script>
+</body>
+</html>
