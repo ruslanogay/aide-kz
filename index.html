@@ -266,23 +266,33 @@ footer{background:var(--pine-2);color:var(--on-pine);font-size:13px;padding:22px
 .also{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:34px}
 .also h3{font-size:20px;margin:0 0 6px}.also p{margin:0;font-size:16px;color:var(--muted)}
 .crew{margin-top:8px;border-top:2px solid var(--ink)}
-.mate{display:grid;grid-template-columns:200px 1fr 1.25fr;gap:36px;padding:34px 0;border-bottom:1px solid var(--line);align-items:start}
-.mate:last-child{border-bottom:0;padding-bottom:0}
-.face{width:200px;height:220px;border:2px solid var(--ink);border-radius:20px;overflow:hidden;background:var(--pine);color:var(--on-pine);display:grid;place-items:center;font:700 58px/1 var(--display)}
+.pair{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}
+.pair .mate{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:26px;padding:40px 0 48px;align-content:start}
+.mate.solo{border-top:1px solid var(--line);padding-top:40px;display:grid;grid-template-columns:1fr 1fr;column-gap:64px;align-items:center}
+.mhead{display:grid;grid-template-columns:160px 1fr;gap:26px;align-items:center}
+.face{width:160px;height:176px;border:2px solid var(--ink);border-radius:20px;overflow:hidden;background:var(--pine);color:var(--on-pine);display:grid;place-items:center;font:700 48px/1 var(--display)}
 .face img{width:100%;height:100%;object-fit:cover;display:block}
-.mate h3{font-size:27px;line-height:1.12;margin:0 0 10px}
+.mhead h3{font-size:27px;line-height:1.12;margin:0 0 10px;text-wrap:balance}
 .mate p{margin:0;font-size:17px}
-.mate .edu{color:var(--muted);font-size:16px}
-.cv{display:block;width:230px;margin-top:20px;border:2px solid var(--ink);border-radius:14px;overflow:hidden;background:var(--white);color:var(--ink);text-decoration:none;box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s}.cv:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}.cv img{display:block;width:100%;height:190px;object-fit:cover;object-position:top}.cv span{display:block;padding:11px 14px;border-top:2px solid var(--ink);background:var(--sun);font:700 16px/1.2 var(--display);text-align:center}@media (max-width:640px){.cv{width:auto;max-width:230px;margin-top:14px}.cv img{display:none}.cv span{border-top:0;font-size:15px;padding:12px 10px}}@media (prefers-reduced-motion:reduce){.cv{transition:none}}
-.did{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
-.did li{display:grid;grid-template-columns:56px 1fr;gap:14px;font-size:16px;line-height:1.5}
-.rank li{grid-template-columns:88px 1fr}.mate .ln{margin-top:10px;font-size:16px}.film{grid-template-columns:.8fr 1.2fr}.film p+p{margin:18px 0 0}.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}@media (max-width:1020px){.film{grid-template-columns:1fr}}
-.kaspi{margin-top:36px;padding:26px 28px;border:2px solid var(--on-pine);border-radius:20px;max-width:640px}.kaspi h3{margin:0 0 8px;font-size:24px;color:var(--white)}.kaspi p{margin:0;color:var(--on-pine);font-size:17px}.krow{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:18px}.krow b{font:700 26px/1.2 var(--display);color:var(--white);white-space:nowrap;user-select:all}.krow .btn{cursor:pointer}@media (max-width:640px){.kaspi{padding:22px 18px}.krow .btn{width:100%}}
+.mate .edu,.mate .ln{color:var(--muted);font-size:16px;line-height:1.45}
+.mate .ln{margin-top:6px}
+.did{list-style:none;margin:0;padding:22px 0 0;border-top:1px solid var(--line);display:grid;gap:14px;align-content:start}
+.did li{display:grid;grid-template-columns:92px 1fr;gap:16px;font-size:16px;line-height:1.5}
 .did b{font:700 16px/1.5 var(--display);color:var(--pine)}
+.cv{display:grid;grid-template-columns:132px 1fr;align-self:end;border:2px solid var(--ink);border-radius:20px;overflow:hidden;background:var(--white);color:var(--ink);text-decoration:none;box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.cv:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.cv:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.cv img{display:block;width:132px;height:124px;object-fit:cover;object-position:top;border-right:2px solid var(--ink)}
+.cv span{display:grid;align-content:center;gap:5px;padding:14px 22px;background:var(--sun)}
+.cv b{font:700 19px/1.2 var(--display)}
+.cv small{font:500 15px/1.4 var(--body)}
+@media (prefers-reduced-motion:reduce){.cv{transition:none}}
+.film{grid-template-columns:.8fr 1.2fr}.film p+p{margin:18px 0 0}.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}@media (max-width:1020px){.film{grid-template-columns:1fr}}
+.kaspi{margin-top:36px;padding:26px 28px;border:2px solid var(--on-pine);border-radius:20px;max-width:640px}.kaspi h3{margin:0 0 8px;font-size:24px;color:var(--white)}.kaspi p{margin:0;color:var(--on-pine);font-size:17px}.krow{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:18px}.kaspi .kask{margin-top:18px;padding-top:16px;border-top:1px solid var(--on-pine);font-size:16px}.kask a{color:var(--white);font-weight:600}.krow b{font:700 26px/1.2 var(--display);color:var(--white);white-space:nowrap;user-select:all}.krow .btn{cursor:pointer}@media (max-width:640px){.kaspi{padding:22px 18px}.krow .btn{width:100%}}
 .about{display:grid;grid-template-columns:1fr 210px;gap:56px;align-items:center;margin-bottom:40px}
 .about h2{margin-bottom:20px}
-@media (max-width:1020px){.modes{grid-template-columns:1fr}.road li{grid-template-columns:52px 1fr;gap:10px 18px}.road li::before{grid-row:span 3}.mate{grid-template-columns:150px 1fr;gap:18px 26px}.face{width:150px;height:170px;font-size:46px;grid-row:span 2}.mate>div:last-child{grid-column:2}}
-@media (max-width:640px){.mode .view{height:250px}.phone{height:236px;width:150px}.phone p{font-size:13.5px;padding:12px 11px}.board{width:88%;border-width:7px}.board p{font-size:14px;padding:10px 12px}.mode .in{padding:22px 20px 26px}.mode.school .in{grid-template-columns:1fr}.also{grid-template-columns:1fr;gap:22px}.about{grid-template-columns:1fr;gap:26px}.mate{grid-template-columns:104px 1fr;gap:16px 18px;align-items:center}.face{width:104px;height:118px;font-size:34px;border-radius:16px;grid-row:auto}.mate>div:last-child{grid-column:1/-1}.mate h3{font-size:22px}}
+@media (max-width:1020px){.modes{grid-template-columns:1fr}.road li{grid-template-columns:52px 1fr;gap:10px 18px}.road li::before{grid-row:span 3}.pair,.mate.solo{grid-template-columns:1fr}.pair .mate{display:flex;flex-direction:column;align-items:stretch}.pair .mate+.mate{border-top:1px solid var(--line)}.mate.solo{row-gap:22px}.cv{align-self:stretch}}
+@media (max-width:640px){.mode .view{height:250px}.phone{height:236px;width:150px}.phone p{font-size:13.5px;padding:12px 11px}.board{width:88%;border-width:7px}.board p{font-size:14px;padding:10px 12px}.mode .in{padding:22px 20px 26px}.mode.school .in{grid-template-columns:1fr}.also{grid-template-columns:1fr;gap:22px}.about{grid-template-columns:1fr;gap:26px}.mhead{grid-template-columns:112px 1fr;gap:18px}.face{width:112px;height:124px;font-size:34px;border-radius:16px}.mhead h3{font-size:22px}.pair .mate{padding:30px 0 36px;row-gap:22px;gap:22px}.did li{grid-template-columns:84px 1fr;gap:12px}.cv{grid-template-columns:104px 1fr}.cv img{width:104px;height:112px}.cv span{padding:12px 16px}.cv b{font-size:17px}.cv small{font-size:14px}}
 </style>
 <script>
 /* бет әрдайым басынан ашылады */
@@ -589,33 +599,34 @@ window.addEventListener('pageshow',function(e){if(e.persisted)aideTop()});
       </div>
     </div>
     <div class="crew">
-      <div class="mate">
-        <div class="face"><img src="img/team-1.jpg" width="400" height="440" alt="Абдулла Мурзахметов" loading="lazy"></div>
-        <div><span class="tag">Құрылтайшы</span><h3>Абдулла Мурзахметов</h3><p class="edu">Астанадағы Harmony STEAM School мектебінің STEAM және информатика мұғалімі</p><a class="cv" href="tuiindeme/abdulla.html" data-lesson="Абдулла Мурзахметов, түйіндеме"><img src="img/cv-1.webp" width="600" height="640" alt="" loading="lazy"><span>Түйіндемесін ашу</span></a></div>
-        <div><p>AIDE идеясының авторы, бейнероликтердің сценарийін жазады. 2019 жылдан бері оқушыларды робототехникаға баулып, әлемдік жарыстарға дайындап келеді. Бұрын Kerneu Robotics-тің құрылтайшысы әрі иесі болған.</p>
-          <ul class="did rank">
+      <div class="pair">
+        <article class="mate">
+          <div class="mhead"><div class="face"><img src="img/team-1.jpg" width="400" height="440" alt="Абдулла Мурзахметов" loading="lazy"></div><div><span class="tag">Құрылтайшы</span><h3>Абдулла Мурзахметов</h3><p class="edu">Астанадағы Harmony STEAM School мектебінің STEAM және информатика мұғалімі</p></div></div>
+          <p>AIDE идеясының авторы, бейнероликтердің сценарийін жазады. 2019 жылдан бері оқушыларды робототехникаға баулып, әлемдік жарыстарға дайындап келеді. Бұрын Kerneu Robotics-тің құрылтайшысы әрі иесі болған.</p>
+          <ul class="did">
             <li><b>Жеңімпаз</b><span>FIRST Global Challenge: жүзден астам елдің құрамалары қатысатын әлемдік жарыста оқушыларымен бірге Shoqan Ualikhanov Award for International Journey марапатын жеңіп алды.</span></li>
             <li><b>Финалист</b><span>АҚШ-тағы FIRST WPI US Open жарысының басты марапаты — Champion’s Award.</span></li>
             <li><b>1‑орын</b><span>RoboCup Kazakhstan Open 2023, OnStage санаты. Командада Руслан да болған.</span></li>
             <li><b>Үздік</b><span>Daryn FIRST Championship жарысында «Үздік жаттықтырушы» марапатын алды.</span></li>
-          </ul></div>
-      </div>
-      <div class="mate">
-        <div class="face" aria-hidden="true">РО</div>
-        <div><span class="tag">Тең құрылтайшы</span><h3>Руслан Огай</h3><p class="edu">Назарбаев Университетінің студенті, мамандығы — робототехника</p><p class="ln"><a href="https://www.linkedin.com/in/ruslaan1540/" target="_blank" rel="noopener">LinkedIn парақшасы</a></p><a class="cv" href="tuiindeme/ruslan.html" data-lesson="Руслан Огай, түйіндеме"><img src="img/cv-2.webp" width="600" height="640" alt="" loading="lazy"><span>Түйіндемесін ашу</span></a></div>
-        <div><p>Сабақтардың 3D-модельдерін, ойындары мен тәжірибелерін жасайды. Қазақстан атынан АҚШ пен Оңтүстік Кореяда өткен үш халықаралық жарысқа шыққан, командасымен екі рет ел чемпионы атанған.</p>
+          </ul>
+          <a class="cv" href="tuiindeme/abdulla.html" data-lesson="Абдулла Мурзахметов, түйіндеме"><img src="img/cv-1.webp" width="600" height="640" alt="" loading="lazy"><span><b>Түйіндемесін ашу</b><small>Білімі, тәжірибесі, барлық марапаты</small></span></a>
+        </article>
+        <article class="mate">
+          <div class="mhead"><div class="face"><img src="img/team-2.jpg" width="400" height="440" alt="Руслан Огай" loading="lazy"></div><div><span class="tag">Тең құрылтайшы</span><h3>Руслан Огай</h3><p class="edu">Назарбаев Университетінің студенті, мамандығы — робототехника</p><p class="ln"><a href="https://www.linkedin.com/in/ruslaan1540/" target="_blank" rel="noopener">LinkedIn парақшасы</a></p></div></div>
+          <p>Сабақтардың 3D-модельдерін, ойындары мен тәжірибелерін жасайды. Қазақстан атынан АҚШ пен Оңтүстік Кореяда өткен үш халықаралық жарысқа шыққан, командасымен екі рет ел чемпионы атанған.</p>
           <ul class="did">
             <li><b>2025</b><span>Хьюстондағы FIRST Championship әлем чемпионатында Қазақстан намысын қорғады. Оған <a href="https://dknews.kz/ru/dk-life/357640-7-komand-iz-kazahstana-predstavlyayut-stranu-na" target="_blank" rel="noopener">110 елден 50 мың қатысушы</a> жиналды.</span></li>
             <li><b>2025</b><span>Central Asia FIRST Championship: командасымен <a href="https://www.gov.kz/memleket/entities/karaganda/press/news/details/946984?lang=ru" target="_blank" rel="noopener">Inspire Award пен Winning Alliance</a> марапаттарын жеңіп алып, әлем чемпионатына жолдама алды.</span></li>
             <li><b>2023</b><span>Оңтүстік Кореядағы RoboCup Asia-Pacific халықаралық жарысында Judges’ Choice Award марапатын алды.</span></li>
             <li><b>2023</b><span>АҚШ-тағы FIRST LEGO League US Open: командасымен басты номинация — Champions Award бойынша 3‑орын алды. Қазақстан командасы бұл марапатқа <a href="https://turantimes.kz/qogam/43568-araandyly-oushylar-ash-ta-tken-robototehnika-chempionatynda-zhldeger-atandy.html" target="_blank" rel="noopener">тұңғыш рет</a> қол жеткізді.</span></li>
-          </ul></div>
+          </ul>
+          <a class="cv" href="tuiindeme/ruslan.html" data-lesson="Руслан Огай, түйіндеме"><img src="img/cv-2.webp" width="600" height="640" alt="" loading="lazy"><span><b>Түйіндемесін ашу</b><small>Білімі, тәжірибесі, барлық марапаты</small></span></a>
+        </article>
       </div>
-      <div class="mate">
-        <div class="face"><img src="img/team-3.jpg" width="400" height="440" alt="Әбіл Мансұр Қанатұлы" loading="lazy"></div>
-        <div><span class="tag">Команда мүшесі</span><h3>Әбіл Мансұр Қанатұлы</h3><p class="edu">Кипрдегі университеттің студенті</p></div>
-        <div><p>Физика сабақтарын жаңартып жатыр.</p></div>
-      </div>
+      <article class="mate solo">
+        <div class="mhead"><div class="face"><img src="img/team-3.jpg" width="400" height="440" alt="Әбіл Мансұр Қанатұлы" loading="lazy"></div><div><span class="tag">Команда мүшесі</span><h3>Әбіл Мансұр Қанатұлы</h3><p class="edu">Кипрдегі университеттің студенті</p></div></div>
+        <p>Физика сабақтарын жаңартып жатыр.</p>
+      </article>
     </div>
   </div>
 </section>
@@ -633,6 +644,7 @@ window.addEventListener('pageshow',function(e){if(e.persisted)aideTop()});
       <h3>Kaspi арқылы қолдау</h3>
       <p>Kaspi.kz қосымшасында телефон нөмірі бойынша аударым жасаңыз. Жібермес бұрын алушының аты Абдулла екенін тексеріңіз.</p>
       <div class="krow"><b>+7 708 692 65 76</b><button type="button" class="btn" id="kcopy">Нөмірді көшіру</button></div>
+      <p class="kask">Банк картасына аударғыңыз келе ме? <a href="https://wa.me/77086926576?text=%D0%A1%D3%99%D0%BB%D0%B5%D0%BC%D0%B5%D1%82%D1%81%D1%96%D0%B7%20%D0%B1%D0%B5%21%20AIDE%20%D0%B6%D0%BE%D0%B1%D0%B0%D1%81%D1%8B%D0%BD%D0%B0%20%D2%9B%D0%BE%D0%BB%D0%B4%D0%B0%D1%83%20%D0%BA%D3%A9%D1%80%D1%81%D0%B5%D1%82%D0%BA%D1%96%D0%BC%20%D0%BA%D0%B5%D0%BB%D0%B5%D0%B4%D1%96.%20%D0%90%D1%83%D0%B4%D0%B0%D1%80%D1%8B%D0%BC%20%D0%B6%D0%B0%D1%81%D0%B0%D0%B9%D1%82%D1%8B%D0%BD%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%BD%D3%A9%D0%BC%D1%96%D1%80%D1%96%D0%BD%20%D0%B6%D1%96%D0%B1%D0%B5%D1%80%D0%B5%D1%81%D1%96%D0%B7%20%D0%B1%D0%B5%3F" target="_blank" rel="noopener">Карта нөмірін WhatsApp-тан сұраңыз</a>, Абдулла мырза өзі жібереді.</p>
     </div>
   </div>
 </section>
