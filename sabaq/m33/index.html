@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Энергия. Кинетикалық және потенциалдық энергия, физика 7-сынып</title>
+<link rel="stylesheet" href="../_lib/physics.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="w"><a class="brand" href="#cover">AIDE</a><div class="bar" aria-hidden="true"><i id="pbar"></i></div><span id="ptext" aria-live="polite"></span></div></header>
+<main>
+<section id="cover"><div id="cvs"></div><div class="ttl"><h1>Жылдамдық екі есе артты. Ал&nbsp;энергия ше?</h1><div class="ctl"><p>Қой мұз қабырғаның ар жағында қалды. Мұзды бұзатындай етіп шананы екпіндет.</p><label class="bl"><span class="fl">Шананың жылдамдығы</span><input type="range" id="cvr" min="2" max="10" step="1" value="5"></label><div class="cnt"><div>жылдамдық<b id="cvv"></b></div><div>мұз<b id="cvt"></b></div></div><button class="btn main" id="cvb"></button><p id="cvn" aria-live="polite"></p></div></div></section>
+
+<section id="hook" class="s snw"><div class="w">
+  <h2>Сен қалай ойлайсың?</h2>
+  <div class="tb"><div class="sch" id="hkv"></div><div><p class="def">Екі бірдей шана. Екіншісінің жылдамдығы екі есе үлкен. Олардың қозғалыс энергиясы қалай өзгереді?</p><div class="opts" id="pred"></div><p class="hint" id="predfb" aria-live="polite"></p></div></div>
+  <h3 class="gap" id="map">Жоспар</h3><nav id="route" aria-label="Сабақтың аялдамалары"></nav>
+</div></section>
+
+<section id="film" class="s lil"><div class="w"><h2>Қой арғы бетте</h2>
+  <p class="def">Көпір сынды, жолды мұз бөгеді. Аружан, Ата және Торы ат қойды қайтару үшін энергияны қайдан алатынын көр.</p>
+  <figure class="vid gap2"><video controls playsinline preload="none" poster="video/energiya.jpg" src="video/qory.mp4" aria-label="«Жұмыс қоры. Энергия деген не» ролигі (қазақ тілінде)"></video><figcaption><b>Жұмыс қоры. Энергия деген не</b><span>1 минут 57 секунд, қазақ тілінде, субтитрі бар. Шана, бөрене және садақ сабақта тағы кездеседі.</span></figcaption></figure>
+</div></section>
+
+<section id="s1" class="s nig"><div class="w"><h2>Энергия – жұмыс қоры</h2>
+  <p class="def">Дене жұмыс істей алса, оның энергиясы бар дейді. Қор қай жерде жасырынғанын көр.</p>
+  <div class="seg gap2" id="wks"></div>
+  <div class="sch wide gap3" id="wkv"></div>
+  <div class="row between gap3"><div class="chk3" id="wkk" aria-live="polite"></div><button class="btn" id="wkb">Тағы көрсету</button></div><p id="wkn" class="lead" aria-live="polite"></p>
+  <p class="def gap">Механикалық энергия – дененің жұмыс істеу қабілетін көрсететін физикалық шама.</p>
+  <div class="g2 gap2"><div class="kind"><h3>Кинетикалық E<sub>к</sub></h3><p class="lead">Дененің қозғалысына байланысты энергиясы. Грекше «кинетикос» – қозғаушы.</p></div><div class="kind"><h3>Потенциалдық E<sub>п</sub></h3><p class="lead">Денелердің немесе бір дене бөліктерінің өзара орналасуына байланысты энергия. Латынша «потенция» – мүмкіндік.</p></div></div>
+  <p class="lead gap2">Денеде олардың біреуі де, екеуі бірден де болуы мүмкін. Онда механикалық энергия екеуінің қосындысына тең.</p>
+  <h3 class="gap">Немен өлшейді</h3>
+  <dl class="units"><div><dt>1 Дж</dt><dd>Энергия да жұмыс сияқты джоульмен өлшенеді. 1 Дж = 1 Вт · с</dd></div><div><dt>1 кВт · сағ</dt><dd>1000 Вт · 3600 с = 3 600 000 Дж. Үйдегі электр есептегіш осы бірлікпен есептейді</dd></div></dl>
+  <h3 class="gap">Энергияны қайдан алады</h3>
+  <div class="two"><div><div id="fuel" class="grf"></div></div><div><p class="lead">Адамдар энергияның 80 %-ға жуығын мұнай, газ және көмір жағып алады. Оқулық бойынша, мұнай шамамен 35 жылға, газ 60 жылға, көмір 215 жылға жетеді.</p><p class="lead">Сондықтан басқа көздер керек: Күн, атом станциялары, жел және су. Жел мен су қозғалады, демек, олардың кинетикалық энергиясы бар.</p></div></div>
+  <figure class="gap2"><img src="illus/p/rw_wind.webp" alt="Қысқы даладағы жел турбиналары" loading="lazy" class="ph bigph"><figcaption>Жел турбинаны айналдырып, жұмыс істейді. Қазақстан даласында жел көп. Ал сенің жеріңе қайсысы қолайлы: жел, су әлде Күн?</figcaption></figure>
+  <div class="gap" data-quiz="s1"></div>
+</div></section>
+
+<section id="s2" class="s snw"><div class="w"><h2>Кинетикалық энергия</h2>
+  <p class="def">Шананы екпіндетіп, күртікке жібер. Қар оны 500 Н күшпен тежейді. Энергия неғұрлым көп болса, шана соғұрлым алыс барады.</p>
+  <div class="sch wide gap2" id="kes"></div>
+  <div class="tb rev gap3"><div>
+    <label class="bl"><span class="fl">m массасы: <span id="keml"></span></span><input type="range" id="kem" min="20" max="80" step="20" value="40"></label>
+    <label class="bl gap3"><span class="fl">v жылдамдығы: <span id="kevl"></span></span><input type="range" id="kev" min="1" max="10" step="1" value="5"></label>
+    <button class="btn main gap3" id="keb">Күртікке жіберу</button><div class="vals" id="kek" aria-live="polite"></div></div><div id="keg" class="grf plate"></div></div>
+  <table class="lbt" id="kel"></table>
+  <h3 class="gap">Формула қайдан шықты</h3>
+  <div class="tb"><div class="sch" id="dkv"></div><div id="dkt" aria-live="polite"></div></div>
+  <div class="fbox gap"><p class="big">E<sub>к</sub> = <span class="fr"><i>m · v²</i><i>2</i></span></p><div><p class="lead">E<sub>к</sub> – кинетикалық энергия, m – масса, v – жылдамдық. Энергия массаға және жылдамдықтың квадратына тура пропорционал.</p>
+    <details><summary>Массаны немесе жылдамдықты қалай табады</summary><div><p>m = <span class="fr"><i>2 · E<sub>к</sub></i><i>v²</i></span>. Жылдамдық үшін алдымен оның квадратын тап: v² = <span class="fr"><i>2 · E<sub>к</sub></i><i>m</i></span>. Содан кейін өзін өзіне көбейткенде осы нәтиже шығатын санды ізде.</p></div></details>
+    <details><summary>Бұл қай жерде маңызды</summary><div><p>Автомобиль 60-⁠тан 120 км/сағ-⁠қа дейін үдеді. Жылдамдық екі есе, ал энергия 4 есе артты. Тежеу күші бірдей болса, тежелу жолы да 4 есе ұзарады.</p></div></details>
+    <details><summary>Жиі кездесетін қате</summary><div><p>Тек жылдамдықты квадраттайды, бүкіл көбейтіндіні емес. Жылдамдықтың бірлігі – <span class="fr"><i>м</i><i>с</i></span>, массаның бірлігі – килограмм.</p></div></details></div></div>
+  <div class="gap" data-quiz="s2"></div>
+</div></section>
+
+<section id="s3" class="s ice"><div class="w"><h2>Неге қатысты?</h2>
+  <p class="def">Жылдамдық неге қатысты өлшенетініне байланысты. Демек, кинетикалық энергия да солай.</p>
+  <div class="row between gap2"><div class="seg" id="rls"></div><div class="seg" id="rlr"></div></div>
+  <div class="sch wide gap3" id="rlv"></div>
+  <div class="vals" id="rlk" aria-live="polite"></div><p class="lead" id="rln" aria-live="polite"></p>
+  <details><summary>Бұл ұшқыштар кім</summary><div><p>Талғат Бигелдинов – шабуылшы ұшқыш, екі мәрте Кеңес Одағының Батыры. Ол Ил‑2 ұшағымен ұшқан.</p><p>Тоқтар Әубәкіров – сынақшы ұшқыш және ғарышкер, Кеңес Одағының Батыры және Халық қаһарманы. Ұшақтардың сандары оқулықтағы мысалдан алынды.</p></div></details>
+  <div class="gap" data-quiz="s3"></div>
+</div></section>
+
+<section id="s4" class="s gol"><div class="w"><h2>Потенциалдық энергия</h2>
+  <p class="def">Көтерілген бөрене жұмыс істей алады. Қанша? Формуланы A = F · s арқылы шығарайық.</p>
+  <div class="tb gap2"><div class="sch" id="drv"></div><div id="drt" aria-live="polite"></div></div>
+  <div class="fbox gap"><p class="big">E<sub>п</sub> = m · g · h</p><div><p class="lead">m – масса, g = 9,8 <span class="fr"><i>Н</i><i>кг</i></span>, h – таңдалған деңгейден есептелген биіктік.</p>
+    <details><summary>Формула қашан дұрыс</summary><div><p>Дене Жер бетіне жақын болып, g өзгермейді деп есептесек. Денені қандай жолмен көтергені емес, тек биіктігі маңызды.</p></div></details>
+    <details><summary>Массаны немесе биіктікті қалай табады</summary><div><p>m = <span class="fr"><i>E<sub>п</sub></i><i>g · h</i></span>, h = <span class="fr"><i>E<sub>п</sub></i><i>m · g</i></span></p></div></details></div></div>
+  <h3 class="gap">Қазықты қақ</h3>
+  <div class="tb rev"><div>
+    <label class="bl"><span class="fl">m массасы: <span id="poml"></span></span><input type="range" id="pom" min="20" max="100" step="10" value="50"></label>
+    <label class="bl gap3"><span class="fl">Қазықтан h биіктігі: <span id="pohl"></span></span><input type="range" id="poh" min="0" max="4" step="1" value="2"></label>
+    <button class="btn main gap3" id="pob"></button><div class="vals" id="pok" aria-live="polite"></div><p id="pon" class="lead" aria-live="polite"></p></div><div class="sch" id="pov"></div></div>
+  <figure class="gap"><img src="illus/p/rw_pile.webp" alt="Астанадағы құрылыста қада қаққыш қада қағып жатыр" loading="lazy" class="ph bigph"><figcaption>Құрылыстағы қада қаққыш та осылай жұмыс істейді: ауыр балғаны көтеріп, қадаға түсіреді.</figcaption></figure>
+  <h3 class="gap">Биіктікті неден есептейміз?</h3>
+  <p class="lead">16 кг гір үстелде тұр. Биіктікті қай жерден есептейтініңді таңда.</p>
+  <div class="tb gap3"><div class="sch" id="zrv"></div><div><div class="seg" id="zrs"></div><div class="vals" id="zrk" aria-live="polite"></div><p class="lead" id="zrn" aria-live="polite"></p><p class="hint">Нөлдік деңгейді өзіміз таңдаймыз. Әдетте бұл – жер немесе еден.</p></div></div>
+  <div class="gap" data-quiz="s4"></div>
+</div></section>
+
+<section id="s5" class="s snw"><div class="w"><h2>Серіппенің энергиясы</h2>
+  <p class="def">Серіппені соз. Бөліктерінің орналасуы өзгеріп, энергия қоры пайда болды.</p>
+  <div class="seg gap2" id="sxs"></div>
+  <div class="sch wide gap3" id="sxv"></div>
+  <div class="tb rev gap3"><div><label class="bl"><span class="fl">x ұзаруы: <span id="sxl"></span></span><input type="range" id="sxr" min="0" max="10" step="1" value="5"></label><div class="vals" id="sxk" aria-live="polite"></div><p class="lead" id="sxn" aria-live="polite"></p></div><div id="sxg" class="grf plate"></div></div>
+  <h3 class="gap">Формула қайдан шықты</h3>
+  <div class="tb"><div class="sch" id="spg"></div><div id="spt" aria-live="polite"></div></div>
+  <div class="fbox gap"><p class="big">E<sub>п</sub> = <span class="fr"><i>k · x²</i><i>2</i></span></p><div><p class="lead">k – серіппенің қатаңдығы, бірлігі <span class="fr"><i>Н</i><i>м</i></span>, x – ұзаруы немесе сығылуы, метрмен.</p>
+    <details><summary>Формула қашан дұрыс</summary><div><p>Деформация серпімді болғанда: серіппені жіберсе, бастапқы ұзындығына қайтады. Серіппені тым қатты созса, Гук заңы бұзылады.</p></div></details>
+    <details><summary>Қатаңдықты қалай табады</summary><div><p>k = <span class="fr"><i>2 · E<sub>п</sub></i><i>x²</i></span> немесе Гук заңынан k = <span class="fr"><i>F</i><i>x</i></span></p></div></details></div></div>
+  <h3 class="gap">Серіппелер қайда жұмыс істейді</h3>
+  <div class="g3 gap3"><figure><div class="sch" id="fg1"></div><figcaption>Садақ иіліп, жебеге энергия жинайды.</figcaption></figure><figure><div class="sch" id="fg2"></div><figcaption>Сағаттағы оралған серіппе тілшелерді күні бойы жүргізеді.</figcaption></figure><figure><div class="sch" id="fg3"></div><figcaption>Дөңгелек жанындағы серіппелер ойлы-қырда сығылып, соққыны жұмсартады.</figcaption></figure></div>
+  <div class="gap" data-quiz="s5"></div>
+</div></section>
+
+<section id="s6" class="s nig"><div class="w"><h2>Жұмыс энергияны өзгертеді</h2>
+  <p class="def">Денеге жұмыс істелсе, оның энергиясы өзгереді. Жұмысты осы өзгеріс арқылы табады.</p>
+  <div class="seg gap2" id="des"></div>
+  <div class="sch wide gap3" id="dev"></div>
+  <div class="vals" id="dek" aria-live="polite"></div><p class="lead" id="den" aria-live="polite"></p>
+  <div class="fbox gap"><p class="big">A = E<sub>2</sub> − E<sub>1</sub> = ΔE</p><div><p class="lead">A – денеге істелген жұмыс: итерді, көтерді, созды. E<sub>1</sub> – бастапқы энергия, E<sub>2</sub> – соңғы энергия. Жұмыс – энергия өзгерісінің өлшемі.</p>
+    <details><summary>Дененің өзі жұмыс істесе</summary><div><p>Онда оның энергиясы азаяды. Бөрене құлайды, садақ жазылады, шана қарды итереді. Жұмысты керісінше табады: бастапқы энергиядан соңғысын азайтады, A = E<sub>1</sub> − E<sub>2</sub>.</p><p>Ауырлық күші үшін: A = m · g · h<sub>1</sub> − m · g · h<sub>2</sub>. Серіппе үшін: A = <span class="fr"><i>k · x<sub>1</sub>²</i><i>2</i></span> − <span class="fr"><i>k · x<sub>2</sub>²</i><i>2</i></span>.</p></div></details>
+    <details><summary>Энергетикалық деңгейлер</summary><div><p>Энергияның әр мәнін энергетикалық деңгей деп атайды: E<sub>1</sub>, E<sub>2</sub>, E<sub>3</sub>. Жұмыс денені баспалдақпен жүргендей бір деңгейден екіншісіне өткізеді.</p></div></details>
+    <details><summary>Қалай қолдану керек</summary><div><p>Бастапқы энергияны, содан кейін соңғысын тап, сосын азайт. Жылдамдықтарды немесе ұзаруларды азайтуға болмайды: олар формулада квадратталған.</p></div></details></div></div>
+  <div class="gap" data-quiz="s6"></div>
+</div></section>
+
+<section id="lab" class="s ice"><div class="w"><h2>Зертхана</h2>
+  <p class="def">Аспаптардың көрсеткішін оқы, есепте және тексер. Нәтижелер сақталады.</p>
+  <div class="seg gap2" id="lbt"></div><div id="lbb" class="gap2"></div>
+</div></section>
+
+<section id="games" class="s lil"><div class="w"><h2>Ойындар</h2>
+  <div class="ges" id="saka"><img src="illus/saka.webp" alt="«Сақа» ойыны: сақпан, тақия киген сақа және блоктардан жасалған қамал" loading="lazy"><div><h3>Сақа</h3><p class="lead">Асықтар шынының, тақтайдың және тастың артына тығылды. Кедергілерге жететін энергияны есепте, сенің жауабың сақпанды созады немесе кранды көтереді.</p><button class="btn main" id="sakab">Ойнау</button><p class="hint" id="sakam" aria-live="polite"></p><p class="hint">Үш тарау, әрқайсысында бес деңгей: масса және жылдамдық, биіктік, резеңкенің созылуы. Ойын бүкіл экранға ашылады.</p></div></div>
+  <div class="gm gap" id="g1"><div class="gh"><h3>Дәл лақтыру</h3><span class="rec"></span></div><div class="stg"><canvas></canvas><div class="ov"></div></div><div class="pad"><button class="btn main">Басып тұр: сермеу</button></div></div>
+  <div class="gm gap" id="g2"><div class="gh"><h3>Бұл қандай энергия?</h3><span class="rec"></span></div><div class="stg"><canvas></canvas><div class="ov"></div></div><div class="pad"><button class="btn">Кинетикалық</button><button class="btn">Екеуі де</button><button class="btn">Потенциалдық</button></div></div>
+  <div class="gm gap" id="g3"><div class="gh"><h3>Кімнің энергиясы көп?</h3><span class="rec"></span></div><div class="stg"><canvas></canvas><div class="ov"></div></div><div class="pad"><button class="btn">Сол жақтағы дене</button><button class="btn">Оң жақтағы дене</button></div></div>
+</div></section>
+
+<section id="tasks" class="s snw"><div class="w"><h2>Есеп шығарамыз</h2>
+  <details><summary>Алдымен үлгіге қара</summary><div class="two top"><div class="sch" id="exv"></div><div>
+    <p>Ойыншық тапанша серіппесінің қатаңдығы 4000 <span class="fr"><i>Н</i><i>м</i></span>. Оны 2 см сықты. Массасы 5 г шарик қандай жылдамдықпен ұшып шығады? Серіппенің бүкіл энергиясы шарикке өтеді. Серіппенің орташа күші қандай?</p>
+    <ol class="ex" id="ex"><li>x = 2 см = 0,02 м, m = 5 г = 0,005 кг. Серіппенің энергиясы: <span class="fr"><i>k · x²</i><i>2</i></span> = <span class="fr"><i>4000 · 0,02²</i><i>2</i></span> = 0,8 Дж</li><li>Оның бәрі шарикке өтті: <span class="fr"><i>m · v²</i><i>2</i></span> = 0,8 Дж</li><li>v² = <span class="fr"><i>2 · 0,8</i><i>0,005</i></span> = 320, v ≈ 18 <span class="fr"><i>м</i><i>с</i></span>. Тексер: 18 · 18 = 324</li><li><b>Жылдамдығы ≈ 18 <span class="fr"><i>м</i><i>с</i></span>.</b> Басында күш 4000 · 0,02 = 80 Н, соңында 0. Орташасы: F = <span class="fr"><i>k · x</i><i>2</i></span> = <span class="fr"><i>4000 · 0,02</i><i>2</i></span> = <b>40 Н.</b></li></ol>
+    <button class="btn main" id="exn">Шығаруды бастау</button></div></div></details>
+  <p class="gap2">Барлық есеп оқулықтың 7.2 және 7.3-жаттығуларынан. Кез келген алтауын шығар.</p>
+  <div class="tabs" id="ttabs"></div><div class="two top" id="task"></div>
+</div></section>
+
+<section id="path" class="s nig"><div class="w"><h2>Ғалым жолы</h2>
+  <p class="def">Ғалымдар қозғалысты қалай өлшеу керек деп жүз елу жыл дауласқан. Алдымен өзің шеш, содан кейін шын мәнінде қалай болғанын біл.</p>
+  <div class="seg chn gap2" id="chn"></div><div id="chb"></div>
+</div></section>
+
+<section id="refl" class="s gol"><div class="w"><h2>Болжамыңды еске түсір</h2><div class="two top"><div id="reflt" class="lead"></div>
+  <div><p class="fl">Досың: «Екі есе жылдам келемін, демек, тежелу жолы да екі есе ұзарады», – дейді. Оған қатесін түсіндір. 5 сөйлемнен асырма.</p><textarea id="refw" aria-label="Досыңа тежелу жолын түсіндіру"></textarea><p class="hint" id="refh" hidden>Өзіңді тексер: «энергия», «жылдамдықтың квадраты», «4 есе» деген сөздер бар ма?</p></div></div>
+  <details class="gap2"><summary>Өзіңді тексеруге арналған сұрақтар</summary><div><ol class="qs"><li>«Дененің энергиясы бар» деген не?</li><li>Қандай энергияны кинетикалық деп атайды? Ол неге байланысты?</li><li>Кинетикалық энергия неге салыстырмалы?</li><li>Қандай энергияны потенциалдық деп атайды?</li><li>Көтерілген дененің энергиясын қай формуламен табады? Ал серіппенікін ше?</li><li>Жұмыс пен энергия өзгерісі қалай байланысты?</li><li>Бір киловатт‑сағатта неше джоуль бар?</li></ol></div></details></div></section>
+
+<section id="sum" class="s snw"><div class="w"><h2>Сабақтың ең бастысы</h2>
+  <div class="sum3" id="sum3"></div>
+  <p class="lead gap2">Энергия – жұмыс істеу қабілетінің өлшемі. Денеге істелген жұмыс оның энергиясының өзгерісіне тең: A = E<sub>2</sub> − E<sub>1</sub>. Жұмыс та, энергия да джоульмен өлшенеді.</p>
+  <h3 class="gap">Сенің нәтижең</h3><ul id="stk"></ul>
+  <h3 class="gap" id="home">Үй тапсырмасы</h3><div id="hw"></div>
+  <h3 class="gap">Тәжірибе: ұнға түскен доп</h3>
+  <p class="lead">Доп түсіп, шұңқыр жасайды. Оның энергиясы неғұрлым көп болса, шұңқыр соғұрлым үлкен. Мұны үйде тексер.</p>
+  <div class="dv" id="jar"></div>
+  <details class="gap2" id="project" open><summary>Есептеу</summary><div><div class="row" id="btin"></div><p class="lead gap2" id="btout" aria-live="polite"></p><p class="fl gap2">Энергия екі есе артқанда шұңқыр қалай өзгерді? Тереңдігі мен енін жазып, қорытынды жаса.</p><textarea id="btx" aria-label="Доппен тәжірибенің қорытындысы"></textarea></div></details>
+  <details><summary>Үш тілдегі сөздер</summary><div><table class="words"><tr><th>Қазақша</th><th>Орысша</th><th>English</th></tr><tr><td>механикалық энергия</td><td>механическая энергия</td><td>mechanical energy</td></tr><tr><td>кинетикалық энергия</td><td>кинетическая энергия</td><td>kinetic energy</td></tr><tr><td>потенциалдық энергия</td><td>потенциальная энергия</td><td>potential energy</td></tr><tr><td>энергия өзгерісі</td><td>изменение энергии</td><td>change in energy</td></tr><tr><td>жылдамдық</td><td>скорость</td><td>speed</td></tr><tr><td>биіктік</td><td>высота</td><td>height</td></tr><tr><td>қатаңдық</td><td>жёсткость</td><td>stiffness</td></tr><tr><td>серіппе</td><td>пружина</td><td>spring</td></tr><tr><td>жұмыс</td><td>работа</td><td>work</td></tr><tr><td>масса</td><td>масса</td><td>mass</td></tr><tr><td>ауырлық күші</td><td>сила тяжести</td><td>gravity</td></tr><tr><td>серпімділік күші</td><td>сила упругости</td><td>elastic force</td></tr><tr><td>санақ жүйесі</td><td>система отсчёта</td><td>reference frame</td></tr></table></div></details>
+</div></section>
+</main>
+<footer><div class="w"><p>AIDE. Физика, 7-сынып, §30–31. Оқулық бойынша: Р. Башарұлы, С. Тезекеев, Н. Ахметжанова. Физика, 7-сынып. Алматы, «Атамұра», 2025.</p><p>Суреттерді AIDE командасы дайындады, бір бөлігі жасанды интеллектпен салынды.</p></div></footer>
+<script src="app.js"></script><script src="games.js"></script><script src="saka.js"></script>
+</body>
+</html>
